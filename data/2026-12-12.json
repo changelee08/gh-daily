@@ -1,0 +1,6677 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T09:15",
+ "overview": "",
+ "projects": [
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "language": "Python",
+   "topics": [
+    "abliterated",
+    "cli",
+    "gguf",
+    "llm",
+    "local-ai",
+    "local-llm"
+   ],
+   "stars": 4993,
+   "forks": 489,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 3774.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+   "score": 11.148,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-11",
+     1219
+    ],
+    [
+     "2026-12-12",
+     4993
+    ]
+   ],
+   "engagement": 0.1031,
+   "commits": 46,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 11.148,
+   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Open an app. You're in iOS.",
+   "language": "C++",
+   "topics": [
+    "android",
+    "ios",
+    "virtual-machine"
+   ],
+   "stars": 8111,
+   "forks": 865,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 3208.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4",
+   "score": 10.404,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     1507
+    ],
+    [
+     "2026-12-11",
+     4903
+    ],
+    [
+     "2026-12-12",
+     8111
+    ]
+   ],
+   "engagement": 0.1572,
+   "commits": 229,
+   "contributors": 36,
+   "suspect": false,
+   "adj_score": 10.404,
+   "summary": "Open an app. You're in iOS.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "language": "HLSL",
+   "topics": [],
+   "stars": 3520,
+   "forks": 343,
+   "created": "2026-12-06",
+   "age": 6,
+   "velocity": 2279.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/343916803?v=4",
+   "score": 9.31,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     402
+    ],
+    [
+     "2026-12-11",
+     1241
+    ],
+    [
+     "2026-12-12",
+     3520
+    ]
+   ],
+   "engagement": 0.2406,
+   "commits": 165,
+   "contributors": 5,
+   "suspect": false,
+   "adj_score": 9.31,
+   "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "language": "TypeScript",
+   "topics": [
+    "2d-animation",
+    "agent-skills",
+    "ai-agent",
+    "anime",
+    "arkit",
+    "avatar"
+   ],
+   "stars": 2638,
+   "forks": 282,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 942.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/114428061?v=4",
+   "score": 8.826,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     388
+    ],
+    [
+     "2026-12-11",
+     1696
+    ],
+    [
+     "2026-12-12",
+     2638
+    ]
+   ],
+   "engagement": 0.1387,
+   "commits": 137,
+   "contributors": 20,
+   "suspect": false,
+   "adj_score": 8.826,
+   "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "matedor159/almacen-mvp",
+   "url": "https://github.com/matedor159/almacen-mvp",
+   "description": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+   "language": "C#",
+   "topics": [],
+   "stars": 337,
+   "forks": 84,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 337.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/63132120?v=4",
+   "score": 8.735,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     337
+    ]
+   ],
+   "engagement": 0.2522,
+   "commits": 15,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 8.735,
+   "summary": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "topics": [
+    "llama-cpp",
+    "local-ai",
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation"
+   ],
+   "stars": 311,
+   "forks": 14,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 311.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/209436471?v=4",
+   "score": 8.615,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     311
+    ]
+   ],
+   "engagement": 0.0547,
+   "commits": 13,
+   "contributors": 4,
+   "suspect": false,
+   "adj_score": 8.615,
+   "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+   "language": "Dart",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "stars": 46953,
+   "forks": 2073,
+   "created": "2026-10-25",
+   "age": 48,
+   "velocity": 2698.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
+   "score": 8.471,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     34355
+    ],
+    [
+     "2026-11-30",
+     34605
+    ],
+    [
+     "2026-12-01",
+     35277
+    ],
+    [
+     "2026-12-02",
+     36211
+    ],
+    [
+     "2026-12-03",
+     36982
+    ],
+    [
+     "2026-12-04",
+     37603
+    ],
+    [
+     "2026-12-05",
+     38219
+    ],
+    [
+     "2026-12-06",
+     38909
+    ],
+    [
+     "2026-12-07",
+     39622
+    ],
+    [
+     "2026-12-08",
+     40252
+    ],
+    [
+     "2026-12-09",
+     40905
+    ],
+    [
+     "2026-12-10",
+     41935
+    ],
+    [
+     "2026-12-11",
+     44255
+    ],
+    [
+     "2026-12-12",
+     46953
+    ]
+   ],
+   "engagement": 0.0852,
+   "commits": 5029,
+   "contributors": 5,
+   "suspect": false,
+   "adj_score": 8.471,
+   "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 8203,
+   "forks": 838,
+   "created": "2026-10-11",
+   "age": 62,
+   "velocity": 2188.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
+   "score": 8.18,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-30",
+     1847
+    ],
+    [
+     "2026-12-01",
+     1926
+    ],
+    [
+     "2026-12-02",
+     2016
+    ],
+    [
+     "2026-12-03",
+     2065
+    ],
+    [
+     "2026-12-04",
+     2116
+    ],
+    [
+     "2026-12-05",
+     2475
+    ],
+    [
+     "2026-12-06",
+     2528
+    ],
+    [
+     "2026-12-07",
+     2894
+    ],
+    [
+     "2026-12-08",
+     4402
+    ],
+    [
+     "2026-12-09",
+     5449
+    ],
+    [
+     "2026-12-10",
+     5804
+    ],
+    [
+     "2026-12-11",
+     6015
+    ],
+    [
+     "2026-12-12",
+     8203
+    ]
+   ],
+   "engagement": 0.1114,
+   "commits": 201,
+   "contributors": 4,
+   "suspect": false,
+   "adj_score": 8.18,
+   "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "MANMAY01-bug/local-llm-chat-ui",
+   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+   "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+   "language": null,
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "chatbot",
+    "desktop-ai",
+    "edge-ai",
+    "ggml"
+   ],
+   "stars": 223,
+   "forks": 50,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 223.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/349232287?v=4",
+   "score": 8.117,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     223
+    ]
+   ],
+   "engagement": 0.4484,
+   "commits": 4,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 8.117,
+   "summary": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "warpdotdev/open-factory-spec",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+   "language": null,
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "coding-agents",
+    "developer-tools",
+    "factories-as-code",
+    "open-specification"
+   ],
+   "stars": 693,
+   "forks": 41,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 524.0,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/71840468?v=4",
+   "score": 8.071,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-11",
+     169
+    ],
+    [
+     "2026-12-12",
+     693
+    ]
+   ],
+   "engagement": 0.0693,
+   "commits": 2,
+   "contributors": 9,
+   "suspect": false,
+   "adj_score": 8.071,
+   "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Koimsurai/Arke",
+   "url": "https://github.com/Koimsurai/Arke",
+   "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "language": "Rust",
+   "topics": [
+    "file-explorer",
+    "file-manager",
+    "gpui",
+    "rust",
+    "windows",
+    "windows-11"
+   ],
+   "stars": 9930,
+   "forks": 419,
+   "created": "2026-11-08",
+   "age": 34,
+   "velocity": 1689.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/132542914?v=4",
+   "score": 8.07,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-28",
+     1204
+    ],
+    [
+     "2026-11-30",
+     1759
+    ],
+    [
+     "2026-12-01",
+     2400
+    ],
+    [
+     "2026-12-02",
+     2806
+    ],
+    [
+     "2026-12-03",
+     3207
+    ],
+    [
+     "2026-12-04",
+     3513
+    ],
+    [
+     "2026-12-05",
+     3750
+    ],
+    [
+     "2026-12-06",
+     4100
+    ],
+    [
+     "2026-12-07",
+     4343
+    ],
+    [
+     "2026-12-08",
+     4696
+    ],
+    [
+     "2026-12-09",
+     5892
+    ],
+    [
+     "2026-12-10",
+     6949
+    ],
+    [
+     "2026-12-11",
+     8241
+    ],
+    [
+     "2026-12-12",
+     9930
+    ]
+   ],
+   "engagement": 0.1491,
+   "commits": 1148,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 8.07,
+   "summary": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "language": "Rust",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "stars": 18495,
+   "forks": 1467,
+   "created": "2026-12-02",
+   "age": 10,
+   "velocity": 1008.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+   "score": 8.01,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     12747
+    ],
+    [
+     "2026-12-09",
+     13998
+    ],
+    [
+     "2026-12-10",
+     15952
+    ],
+    [
+     "2026-12-11",
+     17487
+    ],
+    [
+     "2026-12-12",
+     18495
+    ]
+   ],
+   "engagement": 0.0902,
+   "commits": 319,
+   "contributors": 36,
+   "suspect": false,
+   "adj_score": 8.01,
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "language": "Rust",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "stars": 14517,
+   "forks": 466,
+   "created": "2026-10-12",
+   "age": 61,
+   "velocity": 1554.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+   "score": 7.82,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-28",
+     3094
+    ],
+    [
+     "2026-11-30",
+     3273
+    ],
+    [
+     "2026-12-01",
+     3376
+    ],
+    [
+     "2026-12-02",
+     3489
+    ],
+    [
+     "2026-12-03",
+     3606
+    ],
+    [
+     "2026-12-04",
+     3762
+    ],
+    [
+     "2026-12-05",
+     4112
+    ],
+    [
+     "2026-12-06",
+     5250
+    ],
+    [
+     "2026-12-07",
+     7130
+    ],
+    [
+     "2026-12-08",
+     8185
+    ],
+    [
+     "2026-12-09",
+     9592
+    ],
+    [
+     "2026-12-10",
+     10829
+    ],
+    [
+     "2026-12-11",
+     12963
+    ],
+    [
+     "2026-12-12",
+     14517
+    ]
+   ],
+   "engagement": 0.0566,
+   "commits": 1779,
+   "contributors": 31,
+   "suspect": false,
+   "adj_score": 7.82,
+   "summary": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "language": "Go",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "stars": 38103,
+   "forks": 13747,
+   "created": "2026-10-08",
+   "age": 65,
+   "velocity": 1515.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+   "score": 7.778,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     25162
+    ],
+    [
+     "2026-11-30",
+     25807
+    ],
+    [
+     "2026-12-01",
+     27008
+    ],
+    [
+     "2026-12-02",
+     28585
+    ],
+    [
+     "2026-12-03",
+     29977
+    ],
+    [
+     "2026-12-04",
+     31288
+    ],
+    [
+     "2026-12-05",
+     32271
+    ],
+    [
+     "2026-12-06",
+     32879
+    ],
+    [
+     "2026-12-07",
+     33463
+    ],
+    [
+     "2026-12-08",
+     34206
+    ],
+    [
+     "2026-12-09",
+     34898
+    ],
+    [
+     "2026-12-10",
+     35732
+    ],
+    [
+     "2026-12-11",
+     36588
+    ],
+    [
+     "2026-12-12",
+     38103
+    ]
+   ],
+   "engagement": 0.375,
+   "commits": 2618,
+   "contributors": 145,
+   "suspect": false,
+   "adj_score": 7.778,
+   "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "language": "Python",
+   "topics": [
+    "apple",
+    "devtools",
+    "ios-simulator",
+    "kvm",
+    "linux",
+    "macos"
+   ],
+   "stars": 2006,
+   "forks": 176,
+   "created": "2026-12-08",
+   "age": 4,
+   "velocity": 501.5,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/180309482?v=4",
+   "score": 7.774,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     2006
+    ]
+   ],
+   "engagement": 0.0937,
+   "commits": 27,
+   "contributors": 2,
+   "suspect": false,
+   "adj_score": 7.774,
+   "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "maobao-ai/banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "language": "Python",
+   "topics": [],
+   "stars": 898,
+   "forks": 77,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 373.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/7701063?v=4",
+   "score": 7.634,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-11",
+     525
+    ],
+    [
+     "2026-12-12",
+     898
+    ]
+   ],
+   "engagement": 0.0857,
+   "commits": 8,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.634,
+   "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "mrnote-ai/MRNote",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "app",
+    "crdt",
+    "docx",
+    "editor",
+    "electron"
+   ],
+   "stars": 1850,
+   "forks": 127,
+   "created": "2026-12-02",
+   "age": 10,
+   "velocity": 616.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/363962482?v=4",
+   "score": 7.441,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     313
+    ],
+    [
+     "2026-12-09",
+     364
+    ],
+    [
+     "2026-12-10",
+     1187
+    ],
+    [
+     "2026-12-11",
+     1234
+    ],
+    [
+     "2026-12-12",
+     1850
+    ]
+   ],
+   "engagement": 0.1151,
+   "commits": 22,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.441,
+   "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ampdonortrolley/antimicrox-Enhanced",
+   "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+   "description": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64.",
+   "language": null,
+   "topics": [
+    "controller",
+    "gamepad",
+    "gamepad-mapper",
+    "gyro",
+    "keybinds",
+    "macros"
+   ],
+   "stars": 477,
+   "forks": 58,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 238.5,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361027153?v=4",
+   "score": 7.416,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     477
+    ]
+   ],
+   "engagement": 0.1405,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.416,
+   "summary": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Archmorattle/ExplorerPatcher-Enhanced",
+   "url": "https://github.com/Archmorattle/ExplorerPatcher-Enhanced",
+   "description": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64.",
+   "language": null,
+   "topics": [
+    "customization",
+    "presets",
+    "rollback",
+    "shell",
+    "start-menu",
+    "taskbar"
+   ],
+   "stars": 476,
+   "forks": 55,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 238.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361015992?v=4",
+   "score": 7.413,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     476
+    ]
+   ],
+   "engagement": 0.1345,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.413,
+   "summary": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ActivistHide/BorderlessGaming-Enhanced",
+   "url": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+   "description": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP.",
+   "language": null,
+   "topics": [
+    "borderless",
+    "dpi-scaling",
+    "fullscreen",
+    "gaming",
+    "hdr",
+    "portable"
+   ],
+   "stars": 475,
+   "forks": 53,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 237.5,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361019795?v=4",
+   "score": 7.41,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     475
+    ]
+   ],
+   "engagement": 0.1305,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.41,
+   "summary": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "AmberVendorRuminate/btcrecover-Enhanced",
+   "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+   "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+   "language": null,
+   "topics": [
+    "bip39",
+    "bitcoin",
+    "electrum",
+    "gpu",
+    "offline",
+    "password-recovery"
+   ],
+   "stars": 474,
+   "forks": 51,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 237.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361041731?v=4",
+   "score": 7.407,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     474
+    ]
+   ],
+   "engagement": 0.1266,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.407,
+   "summary": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Archivelyafill/ludusavi-Enhanced",
+   "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+   "description": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+   "language": null,
+   "topics": [
+    "backup",
+    "dedup",
+    "encryption",
+    "game-saves",
+    "save-backup",
+    "sftp"
+   ],
+   "stars": 472,
+   "forks": 49,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 236.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361018539?v=4",
+   "score": 7.401,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     472
+    ]
+   ],
+   "engagement": 0.1229,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.401,
+   "summary": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "AdmiralForum50/QuickLook-Enhanced",
+   "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+   "description": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+   "language": null,
+   "topics": [
+    "archive",
+    "file-preview",
+    "fonts",
+    "heic",
+    "pdf",
+    "preview"
+   ],
+   "stars": 471,
+   "forks": 48,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 235.5,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361008695?v=4",
+   "score": 7.398,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     471
+    ]
+   ],
+   "engagement": 0.121,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.398,
+   "summary": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "agentassistantrouter/r2modman-Enhanced",
+   "url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+   "description": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64.",
+   "language": null,
+   "topics": [
+    "dependency-graph",
+    "mod-manager",
+    "offline",
+    "snapshots",
+    "thunderstore",
+    "unity"
+   ],
+   "stars": 470,
+   "forks": 47,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 235.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361008482?v=4",
+   "score": 7.396,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     470
+    ]
+   ],
+   "engagement": 0.1191,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.396,
+   "summary": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "AreaScreenSteal/Optimizer-Enhanced",
+   "url": "https://github.com/AreaScreenSteal/Optimizer-Enhanced",
+   "description": "Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64.",
+   "language": null,
+   "topics": [
+    "debloat",
+    "privacy",
+    "profiles",
+    "telemetry",
+    "tweaker",
+    "undo"
+   ],
+   "stars": 468,
+   "forks": 46,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 234.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361032898?v=4",
+   "score": 7.39,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     468
+    ]
+   ],
+   "engagement": 0.1175,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.39,
+   "summary": "Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+   "language": "TypeScript",
+   "topics": [
+    "liquid-glass",
+    "react",
+    "ui-components",
+    "webgl"
+   ],
+   "stars": 6163,
+   "forks": 324,
+   "created": "2026-10-29",
+   "age": 44,
+   "velocity": 961.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/107859927?v=4",
+   "score": 7.387,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     1737
+    ],
+    [
+     "2026-12-08",
+     2548
+    ],
+    [
+     "2026-12-09",
+     2825
+    ],
+    [
+     "2026-12-10",
+     3541
+    ],
+    [
+     "2026-12-11",
+     5202
+    ],
+    [
+     "2026-12-12",
+     6163
+    ]
+   ],
+   "engagement": 0.0557,
+   "commits": 306,
+   "contributors": 7,
+   "suspect": false,
+   "adj_score": 7.387,
+   "summary": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "AlchemistModify/Sparrow-Wallet-Enhanced",
+   "url": "https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced",
+   "description": "Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE.",
+   "language": null,
+   "topics": [
+    "bitcoin-wallet",
+    "cold-storage",
+    "hardware-wallet",
+    "privacy",
+    "psbt",
+    "self-custody"
+   ],
+   "stars": 466,
+   "forks": 47,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 233.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361019985?v=4",
+   "score": 7.384,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     466
+    ]
+   ],
+   "engagement": 0.1202,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.384,
+   "summary": "Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+   "url": "https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced",
+   "description": "Unofficial enhanced fork of vanitygen-plusplus 0.2.1 (AGPL-3.0). GUI vanity address generator, 100+ chains, GPU+CPU scheduler, verified exports, offline by default. Windows x64.",
+   "language": null,
+   "topics": [
+    "bitcoin",
+    "crypto",
+    "ethereum",
+    "generator",
+    "gpu",
+    "offline"
+   ],
+   "stars": 465,
+   "forks": 44,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 232.5,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361036189?v=4",
+   "score": 7.381,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     465
+    ]
+   ],
+   "engagement": 0.114,
+   "commits": 18,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.381,
+   "summary": "Unofficial enhanced fork of vanitygen-plusplus 0.2.1 (AGPL-3.0). GUI vanity address generator, 100+ chains, GPU+CPU scheduler, verified exports, offline by default. Windows x64.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+   "language": "HLSL",
+   "topics": [],
+   "stars": 16105,
+   "forks": 2564,
+   "created": "2026-12-05",
+   "age": 7,
+   "velocity": 487.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/365798485?v=4",
+   "score": 7.36,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     5884
+    ],
+    [
+     "2026-12-08",
+     9346
+    ],
+    [
+     "2026-12-09",
+     12069
+    ],
+    [
+     "2026-12-10",
+     14189
+    ],
+    [
+     "2026-12-11",
+     15618
+    ],
+    [
+     "2026-12-12",
+     16105
+    ]
+   ],
+   "engagement": 0.3645,
+   "commits": 1867,
+   "contributors": 235,
+   "suspect": false,
+   "adj_score": 7.36,
+   "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "language": "Python",
+   "topics": [
+    "aws-trainium",
+    "llm-inference",
+    "mixture-of-experts",
+    "neuron-sdk",
+    "nki",
+    "pytorch"
+   ],
+   "stars": 3373,
+   "forks": 1750,
+   "created": "2026-12-05",
+   "age": 7,
+   "velocity": 452.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/361869142?v=4",
+   "score": 7.272,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "migrated",
+     "text": "首个提交在 2025-07-08，比仓库创建早 515 天：老项目迁移或私有项目首次公开"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-09",
+     1259
+    ],
+    [
+     "2026-12-10",
+     2392
+    ],
+    [
+     "2026-12-11",
+     2921
+    ],
+    [
+     "2026-12-12",
+     3373
+    ]
+   ],
+   "engagement": 0.5218,
+   "commits": 142,
+   "contributors": 24,
+   "first_commit": "2025-07-08",
+   "suspect": false,
+   "adj_score": 7.272,
+   "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-based-learning",
+    "game-development"
+   ],
+   "stars": 6221,
+   "forks": 578,
+   "created": "2026-12-06",
+   "age": 6,
+   "velocity": 412.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+   "score": 7.253,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     725
+    ],
+    [
+     "2026-12-08",
+     2412
+    ],
+    [
+     "2026-12-09",
+     3569
+    ],
+    [
+     "2026-12-10",
+     4726
+    ],
+    [
+     "2026-12-11",
+     5809
+    ],
+    [
+     "2026-12-12",
+     6221
+    ]
+   ],
+   "engagement": 0.0974,
+   "commits": 90,
+   "contributors": 14,
+   "suspect": false,
+   "adj_score": 7.253,
+   "summary": "Game-Anything: Play Games. Learn Anything",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "facebookresearch/universal-brain",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "stars": 1376,
+   "forks": 174,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 269.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16943930?v=4",
+   "score": 7.215,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     379
+    ],
+    [
+     "2026-12-11",
+     1107
+    ],
+    [
+     "2026-12-12",
+     1376
+    ]
+   ],
+   "engagement": 0.1461,
+   "commits": 1,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.215,
+   "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "letaidowaht/threads-themes",
+   "url": "https://github.com/letaidowaht/threads-themes",
+   "description": "For work.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 121,
+   "forks": 11,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 121.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/365388362?v=4",
+   "score": 7.206,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     121
+    ]
+   ],
+   "engagement": 0.1736,
+   "commits": 32,
+   "contributors": 4,
+   "suspect": false,
+   "adj_score": 7.206,
+   "summary": "For work.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "seg6/underlay",
+   "url": "https://github.com/seg6/underlay",
+   "description": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+   "language": "Rust",
+   "topics": [],
+   "stars": 121,
+   "forks": 8,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 121.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/102667750?v=4",
+   "score": 7.206,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     121
+    ]
+   ],
+   "engagement": 0.124,
+   "commits": 148,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.206,
+   "summary": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "topics": [],
+   "stars": 60709,
+   "forks": 7001,
+   "created": "2026-09-24",
+   "age": 79,
+   "velocity": 902.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
+   "score": 7.189,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     49209
+    ],
+    [
+     "2026-11-30",
+     49209
+    ],
+    [
+     "2026-12-01",
+     49530
+    ],
+    [
+     "2026-12-02",
+     49842
+    ],
+    [
+     "2026-12-03",
+     50108
+    ],
+    [
+     "2026-12-04",
+     50372
+    ],
+    [
+     "2026-12-05",
+     51033
+    ],
+    [
+     "2026-12-06",
+     52018
+    ],
+    [
+     "2026-12-07",
+     53901
+    ],
+    [
+     "2026-12-08",
+     56237
+    ],
+    [
+     "2026-12-09",
+     57797
+    ],
+    [
+     "2026-12-10",
+     58868
+    ],
+    [
+     "2026-12-11",
+     59807
+    ],
+    [
+     "2026-12-12",
+     60709
+    ]
+   ],
+   "engagement": 0.1989,
+   "commits": 11368,
+   "contributors": 470,
+   "suspect": false,
+   "adj_score": 7.189,
+   "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "language": "Python",
+   "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents"
+   ],
+   "stars": 10494,
+   "forks": 792,
+   "created": "2026-11-17",
+   "age": 25,
+   "velocity": 679.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+   "score": 7.174,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-04",
+     1135
+    ],
+    [
+     "2026-12-05",
+     1735
+    ],
+    [
+     "2026-12-06",
+     2541
+    ],
+    [
+     "2026-12-07",
+     3565
+    ],
+    [
+     "2026-12-08",
+     5973
+    ],
+    [
+     "2026-12-09",
+     8229
+    ],
+    [
+     "2026-12-10",
+     9290
+    ],
+    [
+     "2026-12-11",
+     9815
+    ],
+    [
+     "2026-12-12",
+     10494
+    ]
+   ],
+   "engagement": 0.0986,
+   "commits": 177,
+   "contributors": 23,
+   "suspect": false,
+   "adj_score": 7.174,
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "language": "Rust",
+   "topics": [],
+   "stars": 2514,
+   "forks": 301,
+   "created": "2026-12-07",
+   "age": 5,
+   "velocity": 336.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/87082093?v=4",
+   "score": 7.121,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     382
+    ],
+    [
+     "2026-12-09",
+     1286
+    ],
+    [
+     "2026-12-10",
+     1828
+    ],
+    [
+     "2026-12-11",
+     2178
+    ],
+    [
+     "2026-12-12",
+     2514
+    ]
+   ],
+   "engagement": 0.1388,
+   "commits": 11,
+   "contributors": 10,
+   "suspect": false,
+   "adj_score": 7.121,
+   "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "maobao-ai/banana3-3d-poster",
+   "url": "https://github.com/maobao-ai/banana3-3d-poster",
+   "description": "Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth, zero AI morphing. (Antigravity Agent Skill)",
+   "language": "Python",
+   "topics": [],
+   "stars": 114,
+   "forks": 14,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 114.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/7701063?v=4",
+   "score": 7.117,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     114
+    ]
+   ],
+   "engagement": 0.1228,
+   "commits": 10,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 7.117,
+   "summary": "Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth, zero AI morphing. (Antigravity Agent Skill)",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "google/anneal",
+   "url": "https://github.com/google/anneal",
+   "description": "Formal verification for Rust programs in Lean 4",
+   "language": "Lean",
+   "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+   ],
+   "stars": 4375,
+   "forks": 137,
+   "created": "2026-11-24",
+   "age": 18,
+   "velocity": 522.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+   "score": 6.997,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-09",
+     819
+    ],
+    [
+     "2026-12-10",
+     2735
+    ],
+    [
+     "2026-12-11",
+     3853
+    ],
+    [
+     "2026-12-12",
+     4375
+    ]
+   ],
+   "engagement": 0.0638,
+   "commits": 1161,
+   "contributors": 5,
+   "suspect": false,
+   "adj_score": 6.997,
+   "summary": "Formal verification for Rust programs in Lean 4",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Zagitta/gpu-unlock",
+   "url": "https://github.com/Zagitta/gpu-unlock",
+   "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+   "language": "C",
+   "topics": [],
+   "stars": 23540,
+   "forks": 2444,
+   "created": "2026-10-18",
+   "age": 55,
+   "velocity": 700.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/865977?v=4",
+   "score": 6.994,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     21502
+    ],
+    [
+     "2026-11-30",
+     21559
+    ],
+    [
+     "2026-12-01",
+     21653
+    ],
+    [
+     "2026-12-02",
+     21721
+    ],
+    [
+     "2026-12-03",
+     21817
+    ],
+    [
+     "2026-12-04",
+     21890
+    ],
+    [
+     "2026-12-05",
+     21945
+    ],
+    [
+     "2026-12-06",
+     22006
+    ],
+    [
+     "2026-12-07",
+     22076
+    ],
+    [
+     "2026-12-08",
+     22141
+    ],
+    [
+     "2026-12-09",
+     22244
+    ],
+    [
+     "2026-12-10",
+     22372
+    ],
+    [
+     "2026-12-11",
+     22840
+    ],
+    [
+     "2026-12-12",
+     23540
+    ]
+   ],
+   "engagement": 0.1208,
+   "commits": 37,
+   "contributors": 7,
+   "suspect": false,
+   "adj_score": 6.994,
+   "summary": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "CustodianSpire/Lossless-Scaling-2026",
+   "url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": null,
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-patched"
+   ],
+   "stars": 466,
+   "forks": 1,
+   "created": "2026-12-11",
+   "age": 1,
+   "velocity": 466.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/334924673?v=4",
+   "score": 9.219,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "suspect",
+     "text": "互动率仅 0.2%（正常项目 6%–40%）"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-12",
+     466
+    ]
+   ],
+   "engagement": 0.0021,
+   "commits": 3,
+   "contributors": 1,
+   "suspect": true,
+   "adj_score": 2.766,
+   "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 1513,
+   "forks": 36,
+   "created": "2026-12-10",
+   "age": 2,
+   "velocity": 752.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+   "score": 8.966,
+   "default_branch": "dev",
+   "flags": [
+    {
+     "kind": "suspect",
+     "text": "互动率仅 3.3%（正常项目 6%–40%）"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-11",
+     761
+    ],
+    [
+     "2026-12-12",
+     1513
+    ]
+   ],
+   "engagement": 0.033,
+   "commits": 125,
+   "contributors": 14,
+   "suspect": true,
+   "adj_score": 2.69,
+   "summary": "Deterministic simulation and model-based testing. Verify your code.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "QwenLM/Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "description": "",
+   "language": null,
+   "topics": [],
+   "stars": 2618,
+   "forks": 95,
+   "created": "2026-12-08",
+   "age": 4,
+   "velocity": 1166.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
+   "score": 8.828,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "suspect",
+     "text": "互动率仅 4.9%（正常项目 6%–40%）"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-11",
+     1452
+    ],
+    [
+     "2026-12-12",
+     2618
+    ]
+   ],
+   "engagement": 0.0485,
+   "commits": 20,
+   "contributors": 7,
+   "suspect": true,
+   "adj_score": 2.648,
+   "summary": "",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "antfu/sketch-svg-match",
+   "url": "https://github.com/antfu/sketch-svg-match",
+   "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+   "language": "TypeScript",
+   "topics": [
+    "freehand",
+    "icon-search",
+    "matching",
+    "search",
+    "sketch",
+    "svg"
+   ],
+   "stars": 320,
+   "forks": 15,
+   "created": "2026-12-09",
+   "age": 3,
+   "velocity": 178.0,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/11247099?v=4",
+   "score": 6.685,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "suspect",
+     "text": "互动率仅 4.7%（正常项目 6%–40%）"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-11",
+     142
+    ],
+    [
+     "2026-12-12",
+     320
+    ]
+   ],
+   "engagement": 0.0469,
+   "commits": 13,
+   "contributors": 2,
+   "suspect": true,
+   "adj_score": 2.005,
+   "summary": "Freehand sketch and visual similarity matching engine for SVG icons",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Ebony-Vinyl/dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "stars": 97267,
+   "forks": 2811,
+   "created": "2026-09-24",
+   "age": 79,
+   "velocity": 421.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+   "score": 6.385,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "suspect",
+     "text": "互动率仅 3.7%（正常项目 6%–40%）"
+    }
+   ],
+   "trend": [
+    [
+     "2026-11-29",
+     90677
+    ],
+    [
+     "2026-11-30",
+     90677
+    ],
+    [
+     "2026-12-01",
+     91438
+    ],
+    [
+     "2026-12-02",
+     92220
+    ],
+    [
+     "2026-12-03",
+     92969
+    ],
+    [
+     "2026-12-04",
+     93648
+    ],
+    [
+     "2026-12-05",
+     94218
+    ],
+    [
+     "2026-12-06",
+     94808
+    ],
+    [
+     "2026-12-07",
+     95267
+    ],
+    [
+     "2026-12-08",
+     95663
+    ],
+    [
+     "2026-12-09",
+     96086
+    ],
+    [
+     "2026-12-10",
+     96463
+    ],
+    [
+     "2026-12-11",
+     96846
+    ],
+    [
+     "2026-12-12",
+     97267
+    ]
+   ],
+   "engagement": 0.0367,
+   "commits": 1401,
+   "contributors": 53,
+   "suspect": true,
+   "adj_score": 1.915,
+   "summary": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  }
+ ],
+ "rising": [
+  {
+   "name": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "topics": [],
+   "stars": 11326,
+   "forks": 1101,
+   "created": "2026-07-18",
+   "age": 147,
+   "velocity": 1259.6,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?u=283210bae7b9e89fb66c23c57b1eae3f237c8e4f&v=4",
+   "score": 23.808,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     7325
+    ],
+    [
+     "2026-12-08",
+     8839
+    ],
+    [
+     "2026-12-09",
+     10043
+    ],
+    [
+     "2026-12-10",
+     10589
+    ],
+    [
+     "2026-12-11",
+     10992
+    ],
+    [
+     "2026-12-12",
+     11326
+    ]
+   ],
+   "rising": {
+    "ratio": 0.11121,
+    "accel": 16.3,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.1096,
+   "commits": 13,
+   "contributors": 3,
+   "suspect": false,
+   "adj_score": 23.808,
+   "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "usemoss/moss",
+   "url": "https://github.com/usemoss/moss",
+   "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "ai-infra",
+    "real-time",
+    "voice-ai",
+    "inference",
+    "llm"
+   ],
+   "stars": 4563,
+   "forks": 1762,
+   "created": "2025-10-04",
+   "age": 434,
+   "velocity": 547,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/197452566?v=4",
+   "score": 21.834,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     4563
+    ]
+   ],
+   "rising": {
+    "ratio": 0.11988,
+    "accel": 52.0,
+    "release": "v0.18.0",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.4138,
+   "commits": 306,
+   "contributors": 38,
+   "suspect": false,
+   "adj_score": 21.834,
+   "summary": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "language": "TypeScript",
+   "topics": [
+    "coding-agents",
+    "harness",
+    "minimax"
+   ],
+   "stars": 3337,
+   "forks": 495,
+   "created": "2026-06-01",
+   "age": 194,
+   "velocity": 413,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/194880281?v=4",
+   "score": 21.199,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-11",
+     2995
+    ],
+    [
+     "2026-12-12",
+     3337
+    ]
+   ],
+   "rising": {
+    "ratio": 0.12376,
+    "accel": 24.0,
+    "release": "v0.8.5",
+    "release_date": "2026-12-07"
+   },
+   "engagement": 0.2925,
+   "commits": 193,
+   "contributors": 24,
+   "suspect": false,
+   "adj_score": 21.199,
+   "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "topics": [],
+   "stars": 17608,
+   "forks": 1504,
+   "created": "2026-06-12",
+   "age": 183,
+   "velocity": 1083.9,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+   "score": 17.34,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     9730
+    ],
+    [
+     "2026-12-06",
+     9819
+    ],
+    [
+     "2026-12-07",
+     10646
+    ],
+    [
+     "2026-12-08",
+     11796
+    ],
+    [
+     "2026-12-09",
+     13111
+    ],
+    [
+     "2026-12-10",
+     14840
+    ],
+    [
+     "2026-12-11",
+     16501
+    ],
+    [
+     "2026-12-12",
+     17608
+    ]
+   ],
+   "rising": {
+    "ratio": 0.06155,
+    "accel": 11.3,
+    "release": "@magnitudedev/cli@0.3.28",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1044,
+   "commits": 4005,
+   "contributors": 28,
+   "suspect": false,
+   "adj_score": 17.34,
+   "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "flectar/mail",
+   "url": "https://github.com/flectar/mail",
+   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "language": "Rust",
+   "topics": [
+    "android",
+    "caldav",
+    "calendar",
+    "contacts",
+    "cross-platform",
+    "desktop-app"
+   ],
+   "stars": 4002,
+   "forks": 352,
+   "created": "2026-09-03",
+   "age": 100,
+   "velocity": 265.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/92962995?v=4",
+   "score": 14.384,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-01",
+     1710
+    ],
+    [
+     "2026-12-08",
+     3016
+    ],
+    [
+     "2026-12-09",
+     3562
+    ],
+    [
+     "2026-12-10",
+     3764
+    ],
+    [
+     "2026-12-11",
+     3899
+    ],
+    [
+     "2026-12-12",
+     4002
+    ]
+   ],
+   "rising": {
+    "ratio": 0.06632,
+    "accel": 6.6,
+    "release": "v0.1.0-beta.1",
+    "release_date": "2026-12-03"
+   },
+   "engagement": 0.1564,
+   "commits": 3155,
+   "contributors": 30,
+   "suspect": false,
+   "adj_score": 14.384,
+   "summary": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "language": "TypeScript",
+   "topics": [
+    "ai-chat",
+    "image-generation",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "privacy"
+   ],
+   "stars": 7991,
+   "forks": 1124,
+   "created": "2026-03-24",
+   "age": 263,
+   "velocity": 440.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/224399100?u=fe3066836d6caed0375cdb2fe61a6f2499224af3&v=4",
+   "score": 14.297,
+   "default_branch": "master",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     4795
+    ],
+    [
+     "2026-11-30",
+     4795
+    ],
+    [
+     "2026-12-01",
+     4817
+    ],
+    [
+     "2026-12-02",
+     4839
+    ],
+    [
+     "2026-12-03",
+     4857
+    ],
+    [
+     "2026-12-04",
+     4868
+    ],
+    [
+     "2026-12-05",
+     4888
+    ],
+    [
+     "2026-12-06",
+     4954
+    ],
+    [
+     "2026-12-07",
+     5135
+    ],
+    [
+     "2026-12-08",
+     5194
+    ],
+    [
+     "2026-12-09",
+     5500
+    ],
+    [
+     "2026-12-10",
+     6346
+    ],
+    [
+     "2026-12-11",
+     7404
+    ],
+    [
+     "2026-12-12",
+     7991
+    ]
+   ],
+   "rising": {
+    "ratio": 0.05512,
+    "accel": 14.5,
+    "release": "v3.1.6",
+    "release_date": "2026-12-08"
+   },
+   "engagement": 0.1709,
+   "commits": 4277,
+   "contributors": 13,
+   "suspect": false,
+   "adj_score": 14.297,
+   "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "zed-industries/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "language": "Rust",
+   "topics": [
+    "cross-platform",
+    "desktop",
+    "gpu",
+    "gpu-acceleration",
+    "gpui",
+    "gui"
+   ],
+   "stars": 5411,
+   "forks": 256,
+   "created": "2022-06-20",
+   "age": 1636,
+   "velocity": 326.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/79345384?v=4",
+   "score": 14.224,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "migrated",
+     "text": "首个提交在 2021-02-20，比仓库创建早 485 天：老项目迁移或私有项目首次公开"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-11",
+     4548
+    ],
+    [
+     "2026-12-12",
+     5411
+    ]
+   ],
+   "rising": {
+    "ratio": 0.06033,
+    "accel": 98.7,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.0996,
+   "commits": 6163,
+   "contributors": 279,
+   "first_commit": "2021-02-20",
+   "suspect": false,
+   "adj_score": 14.224,
+   "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "langchain",
+    "langgraph"
+   ],
+   "stars": 11047,
+   "forks": 2025,
+   "created": "2025-06-06",
+   "age": 554,
+   "velocity": 535.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+   "score": 13.837,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     7194
+    ],
+    [
+     "2026-12-07",
+     7837
+    ],
+    [
+     "2026-12-08",
+     8542
+    ],
+    [
+     "2026-12-09",
+     9222
+    ],
+    [
+     "2026-12-10",
+     9968
+    ],
+    [
+     "2026-12-11",
+     10649
+    ],
+    [
+     "2026-12-12",
+     11047
+    ]
+   ],
+   "rising": {
+    "ratio": 0.04847,
+    "accel": 26.9,
+    "release": "v2.2.2",
+    "release_date": "2026-10-28"
+   },
+   "engagement": 0.2051,
+   "commits": 2189,
+   "contributors": 23,
+   "suspect": false,
+   "adj_score": 13.837,
+   "summary": "Autonomous Hacking Agent for Red Team",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "generative-ui",
+    "ai",
+    "agent",
+    "javascript",
+    "llm"
+   ],
+   "stars": 22783,
+   "forks": 1766,
+   "created": "2024-12-02",
+   "age": 740,
+   "velocity": 846.9,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
+   "score": 13.0,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     17205
+    ],
+    [
+     "2026-12-06",
+     18230
+    ],
+    [
+     "2026-12-07",
+     19325
+    ],
+    [
+     "2026-12-08",
+     20613
+    ],
+    [
+     "2026-12-09",
+     21557
+    ],
+    [
+     "2026-12-10",
+     22078
+    ],
+    [
+     "2026-12-11",
+     22445
+    ],
+    [
+     "2026-12-12",
+     22783
+    ]
+   ],
+   "rising": {
+    "ratio": 0.03717,
+    "accel": 27.5,
+    "release": "@openuidev/dashboard-library@1.2.0",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.0912,
+   "commits": 1304,
+   "contributors": 66,
+   "suspect": false,
+   "adj_score": 13.0,
+   "summary": "The Open Standard for Generative UI",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "language": "TypeScript",
+   "topics": [
+    "crm",
+    "nextjs",
+    "no-code",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox"
+   ],
+   "stars": 4401,
+   "forks": 7900,
+   "created": "2026-04-16",
+   "age": 240,
+   "velocity": 213.9,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/61235555?u=819f942c9adb88c61c61391d6f3d75b37e0f9475&v=4",
+   "score": 11.837,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-06",
+     3275
+    ],
+    [
+     "2026-12-07",
+     3586
+    ],
+    [
+     "2026-12-08",
+     3847
+    ],
+    [
+     "2026-12-09",
+     3934
+    ],
+    [
+     "2026-12-10",
+     4110
+    ],
+    [
+     "2026-12-11",
+     4321
+    ],
+    [
+     "2026-12-12",
+     4401
+    ]
+   ],
+   "rising": {
+    "ratio": 0.04859,
+    "accel": 11.7,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 1.8357,
+   "commits": 1013,
+   "contributors": 23,
+   "suspect": false,
+   "adj_score": 11.837,
+   "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "xtool-org/xtool",
+   "url": "https://github.com/xtool-org/xtool",
+   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+   "language": "Swift",
+   "topics": [
+    "ios",
+    "linux",
+    "swift",
+    "swift-package-manager",
+    "windows",
+    "xcode"
+   ],
+   "stars": 17490,
+   "forks": 1188,
+   "created": "2024-11-17",
+   "age": 755,
+   "velocity": 530,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/210473630?v=4",
+   "score": 10.923,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "migrated",
+     "text": "首个提交在 2017-04-28，比仓库创建早 2760 天：老项目迁移或私有项目首次公开"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-12",
+     17490
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0303,
+    "accel": 22.9,
+    "release": "1.24.0",
+    "release_date": "2026-10-26"
+   },
+   "engagement": 0.0816,
+   "commits": 458,
+   "contributors": 27,
+   "first_commit": "2017-04-28",
+   "suspect": false,
+   "adj_score": 10.923,
+   "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "genspark-ai/genoffice",
+   "url": "https://github.com/genspark-ai/genoffice",
+   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+   "language": "TypeScript",
+   "topics": [
+    "office-suite",
+    "ai-agent",
+    "ai",
+    "spreadsheet",
+    "pdf-editor",
+    "docx"
+   ],
+   "stars": 14460,
+   "forks": 1951,
+   "created": "2026-07-31",
+   "age": 134,
+   "velocity": 445,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/242390443?v=4",
+   "score": 10.702,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     13781
+    ],
+    [
+     "2026-12-11",
+     14179
+    ],
+    [
+     "2026-12-12",
+     14460
+    ]
+   ],
+   "rising": {
+    "ratio": 0.03077,
+    "accel": 4.1,
+    "release": "v0.14.625",
+    "release_date": "2026-12-09"
+   },
+   "engagement": 0.218,
+   "commits": 1648,
+   "contributors": 104,
+   "suspect": false,
+   "adj_score": 10.702,
+   "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "dmtrKovalenko/fframes",
+   "url": "https://github.com/dmtrKovalenko/fframes",
+   "description": "programmatic video rendering framework that is actually fast",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "motion-graphics",
+    "remotion",
+    "video"
+   ],
+   "stars": 6785,
+   "forks": 226,
+   "created": "2021-11-22",
+   "age": 1846,
+   "velocity": 249.7,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16926049?u=c1ecf1b3524dfafac1e9a68e6dfb007d72232414&v=4",
+   "score": 10.598,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     5201
+    ],
+    [
+     "2026-12-06",
+     5757
+    ],
+    [
+     "2026-12-07",
+     6085
+    ],
+    [
+     "2026-12-08",
+     6322
+    ],
+    [
+     "2026-12-09",
+     6452
+    ],
+    [
+     "2026-12-10",
+     6533
+    ],
+    [
+     "2026-12-11",
+     6616
+    ],
+    [
+     "2026-12-12",
+     6785
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0368,
+    "accel": 67.9,
+    "release": "v1.4.4",
+    "release_date": "2026-12-07"
+   },
+   "engagement": 0.0506,
+   "commits": 346,
+   "contributors": 451,
+   "suspect": false,
+   "adj_score": 10.598,
+   "summary": "programmatic video rendering framework that is actually fast",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "cold-email",
+    "prospecting",
+    "python"
+   ],
+   "stars": 10614,
+   "forks": 2116,
+   "created": "2026-03-12",
+   "age": 275,
+   "velocity": 321.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/249879463?u=7d2755be91d705fb6d4887eb292b74468e8f483c&v=4",
+   "score": 10.042,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     7628
+    ],
+    [
+     "2026-11-30",
+     7628
+    ],
+    [
+     "2026-12-01",
+     7684
+    ],
+    [
+     "2026-12-02",
+     7765
+    ],
+    [
+     "2026-12-03",
+     7885
+    ],
+    [
+     "2026-12-04",
+     8120
+    ],
+    [
+     "2026-12-05",
+     8365
+    ],
+    [
+     "2026-12-06",
+     8548
+    ],
+    [
+     "2026-12-07",
+     8776
+    ],
+    [
+     "2026-12-08",
+     8970
+    ],
+    [
+     "2026-12-09",
+     9223
+    ],
+    [
+     "2026-12-10",
+     9815
+    ],
+    [
+     "2026-12-11",
+     10337
+    ],
+    [
+     "2026-12-12",
+     10614
+    ]
+   ],
+   "rising": {
+    "ratio": 0.03024,
+    "accel": 8.3,
+    "release": "v0.5.0",
+    "release_date": "2026-11-25"
+   },
+   "engagement": 0.2081,
+   "commits": 586,
+   "contributors": 38,
+   "suspect": false,
+   "adj_score": 10.042,
+   "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "language": "TypeScript",
+   "topics": [
+    "claude-code",
+    "codex",
+    "ghostty",
+    "terminal",
+    "opencode",
+    "orchestration"
+   ],
+   "stars": 175814,
+   "forks": 11327,
+   "created": "2026-03-17",
+   "age": 270,
+   "velocity": 2796.9,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+   "score": 10.01,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     145219
+    ],
+    [
+     "2026-11-30",
+     145223
+    ],
+    [
+     "2026-12-01",
+     147348
+    ],
+    [
+     "2026-12-02",
+     149487
+    ],
+    [
+     "2026-12-03",
+     151705
+    ],
+    [
+     "2026-12-04",
+     154296
+    ],
+    [
+     "2026-12-05",
+     156502
+    ],
+    [
+     "2026-12-06",
+     158295
+    ],
+    [
+     "2026-12-07",
+     160271
+    ],
+    [
+     "2026-12-08",
+     163320
+    ],
+    [
+     "2026-12-09",
+     166514
+    ],
+    [
+     "2026-12-10",
+     169463
+    ],
+    [
+     "2026-12-11",
+     172802
+    ],
+    [
+     "2026-12-12",
+     175814
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01591,
+    "accel": 4.3,
+    "release": "v1.4.306",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1732,
+   "commits": 31085,
+   "contributors": 1340,
+   "suspect": false,
+   "adj_score": 10.01,
+   "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "language": "Python",
+   "topics": [
+    "qq",
+    "openai",
+    "agent",
+    "llm",
+    "wechat",
+    "telegram"
+   ],
+   "stars": 23059,
+   "forks": 2221,
+   "created": "2022-12-07",
+   "age": 1466,
+   "velocity": 478.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
+   "score": 8.886,
+   "default_branch": "master",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     19831
+    ],
+    [
+     "2026-12-09",
+     20095
+    ],
+    [
+     "2026-12-10",
+     20630
+    ],
+    [
+     "2026-12-11",
+     21780
+    ],
+    [
+     "2026-12-12",
+     23059
+    ]
+   ],
+   "rising": {
+    "ratio": 0.02073,
+    "accel": 30.4,
+    "release": "v4.12.1",
+    "release_date": "2026-12-08"
+   },
+   "engagement": 0.1771,
+   "commits": 6499,
+   "contributors": 128,
+   "suspect": false,
+   "adj_score": 8.886,
+   "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": "",
+   "language": "Python",
+   "topics": [],
+   "stars": 23206,
+   "forks": 3434,
+   "created": "2026-07-20",
+   "age": 145,
+   "velocity": 417.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/3710007?u=4c1b9232e08bfc56050a7f9ce6643b7ccf23ff14&v=4",
+   "score": 8.091,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     19688
+    ],
+    [
+     "2026-11-30",
+     19688
+    ],
+    [
+     "2026-12-01",
+     19737
+    ],
+    [
+     "2026-12-02",
+     19758
+    ],
+    [
+     "2026-12-03",
+     19790
+    ],
+    [
+     "2026-12-04",
+     20124
+    ],
+    [
+     "2026-12-05",
+     20418
+    ],
+    [
+     "2026-12-06",
+     20833
+    ],
+    [
+     "2026-12-07",
+     21376
+    ],
+    [
+     "2026-12-08",
+     21925
+    ],
+    [
+     "2026-12-09",
+     22186
+    ],
+    [
+     "2026-12-10",
+     22555
+    ],
+    [
+     "2026-12-11",
+     22921
+    ],
+    [
+     "2026-12-12",
+     23206
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01797,
+    "accel": 2.6,
+    "release": "v0.3.1",
+    "release_date": "2026-10-05"
+   },
+   "engagement": 0.1672,
+   "commits": 1285,
+   "contributors": 64,
+   "suspect": false,
+   "adj_score": 8.091,
+   "summary": "",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "stars": 97104,
+   "forks": 16504,
+   "created": "2026-02-08",
+   "age": 307,
+   "velocity": 1222,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+   "score": 7.975,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     83951
+    ],
+    [
+     "2026-11-30",
+     83952
+    ],
+    [
+     "2026-12-01",
+     85067
+    ],
+    [
+     "2026-12-02",
+     86272
+    ],
+    [
+     "2026-12-03",
+     87421
+    ],
+    [
+     "2026-12-04",
+     88546
+    ],
+    [
+     "2026-12-05",
+     89503
+    ],
+    [
+     "2026-12-06",
+     90311
+    ],
+    [
+     "2026-12-07",
+     91188
+    ],
+    [
+     "2026-12-08",
+     92427
+    ],
+    [
+     "2026-12-09",
+     93582
+    ],
+    [
+     "2026-12-10",
+     94719
+    ],
+    [
+     "2026-12-11",
+     95890
+    ],
+    [
+     "2026-12-12",
+     97104
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01258,
+    "accel": 3.9,
+    "release": "v0.1.15",
+    "release_date": "2026-12-08"
+   },
+   "engagement": 0.3047,
+   "commits": 18600,
+   "contributors": 1660,
+   "suspect": false,
+   "adj_score": 7.975,
+   "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns",
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "memory",
+    "agents",
+    "ai-memory"
+   ],
+   "stars": 70823,
+   "forks": 8712,
+   "created": "2025-10-30",
+   "age": 408,
+   "velocity": 894.3,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
+   "score": 7.638,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-10",
+     68366
+    ],
+    [
+     "2026-12-11",
+     69679
+    ],
+    [
+     "2026-12-12",
+     70823
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01263,
+    "accel": 5.2,
+    "release": "v1.3.2",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.1591,
+   "commits": 4548,
+   "contributors": 290,
+   "suspect": false,
+   "adj_score": 7.638,
+   "summary": "Hindsight: Agent Memory That Learns",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "description": "The open-source CapCut alternative (with MCP).",
+   "language": "Rust",
+   "topics": [
+    "free-video-editor",
+    "non-linear-editor",
+    "open-source-video-editor",
+    "video-editing-software",
+    "video-editing",
+    "video-editing-automation"
+   ],
+   "stars": 26509,
+   "forks": 3291,
+   "created": "2026-08-25",
+   "age": 109,
+   "velocity": 379,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?u=2c467a05644e12a02b5f546c9d92eb1a7b8f6ba6&v=4",
+   "score": 7.103,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-17",
+     18137
+    ],
+    [
+     "2026-11-18",
+     18392
+    ],
+    [
+     "2026-11-19",
+     18669
+    ],
+    [
+     "2026-11-20",
+     18967
+    ],
+    [
+     "2026-11-21",
+     19219
+    ],
+    [
+     "2026-11-22",
+     19433
+    ],
+    [
+     "2026-12-05",
+     24658
+    ],
+    [
+     "2026-12-06",
+     24891
+    ],
+    [
+     "2026-12-07",
+     25065
+    ],
+    [
+     "2026-12-08",
+     25246
+    ],
+    [
+     "2026-12-09",
+     25391
+    ],
+    [
+     "2026-12-10",
+     25734
+    ],
+    [
+     "2026-12-11",
+     26219
+    ],
+    [
+     "2026-12-12",
+     26509
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0143,
+    "accel": 1.6,
+    "release": "v0.2.14",
+    "release_date": "2026-12-09"
+   },
+   "engagement": 0.1549,
+   "commits": 1871,
+   "contributors": 64,
+   "suspect": false,
+   "adj_score": 7.103,
+   "summary": "The open-source CapCut alternative (with MCP).",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "topics": [
+    "claude",
+    "claude-code",
+    "claude-code-plugins",
+    "mcp",
+    "skills",
+    "codex"
+   ],
+   "stars": 36838,
+   "forks": 2495,
+   "created": "2026-02-23",
+   "age": 292,
+   "velocity": 468,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6067714?u=263fd8c4c1dda349256475eeeeda265ab95c2095&v=4",
+   "score": 6.933,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     34605
+    ],
+    [
+     "2026-11-30",
+     34605
+    ],
+    [
+     "2026-12-01",
+     34632
+    ],
+    [
+     "2026-12-02",
+     34660
+    ],
+    [
+     "2026-12-03",
+     34702
+    ],
+    [
+     "2026-12-04",
+     34729
+    ],
+    [
+     "2026-12-05",
+     34812
+    ],
+    [
+     "2026-12-06",
+     34869
+    ],
+    [
+     "2026-12-07",
+     34921
+    ],
+    [
+     "2026-12-08",
+     35036
+    ],
+    [
+     "2026-12-09",
+     35146
+    ],
+    [
+     "2026-12-10",
+     35402
+    ],
+    [
+     "2026-12-11",
+     35860
+    ],
+    [
+     "2026-12-12",
+     36838
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0127,
+    "accel": 3.7,
+    "release": "v2.2.14",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.0921,
+   "commits": 4934,
+   "contributors": 113,
+   "suspect": false,
+   "adj_score": 6.933,
+   "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "nightly-labs/openbot",
+   "url": "https://github.com/nightly-labs/openbot",
+   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "bun",
+    "codex",
+    "electron",
+    "local-first",
+    "macos"
+   ],
+   "stars": 16311,
+   "forks": 1599,
+   "created": "2026-08-12",
+   "age": 122,
+   "velocity": 238.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/100160810?v=4",
+   "score": 6.615,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     12614
+    ],
+    [
+     "2026-11-30",
+     12614
+    ],
+    [
+     "2026-12-01",
+     13012
+    ],
+    [
+     "2026-12-02",
+     13380
+    ],
+    [
+     "2026-12-03",
+     13759
+    ],
+    [
+     "2026-12-04",
+     14045
+    ],
+    [
+     "2026-12-05",
+     14333
+    ],
+    [
+     "2026-12-06",
+     14594
+    ],
+    [
+     "2026-12-07",
+     14826
+    ],
+    [
+     "2026-12-08",
+     15115
+    ],
+    [
+     "2026-12-09",
+     15412
+    ],
+    [
+     "2026-12-10",
+     15767
+    ],
+    [
+     "2026-12-11",
+     16073
+    ],
+    [
+     "2026-12-12",
+     16311
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01459,
+    "accel": 1.8,
+    "release": "v0.88.0",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 1.3298,
+   "commits": 7337,
+   "contributors": 64,
+   "suspect": false,
+   "adj_score": 6.615,
+   "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "language": "Python",
+   "topics": [
+    "audio-processing",
+    "captions",
+    "ffmpeg",
+    "subtitles",
+    "video",
+    "video-editing"
+   ],
+   "stars": 15999,
+   "forks": 1219,
+   "created": "2026-09-03",
+   "age": 100,
+   "velocity": 232.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/20648875?u=84f861929de1c0a2393c783cda80041ca725f657&v=4",
+   "score": 6.564,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     12670
+    ],
+    [
+     "2026-11-30",
+     12670
+    ],
+    [
+     "2026-12-01",
+     13038
+    ],
+    [
+     "2026-12-02",
+     13389
+    ],
+    [
+     "2026-12-03",
+     13721
+    ],
+    [
+     "2026-12-04",
+     14022
+    ],
+    [
+     "2026-12-05",
+     14285
+    ],
+    [
+     "2026-12-06",
+     14514
+    ],
+    [
+     "2026-12-07",
+     14752
+    ],
+    [
+     "2026-12-08",
+     15002
+    ],
+    [
+     "2026-12-09",
+     15234
+    ],
+    [
+     "2026-12-10",
+     15506
+    ],
+    [
+     "2026-12-11",
+     15767
+    ],
+    [
+     "2026-12-12",
+     15999
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0145,
+    "accel": 1.5,
+    "release": "v4.40.16",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.0939,
+   "commits": 1147,
+   "contributors": 31,
+   "suspect": false,
+   "adj_score": 6.564,
+   "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "topics": [
+    "environment-variables",
+    "secret-management",
+    "secrets",
+    "security",
+    "open-source",
+    "secret-manager"
+   ],
+   "stars": 33777,
+   "forks": 2940,
+   "created": "2022-08-05",
+   "age": 1590,
+   "velocity": 383.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
+   "score": 6.341,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     31368
+    ],
+    [
+     "2026-12-06",
+     31978
+    ],
+    [
+     "2026-12-07",
+     32597
+    ],
+    [
+     "2026-12-08",
+     33083
+    ],
+    [
+     "2026-12-09",
+     33388
+    ],
+    [
+     "2026-12-10",
+     33525
+    ],
+    [
+     "2026-12-11",
+     33654
+    ],
+    [
+     "2026-12-12",
+     33777
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01135,
+    "accel": 18.0,
+    "release": "v0.167.26",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1291,
+   "commits": 37227,
+   "contributors": 253,
+   "suspect": false,
+   "adj_score": 6.341,
+   "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "CopilotKit/OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "language": "TypeScript",
+   "topics": [
+    "ag-ui",
+    "agent-governance",
+    "ai-agents",
+    "browser-automation",
+    "copilotkit",
+    "generative-ui"
+   ],
+   "stars": 15268,
+   "forks": 1940,
+   "created": "2026-08-17",
+   "age": 117,
+   "velocity": 207.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
+   "score": 6.215,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-28",
+     13832
+    ],
+    [
+     "2026-11-30",
+     14006
+    ],
+    [
+     "2026-12-01",
+     14144
+    ],
+    [
+     "2026-12-02",
+     14387
+    ],
+    [
+     "2026-12-03",
+     14537
+    ],
+    [
+     "2026-12-04",
+     14625
+    ],
+    [
+     "2026-12-05",
+     14693
+    ],
+    [
+     "2026-12-06",
+     14747
+    ],
+    [
+     "2026-12-07",
+     14801
+    ],
+    [
+     "2026-12-08",
+     14866
+    ],
+    [
+     "2026-12-09",
+     14932
+    ],
+    [
+     "2026-12-10",
+     14987
+    ],
+    [
+     "2026-12-11",
+     15061
+    ],
+    [
+     "2026-12-12",
+     15268
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01356,
+    "accel": 1.6,
+    "release": "v1.2.18",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1616,
+   "commits": 2550,
+   "contributors": 68,
+   "suspect": false,
+   "adj_score": 6.215,
+   "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 23336,
+   "forks": 2758,
+   "created": "2026-01-23",
+   "age": 323,
+   "velocity": 250.3,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+   "score": 5.724,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     20390
+    ],
+    [
+     "2026-11-30",
+     20390
+    ],
+    [
+     "2026-12-01",
+     20632
+    ],
+    [
+     "2026-12-02",
+     20855
+    ],
+    [
+     "2026-12-03",
+     21103
+    ],
+    [
+     "2026-12-04",
+     21379
+    ],
+    [
+     "2026-12-05",
+     21655
+    ],
+    [
+     "2026-12-06",
+     21900
+    ],
+    [
+     "2026-12-07",
+     22120
+    ],
+    [
+     "2026-12-08",
+     22312
+    ],
+    [
+     "2026-12-09",
+     22555
+    ],
+    [
+     "2026-12-10",
+     22768
+    ],
+    [
+     "2026-12-11",
+     23090
+    ],
+    [
+     "2026-12-12",
+     23336
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01073,
+    "accel": 3.5,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.1309,
+   "commits": 1016,
+   "contributors": 57,
+   "suspect": false,
+   "adj_score": 5.724,
+   "summary": "Cursor plugin specification and official plugins",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "kunkundi/crossdesk",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "language": "C++",
+   "topics": [
+    "rtc",
+    "rtp",
+    "webrtc",
+    "xmake",
+    "video-streaming",
+    "cplusplus"
+   ],
+   "stars": 13465,
+   "forks": 1473,
+   "created": "2023-11-20",
+   "age": 1118,
+   "velocity": 155.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/29698109?u=0cd85f9b4917192ccd0edb75c0d61a96933909c4&v=4",
+   "score": 5.418,
+   "default_branch": "dev",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     12067
+    ],
+    [
+     "2026-12-08",
+     12413
+    ],
+    [
+     "2026-12-09",
+     12762
+    ],
+    [
+     "2026-12-10",
+     13084
+    ],
+    [
+     "2026-12-11",
+     13310
+    ],
+    [
+     "2026-12-12",
+     13465
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01151,
+    "accel": 12.9,
+    "release": "v1.7.10-20261211",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.1698,
+   "commits": 2246,
+   "contributors": 37,
+   "suspect": false,
+   "adj_score": 5.418,
+   "summary": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills"
+   ],
+   "stars": 26538,
+   "forks": 2383,
+   "created": "2026-07-19",
+   "age": 146,
+   "velocity": 207.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18239147?u=2fa61f3304043dfc8da872ac7b171f07c390fd52&v=4",
+   "score": 4.714,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     23540
+    ],
+    [
+     "2026-11-30",
+     23540
+    ],
+    [
+     "2026-12-01",
+     23817
+    ],
+    [
+     "2026-12-02",
+     24047
+    ],
+    [
+     "2026-12-03",
+     24299
+    ],
+    [
+     "2026-12-04",
+     24643
+    ],
+    [
+     "2026-12-05",
+     24882
+    ],
+    [
+     "2026-12-06",
+     25132
+    ],
+    [
+     "2026-12-07",
+     25392
+    ],
+    [
+     "2026-12-08",
+     25627
+    ],
+    [
+     "2026-12-09",
+     25883
+    ],
+    [
+     "2026-12-10",
+     26121
+    ],
+    [
+     "2026-12-11",
+     26331
+    ],
+    [
+     "2026-12-12",
+     26538
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0078,
+    "accel": 1.1,
+    "release": "showcase-media",
+    "release_date": "2026-09-01"
+   },
+   "engagement": 0.095,
+   "commits": 156,
+   "contributors": 16,
+   "suspect": false,
+   "adj_score": 4.714,
+   "summary": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd"
+   ],
+   "stars": 37624,
+   "forks": 3523,
+   "created": "2026-05-05",
+   "age": 221,
+   "velocity": 256.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/49252733?u=37192882a5d2534ec65c1b6047633675a064d44c&v=4",
+   "score": 4.577,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     28637
+    ],
+    [
+     "2026-11-30",
+     28637
+    ],
+    [
+     "2026-12-01",
+     30211
+    ],
+    [
+     "2026-12-02",
+     31774
+    ],
+    [
+     "2026-12-03",
+     33188
+    ],
+    [
+     "2026-12-04",
+     34483
+    ],
+    [
+     "2026-12-05",
+     35311
+    ],
+    [
+     "2026-12-06",
+     35578
+    ],
+    [
+     "2026-12-07",
+     35917
+    ],
+    [
+     "2026-12-08",
+     36354
+    ],
+    [
+     "2026-12-09",
+     36746
+    ],
+    [
+     "2026-12-10",
+     37042
+    ],
+    [
+     "2026-12-11",
+     37368
+    ],
+    [
+     "2026-12-12",
+     37624
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0068,
+    "accel": 1.5,
+    "release": "v2.1",
+    "release_date": "2026-06-05"
+   },
+   "engagement": 0.0991,
+   "commits": 473,
+   "contributors": 43,
+   "suspect": false,
+   "adj_score": 4.577,
+   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 85244,
+   "forks": 5878,
+   "created": "2026-06-18",
+   "age": 177,
+   "velocity": 462,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+   "score": 4.519,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     80113
+    ],
+    [
+     "2026-11-30",
+     80113
+    ],
+    [
+     "2026-12-01",
+     80646
+    ],
+    [
+     "2026-12-02",
+     81222
+    ],
+    [
+     "2026-12-03",
+     81668
+    ],
+    [
+     "2026-12-04",
+     82061
+    ],
+    [
+     "2026-12-05",
+     82334
+    ],
+    [
+     "2026-12-06",
+     82552
+    ],
+    [
+     "2026-12-07",
+     82810
+    ],
+    [
+     "2026-12-08",
+     83111
+    ],
+    [
+     "2026-12-09",
+     83385
+    ],
+    [
+     "2026-12-10",
+     83681
+    ],
+    [
+     "2026-12-11",
+     84228
+    ],
+    [
+     "2026-12-12",
+     85244
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00542,
+    "accel": 1.0,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.0733,
+   "commits": 16,
+   "contributors": 73,
+   "suspect": false,
+   "adj_score": 4.519,
+   "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "language": "JavaScript",
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "cli",
+    "browser-automation",
+    "browser-use"
+   ],
+   "stars": 33169,
+   "forks": 3331,
+   "created": "2026-03-14",
+   "age": 273,
+   "velocity": 222.6,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/30525741?u=16fc1212ffb8a00d02b9303638fc9ad9b602d157&v=4",
+   "score": 4.431,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     32203
+    ],
+    [
+     "2026-12-09",
+     32777
+    ],
+    [
+     "2026-12-10",
+     33035
+    ],
+    [
+     "2026-12-11",
+     33088
+    ],
+    [
+     "2026-12-12",
+     33169
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00671,
+    "accel": 1.8,
+    "release": "v2.1.0",
+    "release_date": "2026-12-09"
+   },
+   "engagement": 0.1242,
+   "commits": 1717,
+   "contributors": 287,
+   "suspect": false,
+   "adj_score": 4.431,
+   "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+   ],
+   "stars": 25483,
+   "forks": 2636,
+   "created": "2026-02-13",
+   "age": 302,
+   "velocity": 176.6,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/64250138?u=e95cca863622c88961c53f9b3fffe2d5982c8a6f&v=4",
+   "score": 4.311,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-06",
+     24487
+    ],
+    [
+     "2026-12-07",
+     24761
+    ],
+    [
+     "2026-12-08",
+     25018
+    ],
+    [
+     "2026-12-09",
+     25170
+    ],
+    [
+     "2026-12-10",
+     25282
+    ],
+    [
+     "2026-12-11",
+     25381
+    ],
+    [
+     "2026-12-12",
+     25483
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00693,
+    "accel": 2.1,
+    "release": "v0.8.6rc1",
+    "release_date": "2026-12-07"
+   },
+   "engagement": 0.2122,
+   "commits": 4234,
+   "contributors": 440,
+   "suspect": false,
+   "adj_score": 4.311,
+   "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "language": "JavaScript",
+   "topics": [
+    "architecture-diagram",
+    "developer-tools",
+    "system-design",
+    "agent-skills",
+    "codex",
+    "opencode"
+   ],
+   "stars": 107953,
+   "forks": 7489,
+   "created": "2026-04-15",
+   "age": 241,
+   "velocity": 485.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?u=0b4227024a29da8bfd9d0d037dd6cad78c8f3ae0&v=4",
+   "score": 4.146,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-08",
+     105466
+    ],
+    [
+     "2026-12-09",
+     106323
+    ],
+    [
+     "2026-12-10",
+     106911
+    ],
+    [
+     "2026-12-11",
+     107468
+    ],
+    [
+     "2026-12-12",
+     107953
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00449,
+    "accel": 1.1,
+    "release": "v3.3.5",
+    "release_date": "2026-12-06"
+   },
+   "engagement": 0.0759,
+   "commits": 3355,
+   "contributors": 107,
+   "suspect": false,
+   "adj_score": 4.146,
+   "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "claude-code",
+    "codex",
+    "cursor",
+    "prompt-engineering"
+   ],
+   "stars": 79601,
+   "forks": 6303,
+   "created": "2026-01-18",
+   "age": 328,
+   "velocity": 368.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
+   "score": 4.019,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     75019
+    ],
+    [
+     "2026-11-30",
+     75019
+    ],
+    [
+     "2026-12-01",
+     75447
+    ],
+    [
+     "2026-12-02",
+     75906
+    ],
+    [
+     "2026-12-03",
+     76309
+    ],
+    [
+     "2026-12-04",
+     76733
+    ],
+    [
+     "2026-12-05",
+     77091
+    ],
+    [
+     "2026-12-06",
+     77371
+    ],
+    [
+     "2026-12-07",
+     77726
+    ],
+    [
+     "2026-12-08",
+     78062
+    ],
+    [
+     "2026-12-09",
+     78428
+    ],
+    [
+     "2026-12-10",
+     78837
+    ],
+    [
+     "2026-12-11",
+     79233
+    ],
+    [
+     "2026-12-12",
+     79601
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00462,
+    "accel": 1.5,
+    "release": "v4.0.0",
+    "release_date": "2026-11-10"
+   },
+   "engagement": 0.0848,
+   "commits": 130,
+   "contributors": 33,
+   "suspect": false,
+   "adj_score": 4.019,
+   "summary": "Agent skill that removes signs of AI-generated writing from text",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "tashfeenahmed/freellmapi",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 64607,
+   "forks": 9648,
+   "created": "2026-04-21",
+   "age": 235,
+   "velocity": 302.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/9307356?u=767af9ef0173d08641a20511cf920aa1fd9d7455&v=4",
+   "score": 3.906,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     60234
+    ],
+    [
+     "2026-11-30",
+     60234
+    ],
+    [
+     "2026-12-01",
+     60720
+    ],
+    [
+     "2026-12-02",
+     61109
+    ],
+    [
+     "2026-12-03",
+     61523
+    ],
+    [
+     "2026-12-04",
+     61900
+    ],
+    [
+     "2026-12-05",
+     62269
+    ],
+    [
+     "2026-12-06",
+     62639
+    ],
+    [
+     "2026-12-07",
+     62978
+    ],
+    [
+     "2026-12-08",
+     63308
+    ],
+    [
+     "2026-12-09",
+     63660
+    ],
+    [
+     "2026-12-10",
+     63989
+    ],
+    [
+     "2026-12-11",
+     64305
+    ],
+    [
+     "2026-12-12",
+     64607
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00467,
+    "accel": 1.1,
+    "release": "v0.16.72",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1671,
+   "commits": 1331,
+   "contributors": 167,
+   "suspect": false,
+   "adj_score": 3.906,
+   "summary": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "topics": [
+    "fine-tuning",
+    "llama",
+    "llms",
+    "gemma",
+    "unsloth",
+    "llm"
+   ],
+   "stars": 83420,
+   "forks": 8030,
+   "created": "2023-11-29",
+   "age": 1109,
+   "velocity": 362.7,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/150920049?v=4",
+   "score": 3.888,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-15",
+     79574
+    ],
+    [
+     "2026-11-16",
+     79574
+    ],
+    [
+     "2026-12-06",
+     81227
+    ],
+    [
+     "2026-12-07",
+     81675
+    ],
+    [
+     "2026-12-08",
+     82124
+    ],
+    [
+     "2026-12-09",
+     82548
+    ],
+    [
+     "2026-12-10",
+     82879
+    ],
+    [
+     "2026-12-11",
+     83197
+    ],
+    [
+     "2026-12-12",
+     83420
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00435,
+    "accel": 4.8,
+    "release": "v0.1.933-beta",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1689,
+   "commits": 18906,
+   "contributors": 607,
+   "suspect": false,
+   "adj_score": 3.888,
+   "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "xerj-org/xerj",
+   "url": "https://github.com/xerj-org/xerj",
+   "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+   "language": "Rust",
+   "topics": [
+    "elasticsearch",
+    "hybrid-search",
+    "search-engine",
+    "vector-search",
+    "agent-memory",
+    "ai-agents"
+   ],
+   "stars": 27017,
+   "forks": 1404,
+   "created": "2026-06-30",
+   "age": 165,
+   "velocity": 155.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/297525353?v=4",
+   "score": 3.825,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     22751
+    ],
+    [
+     "2026-11-30",
+     22751
+    ],
+    [
+     "2026-12-01",
+     22986
+    ],
+    [
+     "2026-12-02",
+     23202
+    ],
+    [
+     "2026-12-03",
+     23400
+    ],
+    [
+     "2026-12-04",
+     23584
+    ],
+    [
+     "2026-12-05",
+     22771
+    ],
+    [
+     "2026-12-06",
+     24423
+    ],
+    [
+     "2026-12-07",
+     25127
+    ],
+    [
+     "2026-12-08",
+     25654
+    ],
+    [
+     "2026-12-09",
+     26228
+    ],
+    [
+     "2026-12-10",
+     26723
+    ],
+    [
+     "2026-12-11",
+     26862
+    ],
+    [
+     "2026-12-12",
+     27017
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00574,
+    "accel": 0.9,
+    "release": "v1.0.0-rc.106",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.0966,
+   "commits": 4974,
+   "contributors": 224,
+   "suspect": false,
+   "adj_score": 3.825,
+   "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "trycua/cua",
+   "url": "https://github.com/trycua/cua",
+   "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+   "language": "Rust",
+   "topics": [
+    "apple",
+    "cua",
+    "lume",
+    "macos",
+    "virtualization",
+    "virtualization-framework"
+   ],
+   "stars": 35507,
+   "forks": 2661,
+   "created": "2025-01-31",
+   "age": 680,
+   "velocity": 187.4,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/191107687?v=4",
+   "score": 3.806,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-19",
+     32617
+    ],
+    [
+     "2026-12-05",
+     34233
+    ],
+    [
+     "2026-12-06",
+     34342
+    ],
+    [
+     "2026-12-07",
+     34578
+    ],
+    [
+     "2026-12-08",
+     34931
+    ],
+    [
+     "2026-12-09",
+     35127
+    ],
+    [
+     "2026-12-10",
+     35253
+    ],
+    [
+     "2026-12-11",
+     35389
+    ],
+    [
+     "2026-12-12",
+     35507
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00528,
+    "accel": 3.6,
+    "release": "cua-spaces-v0.41.71",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1334,
+   "commits": 8060,
+   "contributors": 251,
+   "suspect": false,
+   "adj_score": 3.806,
+   "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "milind-soni/OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron"
+   ],
+   "stars": 31934,
+   "forks": 4578,
+   "created": "2026-08-11",
+   "age": 123,
+   "velocity": 162.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/46266943?u=86f0b5eeb3763a41da307bcff2b53c7017992713&v=4",
+   "score": 3.628,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     29093
+    ],
+    [
+     "2026-11-30",
+     29094
+    ],
+    [
+     "2026-12-01",
+     29376
+    ],
+    [
+     "2026-12-02",
+     29760
+    ],
+    [
+     "2026-12-03",
+     30067
+    ],
+    [
+     "2026-12-04",
+     30331
+    ],
+    [
+     "2026-12-05",
+     30620
+    ],
+    [
+     "2026-12-06",
+     30850
+    ],
+    [
+     "2026-12-07",
+     31029
+    ],
+    [
+     "2026-12-08",
+     31232
+    ],
+    [
+     "2026-12-09",
+     31433
+    ],
+    [
+     "2026-12-10",
+     31597
+    ],
+    [
+     "2026-12-11",
+     31772
+    ],
+    [
+     "2026-12-12",
+     31934
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00507,
+    "accel": 0.6,
+    "release": "v0.1.203",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.212,
+   "commits": 16530,
+   "contributors": 376,
+   "suspect": false,
+   "adj_score": 3.628,
+   "summary": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "language": "Shell",
+   "topics": [
+    "claude",
+    "codex",
+    "obsidian",
+    "skills",
+    "cli",
+    "defuddle"
+   ],
+   "stars": 58183,
+   "forks": 4059,
+   "created": "2026-01-02",
+   "age": 344,
+   "velocity": 250.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
+   "score": 3.622,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     55049
+    ],
+    [
+     "2026-11-30",
+     55049
+    ],
+    [
+     "2026-12-01",
+     55350
+    ],
+    [
+     "2026-12-02",
+     55620
+    ],
+    [
+     "2026-12-03",
+     55866
+    ],
+    [
+     "2026-12-04",
+     56103
+    ],
+    [
+     "2026-12-05",
+     56256
+    ],
+    [
+     "2026-12-06",
+     56460
+    ],
+    [
+     "2026-12-07",
+     56798
+    ],
+    [
+     "2026-12-08",
+     57129
+    ],
+    [
+     "2026-12-09",
+     57414
+    ],
+    [
+     "2026-12-10",
+     57673
+    ],
+    [
+     "2026-12-11",
+     57933
+    ],
+    [
+     "2026-12-12",
+     58183
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0043,
+    "accel": 1.5,
+    "release": "1.2.3",
+    "release_date": "2026-11-25"
+   },
+   "engagement": 0.0752,
+   "commits": 111,
+   "contributors": 26,
+   "suspect": false,
+   "adj_score": 3.622,
+   "summary": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "ayghri/i-have-adhd",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "language": "Python",
+   "topics": [
+    "adhd",
+    "claude-",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "productivity"
+   ],
+   "stars": 66120,
+   "forks": 3895,
+   "created": "2026-05-13",
+   "age": 213,
+   "velocity": 271.7,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/32200675?u=7e57170b2b5fb8c6ddfca123b953305ca97511ed&v=4",
+   "score": 3.595,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     64358
+    ],
+    [
+     "2026-12-06",
+     64673
+    ],
+    [
+     "2026-12-07",
+     64961
+    ],
+    [
+     "2026-12-08",
+     65291
+    ],
+    [
+     "2026-12-09",
+     65554
+    ],
+    [
+     "2026-12-10",
+     65804
+    ],
+    [
+     "2026-12-11",
+     65982
+    ],
+    [
+     "2026-12-12",
+     66120
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00411,
+    "accel": 0.9,
+    "release": "v0.5.0",
+    "release_date": "2026-12-06"
+   },
+   "engagement": 0.0627,
+   "commits": 347,
+   "contributors": 68,
+   "suspect": false,
+   "adj_score": 3.595,
+   "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "animation",
+    "ffmpeg",
+    "gsap",
+    "html",
+    "mcp"
+   ],
+   "stars": 98760,
+   "forks": 9465,
+   "created": "2026-03-10",
+   "age": 277,
+   "velocity": 365.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
+   "score": 3.588,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     92735
+    ],
+    [
+     "2026-11-30",
+     92737
+    ],
+    [
+     "2026-12-01",
+     93396
+    ],
+    [
+     "2026-12-02",
+     94140
+    ],
+    [
+     "2026-12-03",
+     94795
+    ],
+    [
+     "2026-12-04",
+     95386
+    ],
+    [
+     "2026-12-05",
+     95869
+    ],
+    [
+     "2026-12-06",
+     96261
+    ],
+    [
+     "2026-12-07",
+     96690
+    ],
+    [
+     "2026-12-08",
+     97113
+    ],
+    [
+     "2026-12-09",
+     97562
+    ],
+    [
+     "2026-12-10",
+     97990
+    ],
+    [
+     "2026-12-11",
+     98395
+    ],
+    [
+     "2026-12-12",
+     98760
+    ]
+   ],
+   "rising": {
+    "ratio": 0.0037,
+    "accel": 1.0,
+    "release": "v0.10.36",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1064,
+   "commits": 9052,
+   "contributors": 212,
+   "suspect": false,
+   "adj_score": 3.588,
+   "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules"
+   ],
+   "stars": 209417,
+   "forks": 12215,
+   "created": "2026-06-12",
+   "age": 183,
+   "velocity": 643,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?u=fa5643ba9b6ff39e8a68c56316756ae3931c06b6&v=4",
+   "score": 3.584,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-12",
+     209417
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00307,
+    "accel": 0.6,
+    "release": "v5.3.3",
+    "release_date": "2026-10-29"
+   },
+   "engagement": 0.0635,
+   "commits": 391,
+   "contributors": 137,
+   "suspect": false,
+   "adj_score": 3.584,
+   "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "language": "Python",
+   "topics": [
+    "reddit",
+    "twitter",
+    "polymarket",
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "stars": 83562,
+   "forks": 7589,
+   "created": "2026-01-23",
+   "age": 323,
+   "velocity": 319.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/455140?u=ca70dc656c8256c47d6739e4347937bf139c28e7&v=4",
+   "score": 3.564,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     77498
+    ],
+    [
+     "2026-11-30",
+     77501
+    ],
+    [
+     "2026-12-01",
+     78238
+    ],
+    [
+     "2026-12-02",
+     78954
+    ],
+    [
+     "2026-12-03",
+     79602
+    ],
+    [
+     "2026-12-04",
+     80237
+    ],
+    [
+     "2026-12-05",
+     80693
+    ],
+    [
+     "2026-12-06",
+     81069
+    ],
+    [
+     "2026-12-07",
+     81458
+    ],
+    [
+     "2026-12-08",
+     81946
+    ],
+    [
+     "2026-12-09",
+     82412
+    ],
+    [
+     "2026-12-10",
+     82841
+    ],
+    [
+     "2026-12-11",
+     83243
+    ],
+    [
+     "2026-12-12",
+     83562
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00382,
+    "accel": 1.2,
+    "release": "v4.10.0",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.0983,
+   "commits": 1782,
+   "contributors": 226,
+   "suspect": false,
+   "adj_score": 3.564,
+   "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "language": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "stars": 125454,
+   "forks": 7647,
+   "created": "2025-11-16",
+   "age": 391,
+   "velocity": 422.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/43004?u=a2129579fad3fa98301c2d64da926bbb5fb6b129&v=4",
+   "score": 3.507,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     119001
+    ],
+    [
+     "2026-11-30",
+     119001
+    ],
+    [
+     "2026-12-01",
+     119617
+    ],
+    [
+     "2026-12-02",
+     120330
+    ],
+    [
+     "2026-12-03",
+     120984
+    ],
+    [
+     "2026-12-04",
+     121579
+    ],
+    [
+     "2026-12-05",
+     122071
+    ],
+    [
+     "2026-12-06",
+     122540
+    ],
+    [
+     "2026-12-07",
+     123038
+    ],
+    [
+     "2026-12-08",
+     123582
+    ],
+    [
+     "2026-12-09",
+     124132
+    ],
+    [
+     "2026-12-10",
+     124603
+    ],
+    [
+     "2026-12-11",
+     125032
+    ],
+    [
+     "2026-12-12",
+     125454
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00336,
+    "accel": 1.3,
+    "release": "engine-v0.1.44",
+    "release_date": "2026-12-12"
+   },
+   "engagement": 0.0677,
+   "commits": 5199,
+   "contributors": 65,
+   "suspect": false,
+   "adj_score": 3.507,
+   "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "language": "Python",
+   "topics": [
+    "tts",
+    "voice-cloning",
+    "voice-generation",
+    "voice-ai",
+    "ai",
+    "cuda"
+   ],
+   "stars": 126092,
+   "forks": 14189,
+   "created": "2026-04-09",
+   "age": 247,
+   "velocity": 412.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/4178343?u=c3dadd2ebe429c753e2557c2c5c6dfcdb912969e&v=4",
+   "score": 3.443,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-27",
+     118914
+    ],
+    [
+     "2026-11-28",
+     119472
+    ],
+    [
+     "2026-11-29",
+     120355
+    ],
+    [
+     "2026-11-30",
+     120356
+    ],
+    [
+     "2026-12-01",
+     120927
+    ],
+    [
+     "2026-12-02",
+     121436
+    ],
+    [
+     "2026-12-03",
+     121848
+    ],
+    [
+     "2026-12-04",
+     122290
+    ],
+    [
+     "2026-12-05",
+     122912
+    ],
+    [
+     "2026-12-06",
+     123545
+    ],
+    [
+     "2026-12-09",
+     124696
+    ],
+    [
+     "2026-12-10",
+     125218
+    ],
+    [
+     "2026-12-11",
+     125680
+    ],
+    [
+     "2026-12-12",
+     126092
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00327,
+    "accel": 0.8,
+    "release": "v0.6.0",
+    "release_date": "2026-12-08"
+   },
+   "engagement": 0.1288,
+   "commits": 8873,
+   "contributors": 172,
+   "suspect": false,
+   "adj_score": 3.443,
+   "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "Nutlope/hallmark",
+   "url": "https://github.com/Nutlope/hallmark",
+   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "language": "CSS",
+   "topics": [],
+   "stars": 69529,
+   "forks": 3922,
+   "created": "2026-04-27",
+   "age": 229,
+   "velocity": 259.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/63742054?u=befe4ae74b906698be965bad482d0e02fc7707ab&v=4",
+   "score": 3.394,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     62985
+    ],
+    [
+     "2026-11-30",
+     62986
+    ],
+    [
+     "2026-12-01",
+     63630
+    ],
+    [
+     "2026-12-02",
+     64377
+    ],
+    [
+     "2026-12-03",
+     65260
+    ],
+    [
+     "2026-12-04",
+     66234
+    ],
+    [
+     "2026-12-05",
+     66899
+    ],
+    [
+     "2026-12-06",
+     67370
+    ],
+    [
+     "2026-12-07",
+     67832
+    ],
+    [
+     "2026-12-08",
+     68302
+    ],
+    [
+     "2026-12-09",
+     68645
+    ],
+    [
+     "2026-12-10",
+     68965
+    ],
+    [
+     "2026-12-11",
+     69270
+    ],
+    [
+     "2026-12-12",
+     69529
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00373,
+    "accel": 0.9,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.0588,
+   "commits": 349,
+   "contributors": 16,
+   "suspect": false,
+   "adj_score": 3.394,
+   "summary": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "topics": [],
+   "stars": 72762,
+   "forks": 6709,
+   "created": "2026-03-08",
+   "age": 279,
+   "velocity": 237.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+   "score": 3.123,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     68201
+    ],
+    [
+     "2026-11-30",
+     68201
+    ],
+    [
+     "2026-12-01",
+     68832
+    ],
+    [
+     "2026-12-02",
+     69438
+    ],
+    [
+     "2026-12-03",
+     69982
+    ],
+    [
+     "2026-12-04",
+     70559
+    ],
+    [
+     "2026-12-05",
+     70989
+    ],
+    [
+     "2026-12-06",
+     71282
+    ],
+    [
+     "2026-12-07",
+     71496
+    ],
+    [
+     "2026-12-08",
+     71770
+    ],
+    [
+     "2026-12-09",
+     72004
+    ],
+    [
+     "2026-12-10",
+     72233
+    ],
+    [
+     "2026-12-11",
+     72525
+    ],
+    [
+     "2026-12-12",
+     72762
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00326,
+    "accel": 0.9,
+    "release": "v0.4.0",
+    "release_date": "2026-06-25"
+   },
+   "engagement": 0.0986,
+   "commits": 893,
+   "contributors": 111,
+   "suspect": false,
+   "adj_score": 3.123,
+   "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  },
+  {
+   "name": "THU-MAIC/OpenMAIC",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 46899,
+   "forks": 7170,
+   "created": "2026-03-11",
+   "age": 276,
+   "velocity": 164.7,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
+   "score": 3.028,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-29",
+     45111
+    ],
+    [
+     "2026-11-30",
+     45111
+    ],
+    [
+     "2026-12-01",
+     45227
+    ],
+    [
+     "2026-12-02",
+     45395
+    ],
+    [
+     "2026-12-03",
+     45537
+    ],
+    [
+     "2026-12-04",
+     45651
+    ],
+    [
+     "2026-12-05",
+     45753
+    ],
+    [
+     "2026-12-06",
+     45804
+    ],
+    [
+     "2026-12-07",
+     45886
+    ],
+    [
+     "2026-12-08",
+     45999
+    ],
+    [
+     "2026-12-09",
+     46310
+    ],
+    [
+     "2026-12-10",
+     46535
+    ],
+    [
+     "2026-12-11",
+     46702
+    ],
+    [
+     "2026-12-12",
+     46899
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00351,
+    "accel": 1.0,
+    "release": "v1.6.1",
+    "release_date": "2026-12-04"
+   },
+   "engagement": 0.1752,
+   "commits": 1054,
+   "contributors": 159,
+   "suspect": false,
+   "adj_score": 3.028,
+   "summary": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "highlight": "",
+   "category": "其他",
+   "related": []
+  }
+ ],
+ "hn": [
+  {
+   "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
+   "url": "https://seg6.space/underlay/",
+   "hn_url": "https://news.ycombinator.com/item?id=50848651",
+   "points": 96,
+   "comments": 54,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "Cekura – Benchmarking emotional intelligence in voice AI",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "hn_url": "https://news.ycombinator.com/item?id=50840628",
+   "points": 80,
+   "comments": 46,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "I built a retro game console for my kids",
+   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "hn_url": "https://news.ycombinator.com/item?id=50838363",
+   "points": 76,
+   "comments": 15,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "Ultra-wideband pt. 1 – how it works",
+   "url": "https://awill.co/uwb-pt1",
+   "hn_url": "https://news.ycombinator.com/item?id=50833907",
+   "points": 67,
+   "comments": 19,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+   "url": "https://muscle.fyi/",
+   "hn_url": "https://news.ycombinator.com/item?id=50837739",
+   "points": 54,
+   "comments": 18,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "Danish public transport isochrones computed in the browser",
+   "url": "https://www.isochrone.dk/",
+   "hn_url": "https://news.ycombinator.com/item?id=50839235",
+   "points": 53,
+   "comments": 9,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "GitHub Unwrapped – any GitHub profile as an animated story, no login",
+   "url": "https://github-unwrapped.netlify.app",
+   "hn_url": "https://news.ycombinator.com/item?id=50854266",
+   "points": 50,
+   "comments": 30,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "NearAuth – Your phone being next to your laptop is the second factor",
+   "url": "https://nearauth.ai/continuous-authentication",
+   "hn_url": "https://news.ycombinator.com/item?id=50829555",
+   "points": 40,
+   "comments": 51,
+   "github": null,
+   "title_zh": ""
+  },
+  {
+   "title": "Canaryfile. Post-quantum E2EE file sending",
+   "url": "https://canaryfile.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50831784",
+   "points": 34,
+   "comments": 13,
+   "github": null,
+   "title_zh": ""
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.17181",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "upvotes": 116,
+   "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.14777",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "upvotes": 86,
+   "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence ",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "github": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17246",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "upvotes": 83,
+   "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17172",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "upvotes": 49,
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.15631",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "upvotes": 47,
+   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic si",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "github": "https://github.com/QwenLM/Qwen-SVG",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.16918",
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "upvotes": 35,
+   "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "github": "https://github.com/Weiyu0726/MiDiVLA",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.15910",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "upvotes": 35,
+   "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+   "url": "https://huggingface.co/papers/2612.15910",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.15230",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "upvotes": 32,
+   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
+   "url": "https://huggingface.co/papers/2612.15230",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.16321",
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "upvotes": 31,
+   "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient infrastructure to deliver strong general and retail performance under latency and cost constraints.",
+   "url": "https://huggingface.co/papers/2612.16321",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17346",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "upvotes": 30,
+   "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "github": "https://github.com/Hongyang-Du/code_as_pixels",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.16851",
+   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+   "upvotes": 29,
+   "summary": "Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realistic, text-controllable urban appearances.",
+   "url": "https://huggingface.co/papers/2612.16851",
+   "github": "https://github.com/cvlab-kaist/Planopolis",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.16984",
+   "title": "Can Coding Agents Build Search Engines?",
+   "upvotes": 29,
+   "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.14377",
+   "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+   "upvotes": 29,
+   "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, an",
+   "url": "https://huggingface.co/papers/2612.14377",
+   "github": "https://github.com/kaname-madoka18/MobileRUA",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17335",
+   "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+   "upvotes": 27,
+   "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping",
+   "url": "https://huggingface.co/papers/2612.17335",
+   "github": "https://github.com/cvlab-kaist/ReMemSplat",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.15464",
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "upvotes": 26,
+   "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
+   "url": "https://huggingface.co/papers/2612.15464",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.14489",
+   "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+   "upvotes": 24,
+   "summary": "A hierarchical hybrid vision transformer detector distills multi-scale features from a plain ViT teacher to improve small-object detection and achieves state-of-the-art real-time detection and instance segmentation.",
+   "url": "https://huggingface.co/papers/2612.14489",
+   "github": "https://github.com/Intellindust-AI-Lab/H2-DETR",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.16694",
+   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+   "upvotes": 23,
+   "summary": "SLICE accelerates pretrained image editors for local edits by running only selected image tokens and their context, with occasional dense evaluations to correct drift, achieving speedups without retraining.",
+   "url": "https://huggingface.co/papers/2612.16694",
+   "github": null,
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17336",
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "upvotes": 23,
+   "summary": "An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result.",
+   "url": "https://huggingface.co/papers/2612.17336",
+   "github": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.01299",
+   "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+   "upvotes": 20,
+   "summary": "4K4World reconstructs 3D Gaussian scenes from fewer than ten forward-facing 4K images in about two seconds, using a sparse non-uniform frustum voxel grid and progressive feature incorporation with a learned refiner to achieve high-quality 4K novel-view synthesis.",
+   "url": "https://huggingface.co/papers/2612.01299",
+   "github": "https://github.com/weiyixue999/4K4World",
+   "summary_zh": ""
+  },
+  {
+   "id": "2612.17132",
+   "title": "Real-Time VLAs with World Model Foresight",
+   "upvotes": 19,
+   "summary": "WM4VLA forecasts execution-time observations with a horizon-conditioned world model to align asynchronous VLA inference and robot execution, enabling real-time control with lower latency.",
+   "url": "https://huggingface.co/papers/2612.17132",
+   "github": "https://github.com/ky-ji/WM4VLA",
+   "summary_zh": ""
+  }
+ ]
+}
