@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated": "2026-12-14T09:14",
+ "generated": "2026-12-14T09:51",
  "overview": "",
  "projects": [
   {
@@ -16,16 +16,16 @@
     "gltf",
     "mcp"
    ],
-   "stars": 23534,
-   "forks": 1827,
+   "stars": 23603,
+   "forks": 1832,
    "created": "2026-12-02",
    "age": 12,
-   "velocity": 3865.0,
+   "velocity": 3934.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
-   "score": 9.452,
+   "score": 9.472,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -55,67 +55,17 @@
     ],
     [
      "2026-12-14",
-     23534
+     23603
     ]
    ],
-   "engagement": 0.0868,
+   "engagement": 0.0867,
    "commits": 656,
    "contributors": 48,
    "suspect": false,
-   "adj_score": 9.452,
-   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "skuza-oss/vodka",
-   "url": "https://github.com/skuza-oss/vodka",
-   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "language": "HLSL",
-   "topics": [],
-   "stars": 8192,
-   "forks": 833,
-   "created": "2026-12-06",
-   "age": 8,
-   "velocity": 2302.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/343916803?v=4",
-   "score": 9.111,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-10",
-     402
-    ],
-    [
-     "2026-12-11",
-     1241
-    ],
-    [
-     "2026-12-12",
-     3520
-    ],
-    [
-     "2026-12-13",
-     5890
-    ],
-    [
-     "2026-12-14",
-     8192
-    ]
-   ],
-   "engagement": 0.249,
-   "commits": 193,
-   "contributors": 10,
-   "suspect": false,
-   "adj_score": 9.111,
-   "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 9.472,
+   "summary": "为 AI 代理打造的纯 Rust 无头 3D 建模引擎，含 CLI 与 MCP 服务，可替代 headless Blender。",
+   "highlight": "体积比 Blender 小约 530 倍，冷启动快约 77 倍",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -124,16 +74,16 @@
    "description": "Visual Studio Code, rebuilt in Rust",
    "language": "Rust",
    "topics": [],
-   "stars": 4846,
-   "forks": 274,
+   "stars": 4918,
+   "forks": 277,
    "created": "2026-11-25",
    "age": 19,
-   "velocity": 2971.0,
+   "velocity": 3043.0,
    "velocity_measured": true,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/79342641?v=4",
-   "score": 8.914,
+   "score": 8.941,
    "default_branch": "main",
    "flags": [
     {
@@ -152,18 +102,18 @@
     ],
     [
      "2026-12-14",
-     4846
+     4918
     ]
    ],
-   "engagement": 0.1071,
+   "engagement": 0.1068,
    "commits": 174722,
    "contributors": 22,
    "first_commit": "2015-11-13",
    "suspect": false,
-   "adj_score": 8.914,
-   "summary": "Visual Studio Code, rebuilt in Rust",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.941,
+   "summary": "用 Rust 与 GPUI 重写 Visual Studio Code，扩展仍可原样运行。",
+   "highlight": "就绪仅 1.9 秒，内存约为 VS Code 的六分之一",
+   "category": "终端/编辑器",
    "related": []
   },
   {
@@ -176,16 +126,16 @@
     "ios",
     "virtual-machine"
    ],
-   "stars": 11552,
-   "forks": 1250,
+   "stars": 11581,
+   "forks": 1253,
    "created": "2026-12-09",
    "age": 5,
-   "velocity": 1456.0,
+   "velocity": 1485.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4",
-   "score": 8.913,
+   "score": 8.937,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -207,17 +157,17 @@
     ],
     [
      "2026-12-14",
-     11552
+     11581
     ]
    ],
-   "engagement": 0.1831,
+   "engagement": 0.1829,
    "commits": 440,
    "contributors": 71,
    "suspect": false,
-   "adj_score": 8.913,
-   "summary": "Open an app. You're in iOS.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.937,
+   "summary": "在 Android 普通应用内原生运行未修改的 iOS，无需 root、刷机或模拟器。",
+   "highlight": "无模拟器无虚拟机，iOS 代码直接跑在 arm64 CPU",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -233,16 +183,16 @@
     "music-generation",
     "song-generation"
    ],
-   "stars": 1991,
-   "forks": 159,
+   "stars": 1998,
+   "forks": 160,
    "created": "2026-12-11",
    "age": 3,
-   "velocity": 718.0,
+   "velocity": 725.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/209436471?v=4",
-   "score": 8.477,
+   "score": 8.489,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -256,104 +206,17 @@
     ],
     [
      "2026-12-14",
-     1991
+     1998
     ]
    ],
-   "engagement": 0.1035,
+   "engagement": 0.1036,
    "commits": 43,
    "contributors": 14,
    "suspect": false,
-   "adj_score": 8.477,
-   "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "petergpt/cpp-3d-styles",
-   "url": "https://github.com/petergpt/cpp-3d-styles",
-   "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-   "language": "C++",
-   "topics": [],
-   "stars": 1282,
-   "forks": 140,
-   "created": "2026-12-11",
-   "age": 3,
-   "velocity": 699.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/130558610?v=4",
-   "score": 8.442,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-12",
-     63
-    ],
-    [
-     "2026-12-13",
-     583
-    ],
-    [
-     "2026-12-14",
-     1282
-    ]
-   ],
-   "engagement": 0.117,
-   "commits": 12,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 8.442,
-   "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "ShintoKosei/Opusetta",
-   "url": "https://github.com/ShintoKosei/Opusetta",
-   "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "claude",
-    "jetpack-compose",
-    "kotlin",
-    "libxposed",
-    "lsposed"
-   ],
-   "stars": 805,
-   "forks": 63,
-   "created": "2026-12-11",
-   "age": 3,
-   "velocity": 642.0,
-   "velocity_measured": true,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/67397639?v=4",
-   "score": 8.333,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-13",
-     163
-    ],
-    [
-     "2026-12-14",
-     805
-    ]
-   ],
-   "engagement": 0.0832,
-   "commits": 21,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 8.333,
-   "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.489,
+   "summary": "本地运行的开源整曲生成模型，支持 MLX、PyTorch 与 C++ 推理。",
+   "highlight": "流式生成边写边听，首段音频仅需 4.4 秒",
+   "category": "模型/研究",
    "related": []
   },
   {
@@ -369,16 +232,16 @@
     "deepseek",
     "deepseek-harness"
    ],
-   "stars": 51875,
-   "forks": 2166,
+   "stars": 51917,
+   "forks": 2167,
    "created": "2026-10-25",
    "age": 50,
-   "velocity": 2390.0,
+   "velocity": 2432.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
-   "score": 8.33,
+   "score": 8.348,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -436,17 +299,103 @@
     ],
     [
      "2026-12-14",
-     51875
+     51917
     ]
    ],
    "engagement": 0.0808,
    "commits": 5069,
    "contributors": 5,
    "suspect": false,
-   "adj_score": 8.33,
-   "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.348,
+   "summary": "DeepSeek Harness 的非官方移动客户端，可在手机本机运行或远程操控电脑。",
+   "highlight": "三端内置本机引擎，支持语音插话与手机操控",
+   "category": "桌面/移动应用",
+   "related": []
+  },
+  {
+   "name": "ShintoKosei/Opusetta",
+   "url": "https://github.com/ShintoKosei/Opusetta",
+   "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "claude",
+    "jetpack-compose",
+    "kotlin",
+    "libxposed",
+    "lsposed"
+   ],
+   "stars": 808,
+   "forks": 64,
+   "created": "2026-12-11",
+   "age": 3,
+   "velocity": 645.0,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/67397639?v=4",
+   "score": 8.339,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-13",
+     163
+    ],
+    [
+     "2026-12-14",
+     808
+    ]
+   ],
+   "engagement": 0.0842,
+   "commits": 21,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 8.339,
+   "summary": "LSPosed 模块，为 Claude 等敏感客户端伪装设备地区、定位与网络环境。",
+   "highlight": "冷启动即熔断，检测到环境泄露自动拦截",
+   "category": "系统/硬件工具",
+   "related": []
+  },
+  {
+   "name": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "language": "Python",
+   "topics": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric"
+   ],
+   "stars": 231,
+   "forks": 26,
+   "created": "2026-12-13",
+   "age": 1,
+   "velocity": 231.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
+   "score": 8.17,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-14",
+     231
+    ]
+   ],
+   "engagement": 0.1212,
+   "commits": 6,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 8.17,
+   "summary": "Nano Banana 3 智能体技能，把角色快速转成可直接用的像素游戏精灵表。",
+   "highlight": "附 CC0 白模与无损提取合图，直接导入游戏引擎",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -462,16 +411,16 @@
     "task-manager",
     "windows"
    ],
-   "stars": 18106,
-   "forks": 600,
+   "stars": 18171,
+   "forks": 601,
    "created": "2026-10-12",
    "age": 63,
-   "velocity": 2107.0,
+   "velocity": 2172.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
-   "score": 8.136,
+   "score": 8.168,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -529,17 +478,17 @@
     ],
     [
      "2026-12-14",
-     18106
+     18171
     ]
    ],
-   "engagement": 0.0555,
+   "engagement": 0.0554,
    "commits": 1779,
    "contributors": 31,
    "suspect": false,
-   "adj_score": 8.136,
-   "summary": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.168,
+   "summary": "用 Rust 与 GPUI 编写的 Windows 现代任务管理器，可替代系统自带任务管理器。",
+   "highlight": "冷启动 739ms，默认保留 30 天资源历史可回溯",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -548,16 +497,16 @@
    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
    "language": "JavaScript",
    "topics": [],
-   "stars": 520,
-   "forks": 55,
+   "stars": 524,
+   "forks": 56,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 400.0,
+   "velocity": 404.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/158358668?v=4",
-   "score": 8.113,
+   "score": 8.127,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -567,58 +516,17 @@
     ],
     [
      "2026-12-14",
-     520
+     524
     ]
    ],
-   "engagement": 0.1154,
+   "engagement": 0.1145,
    "commits": 3,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 8.113,
-   "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "cayden970207/nb3-pixel-character-craft",
-   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-   "language": "Python",
-   "topics": [
-    "agent-skill",
-    "cc0",
-    "gamedev",
-    "godot",
-    "indie-game",
-    "isometric"
-   ],
-   "stars": 222,
-   "forks": 25,
-   "created": "2026-12-13",
-   "age": 1,
-   "velocity": 222.0,
-   "velocity_measured": false,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
-   "score": 8.111,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     222
-    ]
-   ],
-   "engagement": 0.1216,
-   "commits": 6,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 8.111,
-   "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.127,
+   "summary": "基于 WebGL 2 的实时体积云渲染器，可嵌入静态站点并调整云形与光照。",
+   "highlight": "云形与光照解耦，八类云族搭配七种光照预设。",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -627,16 +535,16 @@
    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
    "language": "Swift",
    "topics": [],
-   "stars": 696,
+   "stars": 708,
    "forks": 52,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 390.0,
+   "velocity": 402.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/99124359?v=4",
-   "score": 8.079,
+   "score": 8.12,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -646,17 +554,17 @@
     ],
     [
      "2026-12-14",
-     696
+     708
     ]
    ],
-   "engagement": 0.1221,
+   "engagement": 0.1201,
    "commits": 28,
    "contributors": 3,
    "suspect": false,
-   "adj_score": 8.079,
-   "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.12,
+   "summary": "iOS 系统定制工具，可修改钱包卡面、应用图标、角标和状态栏等。",
+   "highlight": "覆盖钱包卡面、状态栏、相机开关等多项系统定制。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -665,16 +573,16 @@
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
    "topics": [],
-   "stars": 11708,
-   "forks": 1515,
+   "stars": 11803,
+   "forks": 1522,
    "created": "2026-10-11",
    "age": 64,
-   "velocity": 1860.0,
+   "velocity": 1955.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
-   "score": 7.999,
+   "score": 8.052,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -732,17 +640,17 @@
     ],
     [
      "2026-12-14",
-     11708
+     11803
     ]
    ],
-   "engagement": 0.1383,
+   "engagement": 0.1378,
    "commits": 286,
    "contributors": 11,
    "suspect": false,
-   "adj_score": 7.999,
-   "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.052,
+   "summary": "跨平台成人内容聚合客户端，支持跨站搜索、阅读播放、订阅与离线下载。",
+   "highlight": "聚合图集视频小说游戏，并支持订阅追更与离线下载。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -758,16 +666,16 @@
     "file-browser",
     "file-explorer"
    ],
-   "stars": 9104,
-   "forks": 543,
+   "stars": 9130,
+   "forks": 544,
    "created": "2026-11-07",
    "age": 37,
-   "velocity": 1511.0,
+   "velocity": 1537.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
-   "score": 7.923,
+   "score": 7.941,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -825,55 +733,17 @@
     ],
     [
      "2026-12-14",
-     9104
+     9130
     ]
    ],
-   "engagement": 0.2123,
-   "commits": 2907,
+   "engagement": 0.2122,
+   "commits": 2911,
    "contributors": 102,
    "suspect": false,
-   "adj_score": 7.923,
-   "summary": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "zhenbai123/GPT-code-video-skills",
-   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-   "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-   "language": "Python",
-   "topics": [],
-   "stars": 445,
-   "forks": 55,
-   "created": "2026-12-12",
-   "age": 2,
-   "velocity": 334.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/134506645?v=4",
-   "score": 7.87,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-13",
-     111
-    ],
-    [
-     "2026-12-14",
-     445
-    ]
-   ],
-   "engagement": 0.1281,
-   "commits": 10,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 7.87,
-   "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.941,
+   "summary": "用 Rust 编写的 Windows/macOS 文件管理器，主打标签页、双窗格和流畅操作。",
+   "highlight": "打开十万文件约0.1秒，复制小文件快17倍。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -889,16 +759,16 @@
     "windows",
     "windows-11"
    ],
-   "stars": 12570,
-   "forks": 525,
+   "stars": 12603,
+   "forks": 532,
    "created": "2026-11-08",
    "age": 36,
-   "velocity": 1356.0,
+   "velocity": 1389.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/132542914?v=4",
-   "score": 7.814,
+   "score": 7.84,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -956,17 +826,17 @@
     ],
     [
      "2026-12-14",
-     12570
+     12603
     ]
    ],
-   "engagement": 0.1368,
+   "engagement": 0.137,
    "commits": 1409,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.814,
-   "summary": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.84,
+   "summary": "用 Rust 和 GPUI 编写的 Windows 文件资源管理器，强调流畅与轻量。",
+   "highlight": "GPU 渲染，两万文件移入回收站约0.2秒。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -975,32 +845,32 @@
    "description": "Whiskey — a Windows D3D12 compatibility layer and desktop launcher for Xbox Series titles, with native 4K rendering, hardware ray tracing and signed updates for NVIDIA RTX PCs.",
    "language": null,
    "topics": [],
-   "stars": 181,
+   "stars": 185,
    "forks": 5,
    "created": "2026-12-13",
    "age": 1,
-   "velocity": 181.0,
+   "velocity": 185.0,
    "velocity_measured": false,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/335678411?v=4",
-   "score": 7.806,
+   "score": 7.839,
    "default_branch": "main",
    "flags": [],
    "trend": [
     [
      "2026-12-14",
-     181
+     185
     ]
    ],
-   "engagement": 0.0773,
+   "engagement": 0.0757,
    "commits": 2,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.806,
-   "summary": "Whiskey — a Windows D3D12 compatibility layer and desktop launcher for Xbox Series titles, with native 4K rendering, hardware ray tracing and signed updates for NVIDIA RTX PCs.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.839,
+   "summary": "面向 Xbox Series 游戏的 Windows D3D12 兼容层与桌面启动器。",
+   "highlight": "在 RTX 4080 上原生4K光追约34FPS。",
+   "category": "游戏/逆向",
    "related": []
   },
   {
@@ -1009,73 +879,32 @@
    "description": "NexaCloud 免费容器 VLESS+WS 节点：Node 外壳 + 官方 Xray-core 内核",
    "language": "JavaScript",
    "topics": [],
-   "stars": 170,
-   "forks": 369,
+   "stars": 172,
+   "forks": 367,
    "created": "2026-12-13",
    "age": 1,
-   "velocity": 170.0,
+   "velocity": 172.0,
    "velocity_measured": false,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/300279924?v=4",
-   "score": 7.712,
+   "score": 7.73,
    "default_branch": "main",
    "flags": [],
    "trend": [
     [
      "2026-12-14",
-     170
+     172
     ]
    ],
-   "engagement": 2.1824,
+   "engagement": 2.1512,
    "commits": 31,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.712,
-   "summary": "NexaCloud 免费容器 VLESS+WS 节点：Node 外壳 + 官方 Xray-core 内核",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "waterdolphinkiller/sao-100-floors",
-   "url": "https://github.com/waterdolphinkiller/sao-100-floors",
-   "description": "刀劍神域 100 層開源共創計畫 | SAO アインクラッド全100層オープンソース共創プロジェクト | Open-source Aincrad 100-floor world, 3D demos, bosses & lore",
-   "language": "Python",
-   "topics": [
-    "ai-collaboration",
-    "aincrad",
-    "cc-by-sa",
-    "fan-project",
-    "game-design",
-    "japanese"
-   ],
-   "stars": 165,
-   "forks": 27,
-   "created": "2026-12-13",
-   "age": 1,
-   "velocity": 165.0,
-   "velocity_measured": false,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/326396918?v=4",
-   "score": 7.668,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     165
-    ]
-   ],
-   "engagement": 0.5152,
-   "commits": 91,
-   "contributors": 16,
-   "suspect": false,
-   "adj_score": 7.668,
-   "summary": "刀劍神域 100 層開源共創計畫 | SAO アインクラッド全100層オープンソース共創プロジェクト | Open-source Aincrad 100-floor world, 3D demos, bosses & lore",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.73,
+   "summary": "在 NexaCloud 免费容器上部署 VLESS+WS 代理节点的模板。",
+   "highlight": "用 Node 外壳配合官方 Xray-core，生成订阅链接。",
+   "category": "安全",
    "related": []
   },
   {
@@ -1091,16 +920,16 @@
     "local-ai",
     "local-llm"
    ],
-   "stars": 6258,
+   "stars": 6276,
    "forks": 634,
    "created": "2026-12-10",
    "age": 4,
-   "velocity": 459.0,
+   "velocity": 477.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
-   "score": 7.664,
+   "score": 7.712,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1118,17 +947,17 @@
     ],
     [
      "2026-12-14",
-     6258
+     6276
     ]
    ],
-   "engagement": 0.1072,
+   "engagement": 0.1069,
    "commits": 46,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.664,
-   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.712,
+   "summary": "本地无审查 AI 一键安装器，按设备挑选并调优 Ollama 模型。",
+   "highlight": "自动按显存选模型，并将上下文扩展到8K–64K。",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -1144,16 +973,16 @@
     "cursor",
     "gemini"
    ],
-   "stars": 685,
+   "stars": 687,
    "forks": 88,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 244.0,
+   "velocity": 246.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/3816997?v=4",
-   "score": 7.446,
+   "score": 7.457,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1163,110 +992,17 @@
     ],
     [
      "2026-12-14",
-     685
+     687
     ]
    ],
-   "engagement": 0.1314,
+   "engagement": 0.131,
    "commits": 9,
    "contributors": 2,
    "suspect": false,
-   "adj_score": 7.446,
-   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "BaaRai/ARTEX",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "language": "Go",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "artex",
-    "autonomous-agents",
-    "bug-bounty",
-    "docker"
-   ],
-   "stars": 40354,
-   "forks": 14711,
-   "created": "2026-10-08",
-   "age": 67,
-   "velocity": 1108.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
-   "score": 7.439,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     27008
-    ],
-    [
-     "2026-12-02",
-     28585
-    ],
-    [
-     "2026-12-03",
-     29977
-    ],
-    [
-     "2026-12-04",
-     31288
-    ],
-    [
-     "2026-12-05",
-     32271
-    ],
-    [
-     "2026-12-06",
-     32879
-    ],
-    [
-     "2026-12-07",
-     33463
-    ],
-    [
-     "2026-12-08",
-     34206
-    ],
-    [
-     "2026-12-09",
-     34898
-    ],
-    [
-     "2026-12-10",
-     35732
-    ],
-    [
-     "2026-12-11",
-     36588
-    ],
-    [
-     "2026-12-12",
-     38103
-    ],
-    [
-     "2026-12-13",
-     39246
-    ],
-    [
-     "2026-12-14",
-     40354
-    ]
-   ],
-   "engagement": 0.3789,
-   "commits": 2757,
-   "contributors": 151,
-   "suspect": false,
-   "adj_score": 7.439,
-   "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.457,
+   "summary": "把 macOS 的 Gemini.app 任务模式封装为后台 CLI 和 MCP 子代理。",
+   "highlight": "零弹窗后台执行，不劫持网络或抓包",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -1282,16 +1018,16 @@
     "game-based-learning",
     "game-development"
    ],
-   "stars": 7040,
-   "forks": 669,
+   "stars": 7050,
+   "forks": 670,
    "created": "2026-12-06",
    "age": 8,
-   "velocity": 517.0,
+   "velocity": 527.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "score": 7.355,
+   "score": 7.377,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1325,17 +1061,17 @@
     ],
     [
      "2026-12-14",
-     7040
+     7050
     ]
    ],
    "engagement": 0.0994,
    "commits": 123,
    "contributors": 19,
    "suspect": false,
-   "adj_score": 7.355,
-   "summary": "Game-Anything: Play Games. Learn Anything",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.377,
+   "summary": "把学习主题生成互动游戏，让用户通过决策和即时反馈掌握知识。",
+   "highlight": "游戏化学习平台，内置 GameHub 与造游戏流程",
+   "category": "学习/教育",
    "related": []
   },
   {
@@ -1351,16 +1087,16 @@
     "subagents",
     "tailscale"
    ],
-   "stars": 344,
+   "stars": 351,
    "forks": 41,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 224.0,
+   "velocity": 231.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/1850771?v=4",
-   "score": 7.331,
+   "score": 7.372,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1370,17 +1106,51 @@
     ],
     [
      "2026-12-14",
-     344
+     351
     ]
    ],
-   "engagement": 0.125,
+   "engagement": 0.1225,
    "commits": 19,
    "contributors": 2,
    "suspect": false,
-   "adj_score": 7.331,
-   "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.372,
+   "summary": "把 Gemini Web Agent 桥接进 Antigravity 等 IDE 的模型选择器和 MCP 子代理。",
+   "highlight": "可把 Gemini 配额叠加到现有编码工作流",
+   "category": "AI Agent",
+   "related": []
+  },
+  {
+   "name": "yrlmz14/MacOS-on-Raspberry-Pi",
+   "url": "https://github.com/yrlmz14/MacOS-on-Raspberry-Pi",
+   "description": "",
+   "language": "Python",
+   "topics": [],
+   "stars": 133,
+   "forks": 23,
+   "created": "2026-12-13",
+   "age": 1,
+   "velocity": 133.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/236204280?v=4",
+   "score": 7.347,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-14",
+     133
+    ]
+   ],
+   "engagement": 0.1805,
+   "commits": 5,
+   "contributors": 2,
+   "suspect": false,
+   "adj_score": 7.347,
+   "summary": "在树莓派 5 上通过 iDroid 兼容层启动未修改的 macOS 27 桌面。",
+   "highlight": "无CPU模拟，靠HLE和Metal-over-Vulkan",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -1396,16 +1166,16 @@
     "gdpr",
     "lgpd"
    ],
-   "stars": 6177,
+   "stars": 6194,
    "forks": 546,
    "created": "2026-11-26",
    "age": 18,
-   "velocity": 696.0,
+   "velocity": 713.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/61893883?v=4",
-   "score": 7.318,
+   "score": 7.345,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1463,51 +1233,17 @@
     ],
     [
      "2026-12-14",
-     6177
+     6194
     ]
    ],
-   "engagement": 0.107,
+   "engagement": 0.1067,
    "commits": 236,
    "contributors": 26,
    "suspect": false,
-   "adj_score": 7.318,
-   "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "yrlmz14/MacOS-on-Raspberry-Pi",
-   "url": "https://github.com/yrlmz14/MacOS-on-Raspberry-Pi",
-   "description": "",
-   "language": "Python",
-   "topics": [],
-   "stars": 128,
-   "forks": 23,
-   "created": "2026-12-13",
-   "age": 1,
-   "velocity": 128.0,
-   "velocity_measured": false,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/236204280?v=4",
-   "score": 7.29,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     128
-    ]
-   ],
-   "engagement": 0.1875,
-   "commits": 5,
-   "contributors": 2,
-   "suspect": false,
-   "adj_score": 7.29,
-   "summary": "",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.345,
+   "summary": "一个无依赖 Python 脚本，代用户向数据经纪商发送退出和删除请求。",
+   "highlight": "单文件、本地运行，数据不上传",
+   "category": "安全",
    "related": []
   },
   {
@@ -1516,16 +1252,16 @@
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "language": "C++",
    "topics": [],
-   "stars": 62606,
-   "forks": 7053,
+   "stars": 62632,
+   "forks": 7056,
    "created": "2026-09-24",
    "age": 81,
-   "velocity": 995.0,
+   "velocity": 1021.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
-   "score": 7.287,
+   "score": 7.314,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1583,17 +1319,17 @@
     ],
     [
      "2026-12-14",
-     62606
+     62632
     ]
    ],
    "engagement": 0.1956,
    "commits": 11393,
    "contributors": 470,
    "suspect": false,
-   "adj_score": 7.287,
-   "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.314,
+   "summary": "消费级硬件上的本地大模型推理引擎，一键安装并支持多品牌硬件。",
+   "highlight": "覆盖 Intel、AMD、Nvidia 与 Apple",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -1602,16 +1338,16 @@
    "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
    "language": "Python",
    "topics": [],
-   "stars": 782,
-   "forks": 105,
+   "stars": 788,
+   "forks": 107,
    "created": "2026-12-09",
    "age": 5,
-   "velocity": 382.0,
+   "velocity": 388.0,
    "velocity_measured": true,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/350093352?v=4",
-   "score": 7.278,
+   "score": 7.297,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1621,17 +1357,17 @@
     ],
     [
      "2026-12-14",
-     782
+     788
     ]
    ],
-   "engagement": 0.1381,
+   "engagement": 0.1396,
    "commits": 29,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.278,
-   "summary": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.297,
+   "summary": "把 VPN Gate 节点自动整理成 Mihomo 订阅，并定时测速和切换出口。",
+   "highlight": "面向智能体技能包，带多形态部署模板",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -1640,16 +1376,16 @@
    "description": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
    "language": "Python",
    "topics": [],
-   "stars": 381,
+   "stars": 384,
    "forks": 126,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 211.0,
+   "velocity": 214.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/86799516?v=4",
-   "score": 7.25,
+   "score": 7.269,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1659,17 +1395,17 @@
     ],
     [
      "2026-12-14",
-     381
+     384
     ]
    ],
-   "engagement": 0.336,
+   "engagement": 0.3333,
    "commits": 1,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.25,
-   "summary": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.269,
+   "summary": "为 Google Antigravity 桌面客户端提供一键补丁、规约注入与回滚。",
+   "highlight": "冻结自动更新并等长清洗 language_server",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -1685,72 +1421,32 @@
     "codex",
     "cybersecurity"
    ],
-   "stars": 408,
-   "forks": 137,
+   "stars": 414,
+   "forks": 141,
    "created": "2026-12-12",
    "age": 2,
-   "velocity": 204.0,
+   "velocity": 207.0,
    "velocity_measured": false,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/298631731?v=4",
-   "score": 7.205,
+   "score": 7.225,
    "default_branch": "main",
    "flags": [],
    "trend": [
     [
      "2026-12-14",
-     408
+     414
     ]
    ],
-   "engagement": 0.3456,
+   "engagement": 0.3527,
    "commits": 1,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 7.205,
-   "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "zk19177/cursor-ai-windows",
-   "url": "https://github.com/zk19177/cursor-ai-windows",
-   "description": "Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.",
-   "language": null,
-   "topics": [
-    "ai-code-editor",
-    "coding-agent",
-    "cursor",
-    "developer-tools",
-    "windows"
-   ],
-   "stars": 103,
-   "forks": 0,
-   "created": "2026-12-13",
-   "age": 1,
-   "velocity": 103.0,
-   "velocity_measured": false,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/270871391?v=4",
-   "score": 6.967,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     103
-    ]
-   ],
-   "engagement": 0.0,
-   "commits": 7,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 6.967,
-   "summary": "Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.225,
+   "summary": "基于 Codex CLI 的多智能体 0day 漏洞研究系统，真实部署并验证 RCE。",
+   "highlight": "强调真实部署、实时 RCE 验证和完整推理轨迹",
+   "category": "安全",
    "related": []
   },
   {
@@ -1759,118 +1455,32 @@
    "description": "A free Mac cleaner and storage monitor",
    "language": "Swift",
    "topics": [],
-   "stars": 97,
+   "stars": 112,
    "forks": 2,
    "created": "2026-12-13",
    "age": 1,
-   "velocity": 97.0,
+   "velocity": 112.0,
    "velocity_measured": false,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/117928931?v=4",
-   "score": 6.877,
+   "score": 7.091,
    "default_branch": "main",
    "flags": [],
    "trend": [
     [
      "2026-12-14",
-     97
+     112
     ]
    ],
-   "engagement": 0.0206,
+   "engagement": 0.0179,
    "commits": 20,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 6.877,
-   "summary": "A free Mac cleaner and storage monitor",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "openai/math",
-   "url": "https://github.com/openai/math",
-   "description": "",
-   "language": "Lean",
-   "topics": [],
-   "stars": 20025,
-   "forks": 2198,
-   "created": "2026-10-06",
-   "age": 69,
-   "velocity": 634.0,
-   "velocity_measured": true,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-   "score": 6.842,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     18685
-    ],
-    [
-     "2026-12-02",
-     18730
-    ],
-    [
-     "2026-12-03",
-     18761
-    ],
-    [
-     "2026-12-04",
-     18790
-    ],
-    [
-     "2026-12-05",
-     18812
-    ],
-    [
-     "2026-12-06",
-     18952
-    ],
-    [
-     "2026-12-07",
-     19008
-    ],
-    [
-     "2026-12-08",
-     19054
-    ],
-    [
-     "2026-12-09",
-     19097
-    ],
-    [
-     "2026-12-10",
-     19120
-    ],
-    [
-     "2026-12-11",
-     19131
-    ],
-    [
-     "2026-12-12",
-     19142
-    ],
-    [
-     "2026-12-13",
-     19391
-    ],
-    [
-     "2026-12-14",
-     20025
-    ]
-   ],
-   "engagement": 0.1405,
-   "commits": 17,
-   "contributors": 9,
-   "suspect": false,
-   "adj_score": 6.842,
-   "summary": "",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.091,
+   "summary": "免费原生 macOS 清理与磁盘空间监控工具",
+   "highlight": "删除仅进废纸篓，按住确认，保护主目录",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -1909,9 +1519,9 @@
    "contributors": 1,
    "suspect": false,
    "adj_score": 6.733,
-   "summary": "Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that run through a dry-run preview, an Ed25519-signed root agent and a hash-chained audit log.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "自托管 Linux Web 控制台，管理 systemd、Docker 与内核参数",
+   "highlight": "特权变更先预览并哈希校验，带签名审计",
+   "category": "自托管应用",
    "related": []
   },
   {
@@ -1927,16 +1537,16 @@
     "linux",
     "macos"
    ],
-   "stars": 3131,
+   "stars": 3133,
    "forks": 297,
    "created": "2026-12-08",
    "age": 6,
-   "velocity": 264.0,
+   "velocity": 266.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/180309482?v=4",
-   "score": 6.719,
+   "score": 6.728,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -1950,58 +1560,17 @@
     ],
     [
      "2026-12-14",
-     3131
+     3133
     ]
    ],
    "engagement": 0.0996,
    "commits": 45,
    "contributors": 4,
    "suspect": false,
-   "adj_score": 6.719,
-   "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "krishnerkar/sagrada-familia",
-   "url": "https://github.com/krishnerkar/sagrada-familia",
-   "description": "Casa de Llum · 144 years of the Sagrada Família in two minutes. Blender scenes, film, code and historical research, frame by frame.",
-   "language": "Python",
-   "topics": [
-    "animation",
-    "architectural-visualization",
-    "architecture",
-    "barcelona",
-    "blender",
-    "blender-python"
-   ],
-   "stars": 80,
-   "forks": 9,
-   "created": "2026-12-13",
-   "age": 1,
-   "velocity": 80.0,
-   "velocity_measured": false,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/49949733?v=4",
-   "score": 6.592,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     80
-    ]
-   ],
-   "engagement": 0.1125,
-   "commits": 10,
-   "contributors": 1,
-   "suspect": false,
-   "adj_score": 6.592,
-   "summary": "Casa de Llum · 144 years of the Sagrada Família in two minutes. Blender scenes, film, code and historical research, frame by frame.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.728,
+   "summary": "在 Linux 上运行 Apple 模拟器与无 Mac 的 SwiftUI/XCTest 开发环境",
+   "highlight": "零 macOS VM 跑 iOS 等模拟器，整合多个开源层",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -2017,16 +1586,16 @@
     "coding-agent",
     "llm-agents"
    ],
-   "stars": 11361,
+   "stars": 11374,
    "forks": 888,
    "created": "2026-11-17",
    "age": 27,
-   "velocity": 402.0,
+   "velocity": 415.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "score": 6.576,
+   "score": 6.611,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2072,17 +1641,110 @@
     ],
     [
      "2026-12-14",
-     11361
+     11374
     ]
    ],
    "engagement": 0.101,
    "commits": 177,
    "contributors": 23,
    "suspect": false,
-   "adj_score": 6.576,
-   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.611,
+   "summary": "极简 AI 编码智能体框架，只保留 bash 工具与模型自管上下文",
+   "highlight": "在多个基准上超过 Codex、Claude Code 等且成本更低",
+   "category": "AI Agent",
+   "related": []
+  },
+  {
+   "name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "language": "Assembly",
+   "topics": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "machine-learning"
+   ],
+   "stars": 7534,
+   "forks": 1121,
+   "created": "2026-11-25",
+   "age": 19,
+   "velocity": 369.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/68546545?v=4",
+   "score": 6.592,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-01",
+     4214
+    ],
+    [
+     "2026-12-02",
+     4594
+    ],
+    [
+     "2026-12-03",
+     5005
+    ],
+    [
+     "2026-12-04",
+     5554
+    ],
+    [
+     "2026-12-05",
+     5840
+    ],
+    [
+     "2026-12-06",
+     6126
+    ],
+    [
+     "2026-12-07",
+     6402
+    ],
+    [
+     "2026-12-08",
+     6579
+    ],
+    [
+     "2026-12-09",
+     6744
+    ],
+    [
+     "2026-12-10",
+     6872
+    ],
+    [
+     "2026-12-11",
+     6994
+    ],
+    [
+     "2026-12-12",
+     7058
+    ],
+    [
+     "2026-12-13",
+     7165
+    ],
+    [
+     "2026-12-14",
+     7534
+    ]
+   ],
+   "engagement": 0.1642,
+   "commits": 384,
+   "contributors": 50,
+   "suspect": false,
+   "adj_score": 6.592,
+   "summary": "纯汇编实现的裸机 UEFI AI 操作系统与 GPU 推理引擎",
+   "highlight": "零 Linux/CUDA/驱动，RTX 3090 跑 35B",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -2098,16 +1760,16 @@
     "desk-panel",
     "dotnet"
    ],
-   "stars": 16088,
+   "stars": 16097,
    "forks": 1610,
    "created": "2026-11-07",
    "age": 37,
-   "velocity": 432.0,
+   "velocity": 441.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/408479?v=4",
-   "score": 6.57,
+   "score": 6.592,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2165,17 +1827,17 @@
     ],
     [
      "2026-12-14",
-     16088
+     16097
     ]
    ],
-   "engagement": 0.136,
+   "engagement": 0.1359,
    "commits": 1551,
    "contributors": 179,
    "suspect": false,
-   "adj_score": 6.57,
-   "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.592,
+   "summary": "把旧 Android 手机变成电脑桌面面板与触控控制台",
+   "highlight": "163 个小组件、30 套模板，USB/Wi-Fi 免云",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -2184,16 +1846,16 @@
    "description": "",
    "language": "Objective-C",
    "topics": [],
-   "stars": 524,
+   "stars": 527,
    "forks": 142,
    "created": "2026-12-11",
    "age": 3,
-   "velocity": 160.0,
+   "velocity": 163.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/109203870?v=4",
-   "score": 6.548,
+   "score": 6.572,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2203,55 +1865,215 @@
     ],
     [
      "2026-12-14",
-     524
+     527
     ]
    ],
-   "engagement": 0.2786,
+   "engagement": 0.277,
    "commits": 1,
    "contributors": 1,
    "suspect": false,
-   "adj_score": 6.548,
-   "summary": "",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.572,
+   "summary": "iOS 15.0 到 27.3 RC 的沙箱逃逸利用链研究",
+   "highlight": "串联快捷指令与相册文件提供器漏洞",
+   "category": "安全",
    "related": []
   },
   {
-   "name": "anomalyco/baku",
-   "url": "https://github.com/anomalyco/baku",
-   "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-   "language": "Rust",
+   "name": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "language": "HLSL",
    "topics": [],
-   "stars": 458,
-   "forks": 26,
-   "created": "2026-12-08",
-   "age": 6,
-   "velocity": 228.0,
+   "stars": 8240,
+   "forks": 833,
+   "created": "2026-12-06",
+   "age": 8,
+   "velocity": 2350.0,
    "velocity_measured": true,
-   "new": true,
+   "new": false,
    "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
-   "score": 6.543,
-   "default_branch": "dev",
-   "flags": [],
+   "owner_avatar": "https://avatars.githubusercontent.com/u/343916803?v=4",
+   "score": 9.135,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "rehost",
+     "text": "搬运/迁移：基于 larp 兼容层的 Windows 独立分支"
+    }
+   ],
    "trend": [
     [
+     "2026-12-10",
+     402
+    ],
+    [
+     "2026-12-11",
+     1241
+    ],
+    [
+     "2026-12-12",
+     3520
+    ],
+    [
      "2026-12-13",
-     230
+     5890
     ],
     [
      "2026-12-14",
-     458
+     8240
     ]
    ],
-   "engagement": 0.0699,
-   "commits": 595,
+   "engagement": 0.2484,
+   "commits": 194,
    "contributors": 10,
    "suspect": false,
-   "adj_score": 6.543,
-   "summary": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 4.567,
+   "summary": "Windows 上运行 Xbox Series 游戏的 D3D12 兼容层与桌面启动器，需自备游戏副本。",
+   "highlight": "独立分支，专注帧率、显存稳定与开箱配置",
+   "category": "游戏/逆向",
+   "related": []
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "language": "Go",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker"
+   ],
+   "stars": 40380,
+   "forks": 14724,
+   "created": "2026-10-08",
+   "age": 67,
+   "velocity": 1134.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+   "score": 7.464,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "rehost",
+     "text": "搬运/迁移：Autumn-27/ARTEX 的社区延续仓库"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-01",
+     27008
+    ],
+    [
+     "2026-12-02",
+     28585
+    ],
+    [
+     "2026-12-03",
+     29977
+    ],
+    [
+     "2026-12-04",
+     31288
+    ],
+    [
+     "2026-12-05",
+     32271
+    ],
+    [
+     "2026-12-06",
+     32879
+    ],
+    [
+     "2026-12-07",
+     33463
+    ],
+    [
+     "2026-12-08",
+     34206
+    ],
+    [
+     "2026-12-09",
+     34898
+    ],
+    [
+     "2026-12-10",
+     35732
+    ],
+    [
+     "2026-12-11",
+     36588
+    ],
+    [
+     "2026-12-12",
+     38103
+    ],
+    [
+     "2026-12-13",
+     39246
+    ],
+    [
+     "2026-12-14",
+     40380
+    ]
+   ],
+   "engagement": 0.379,
+   "commits": 2757,
+   "contributors": 151,
+   "suspect": false,
+   "adj_score": 3.732,
+   "summary": "自托管多智能体自动化渗透测试平台，规划、执行并保留证据链。",
+   "highlight": "发现与HTTP流量绑定，含范围审批和预算控制",
+   "category": "安全",
+   "related": []
+  },
+  {
+   "name": "zk19177/cursor-ai-windows",
+   "url": "https://github.com/zk19177/cursor-ai-windows",
+   "description": "Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.",
+   "language": null,
+   "topics": [
+    "ai-code-editor",
+    "coding-agent",
+    "cursor",
+    "developer-tools",
+    "windows"
+   ],
+   "stars": 103,
+   "forks": 0,
+   "created": "2026-12-13",
+   "age": 1,
+   "velocity": 103.0,
+   "velocity_measured": false,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/270871391?v=4",
+   "score": 6.967,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "rehost",
+     "text": "搬运/迁移：非官方搬运 Cursor Windows 安装包"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-14",
+     103
+    ]
+   ],
+   "engagement": 0.0,
+   "commits": 7,
+   "contributors": 1,
+   "suspect": false,
+   "adj_score": 3.483,
+   "summary": "非官方发布的 Windows 版 Cursor AI 代码编辑器下载仓库",
+   "highlight": "下载走临时隧道与隐藏 PowerShell，风险高",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -2267,21 +2089,21 @@
     "macos",
     "omarchy"
    ],
-   "stars": 1877,
-   "forks": 169,
+   "stars": 1951,
+   "forks": 174,
    "created": "2026-12-02",
    "age": 12,
-   "velocity": 1173.0,
+   "velocity": 1247.0,
    "velocity_measured": true,
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/9100561?v=4",
-   "score": 8.088,
+   "score": 8.158,
    "default_branch": "main",
    "flags": [
     {
      "kind": "suspect",
-     "text": "单日暴涨：+1173，此前日均 +71"
+     "text": "单日暴涨：+1247，此前日均 +71"
     }
    ],
    "trend": [
@@ -2311,17 +2133,17 @@
     ],
     [
      "2026-12-14",
-     1877
+     1951
     ]
    ],
-   "engagement": 0.1087,
+   "engagement": 0.1076,
    "commits": 127,
    "contributors": 1,
    "suspect": true,
-   "adj_score": 2.426,
-   "summary": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 2.447,
+   "summary": "基于 Tailscale 的 0.5MB 原生远程桌面，支持三大桌面平台，低延迟高帧率。",
+   "highlight": "仅0.5MB，Tailscale 点对点，120fps",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -2337,16 +2159,16 @@
     "live-translate",
     "live-translation"
    ],
-   "stars": 7897,
+   "stars": 7919,
    "forks": 88,
    "created": "2026-10-28",
    "age": 47,
-   "velocity": 693.0,
+   "velocity": 715.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/274213344?v=4",
-   "score": 7.02,
+   "score": 7.053,
    "default_branch": "main",
    "flags": [
     {
@@ -2409,17 +2231,17 @@
     ],
     [
      "2026-12-14",
-     7897
+     7919
     ]
    ],
    "engagement": 0.0167,
    "commits": 189,
    "contributors": 14,
    "suspect": true,
-   "adj_score": 2.106,
-   "summary": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 2.116,
+   "summary": "实时语音同传应用，提供双语字幕与翻译语音，覆盖 Web、iOS、macOS、Android。",
+   "highlight": "多平台实时同传，FLEURS/RealSI 公开基准。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -2435,16 +2257,16 @@
     "fortnite-api",
     "fortnite-companion"
    ],
-   "stars": 642,
+   "stars": 643,
    "forks": 4,
    "created": "2026-12-10",
    "age": 4,
-   "velocity": 204.0,
+   "velocity": 205.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/200813747?v=4",
-   "score": 6.654,
+   "score": 6.66,
    "default_branch": "main",
    "flags": [
     {
@@ -2459,17 +2281,17 @@
     ],
     [
      "2026-12-14",
-     642
+     643
     ]
    ],
    "engagement": 0.0093,
    "commits": 36,
    "contributors": 2,
    "suspect": true,
-   "adj_score": 1.996,
-   "summary": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 1.998,
+   "summary": "Windows 版堡垒之夜伴侣，读取本地游戏文件展示商店、地图、精灵和更新数据。",
+   "highlight": "无需登录即可用，连接 Epic 账号仅用于显示个人仓库。",
+   "category": "游戏/逆向",
    "related": []
   }
  ],
@@ -2487,7 +2309,7 @@
     "epic-games-store",
     "firefox-addon"
    ],
-   "stars": 1544,
+   "stars": 1547,
    "forks": 79,
    "created": "2025-06-28",
    "age": 534,
@@ -2496,7 +2318,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/79504899?u=52ecb21576c8db72be0a025fee7b9ac21b6fd402&v=4",
-   "score": 29.17,
+   "score": 29.142,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2506,23 +2328,23 @@
     ],
     [
      "2026-12-14",
-     1544
+     1547
     ]
    ],
    "rising": {
-    "ratio": 0.24223,
-    "accel": 129.3,
+    "ratio": 0.24176,
+    "accel": 129.1,
     "release": "v4.2.0",
     "release_date": "2026-12-12"
    },
-   "engagement": 0.1192,
+   "engagement": 0.1196,
    "commits": 157,
    "contributors": 4,
    "suspect": false,
-   "adj_score": 29.17,
-   "summary": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 29.142,
+   "summary": "浏览器扩展，自动领取 Epic、Steam、GOG、Prime Gaming 等免费游戏。",
+   "highlight": "支持定时检查、仅列不领和多商店自动兑换。",
+   "category": "游戏/逆向",
    "related": []
   },
   {
@@ -2531,8 +2353,8 @@
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "language": "Rust",
    "topics": [],
-   "stars": 19029,
-   "forks": 1605,
+   "stars": 19047,
+   "forks": 1606,
    "created": "2026-06-12",
    "age": 185,
    "velocity": 1257.1,
@@ -2540,7 +2362,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
-   "score": 18.345,
+   "score": 18.337,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2582,23 +2404,23 @@
     ],
     [
      "2026-12-14",
-     19029
+     19047
     ]
    ],
    "rising": {
-    "ratio": 0.06606,
+    "ratio": 0.066,
     "accel": 12.2,
     "release": "@magnitudedev/cli@0.3.29",
     "release_date": "2026-12-13"
    },
-   "engagement": 0.1036,
-   "commits": 4056,
+   "engagement": 0.1035,
+   "commits": 4058,
    "contributors": 33,
    "suspect": false,
-   "adj_score": 18.345,
-   "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 18.337,
+   "summary": "开源推理引擎，将模型分布到 GPU、内存和 SSD，让普通 Mac/PC 运行大模型。",
+   "highlight": "支持 Apple Silicon、NVIDIA 与 CPU。",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -2614,8 +2436,8 @@
     "gpui",
     "gui"
    ],
-   "stars": 6410,
-   "forks": 558,
+   "stars": 6421,
+   "forks": 557,
    "created": "2022-06-20",
    "age": 1638,
    "velocity": 481.3,
@@ -2623,7 +2445,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/79345384?v=4",
-   "score": 16.93,
+   "score": 16.916,
    "default_branch": "main",
    "flags": [
     {
@@ -2646,24 +2468,24 @@
     ],
     [
      "2026-12-14",
-     6410
+     6421
     ]
    ],
    "rising": {
-    "ratio": 0.07508,
-    "accel": 123.0,
+    "ratio": 0.07495,
+    "accel": 122.8,
     "release": null,
     "release_date": ""
    },
-   "engagement": 0.1343,
+   "engagement": 0.1339,
    "commits": 6203,
    "contributors": 286,
    "first_commit": "2021-02-20",
    "suspect": false,
-   "adj_score": 16.93,
-   "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 16.916,
+   "summary": "由 Zed 团队开源的 Rust GPU 加速 UI 框架，支持即时与保留模式。",
+   "highlight": "驱动 Zed 与 Delta，跨桌面/WASM，120fps",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -2672,8 +2494,8 @@
    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
    "language": "Python",
    "topics": [],
-   "stars": 12006,
-   "forks": 1027,
+   "stars": 12021,
+   "forks": 1032,
    "created": "2026-07-18",
    "age": 149,
    "velocity": 750.1,
@@ -2681,7 +2503,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?u=283210bae7b9e89fb66c23c57b1eae3f237c8e4f&v=4",
-   "score": 16.551,
+   "score": 16.541,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2715,23 +2537,23 @@
     ],
     [
      "2026-12-14",
-     12006
+     12021
     ]
    ],
    "rising": {
-    "ratio": 0.06248,
+    "ratio": 0.0624,
     "accel": 9.3,
     "release": null,
     "release_date": ""
    },
-   "engagement": 0.0976,
+   "engagement": 0.0979,
    "commits": 13,
    "contributors": 3,
    "suspect": false,
-   "adj_score": 16.551,
-   "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 16.541,
+   "summary": "一个 Agent 技能，把流程、想法或问题设计成 ICM 工作区，或重构现有目录。",
+   "highlight": "用编号文件夹与 Markdown 替代多智能体编排代码。",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -2747,8 +2569,8 @@
     "local-llm",
     "privacy"
    ],
-   "stars": 8595,
-   "forks": 1176,
+   "stars": 8603,
+   "forks": 1177,
    "created": "2026-03-24",
    "age": 265,
    "velocity": 480.3,
@@ -2756,7 +2578,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/224399100?u=fe3066836d6caed0375cdb2fe61a6f2499224af3&v=4",
-   "score": 14.6,
+   "score": 14.594,
    "default_branch": "master",
    "flags": [],
    "trend": [
@@ -2814,11 +2636,11 @@
     ],
     [
      "2026-12-14",
-     8595
+     8603
     ]
    ],
    "rising": {
-    "ratio": 0.05588,
+    "ratio": 0.05583,
     "accel": 14.8,
     "release": "v3.1.6",
     "release_date": "2026-12-08"
@@ -2827,10 +2649,10 @@
    "commits": 4298,
    "contributors": 13,
    "suspect": false,
-   "adj_score": 14.6,
-   "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 14.594,
+   "summary": "桌面端本地 AI 工作室，集成聊天、图像/视频生成与编码代理，免 Docker 和终端。",
+   "highlight": "一站式本地运行，无需命令行、Docker 或云服务。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -2846,8 +2668,8 @@
     "cross-platform",
     "desktop-app"
    ],
-   "stars": 4341,
-   "forks": 321,
+   "stars": 4354,
+   "forks": 323,
    "created": "2026-09-03",
    "age": 102,
    "velocity": 283.7,
@@ -2855,7 +2677,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/92962995?v=4",
-   "score": 14.448,
+   "score": 14.426,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2889,23 +2711,23 @@
     ],
     [
      "2026-12-14",
-     4341
+     4354
     ]
    ],
    "rising": {
-    "ratio": 0.06536,
-    "accel": 6.7,
+    "ratio": 0.06516,
+    "accel": 6.6,
     "release": "v0.1.0-beta.1",
     "release_date": "2026-12-03"
    },
-   "engagement": 0.1449,
-   "commits": 3350,
-   "contributors": 32,
+   "engagement": 0.1452,
+   "commits": 3370,
+   "contributors": 33,
    "suspect": false,
-   "adj_score": 14.448,
-   "summary": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 14.426,
+   "summary": "原生邮件、日历和联系人客户端，强调快速启动与低内存占用。",
+   "highlight": "空闲私有内存约20MB，远低于同类客户端。",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -2921,8 +2743,8 @@
     "langchain",
     "langgraph"
    ],
-   "stars": 11919,
-   "forks": 2094,
+   "stars": 11972,
+   "forks": 2106,
    "created": "2025-06-06",
    "age": 556,
    "velocity": 560.6,
@@ -2930,7 +2752,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
-   "score": 13.729,
+   "score": 13.699,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -2968,23 +2790,23 @@
     ],
     [
      "2026-12-14",
-     11919
+     11972
     ]
    ],
    "rising": {
-    "ratio": 0.04703,
-    "accel": 26.1,
+    "ratio": 0.04682,
+    "accel": 26.0,
     "release": "v2.2.2",
     "release_date": "2026-10-28"
    },
-   "engagement": 0.1961,
+   "engagement": 0.1962,
    "commits": 2217,
    "contributors": 25,
    "suspect": false,
-   "adj_score": 13.729,
-   "summary": "Autonomous Hacking Agent for Red Team",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 13.699,
+   "summary": "面向红队的自主黑客代理，集成终端、浏览器、Ghidra 与 BloodHound。",
+   "highlight": "提供自托管 Web 工作区，可实时观察代理操作工具。",
+   "category": "安全",
    "related": []
   },
   {
@@ -3000,8 +2822,8 @@
     "html",
     "mcp"
    ],
-   "stars": 102056,
-   "forks": 9681,
+   "stars": 102079,
+   "forks": 9687,
    "created": "2026-03-10",
    "age": 279,
    "velocity": 2731,
@@ -3009,7 +2831,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
-   "score": 12.944,
+   "score": 12.943,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3067,11 +2889,11 @@
     ],
     [
      "2026-12-14",
-     102056
+     102079
     ]
    ],
    "rising": {
-    "ratio": 0.02676,
+    "ratio": 0.02675,
     "accel": 7.5,
     "release": "v0.10.42",
     "release_date": "2026-12-13"
@@ -3080,10 +2902,10 @@
    "commits": 9166,
    "contributors": 219,
    "suspect": false,
-   "adj_score": 12.944,
-   "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 12.943,
+   "summary": "开源 AI 视频编辑器，用 HTML/CSS/JS 生成可逐帧修改的 MP4 视频。",
+   "highlight": "HTML 渲染 MP4，Agent 可用且无需 React",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -3136,9 +2958,9 @@
    "contributors": 38,
    "suspect": false,
    "adj_score": 11.78,
-   "summary": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "面向实时语音和长时 Agent 的低延迟 LLM 推理与内置检索服务。",
+   "highlight": "低延迟推理加内置检索，兼容 OpenAI API",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -3154,7 +2976,7 @@
     "wechat",
     "telegram"
    ],
-   "stars": 24419,
+   "stars": 24434,
    "forks": 2547,
    "created": "2022-12-07",
    "age": 1468,
@@ -3163,7 +2985,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
-   "score": 11.213,
+   "score": 11.21,
    "default_branch": "master",
    "flags": [],
    "trend": [
@@ -3193,23 +3015,23 @@
     ],
     [
      "2026-12-14",
-     24419
+     24434
     ]
    ],
    "rising": {
-    "ratio": 0.02914,
+    "ratio": 0.02912,
     "accel": 42.8,
     "release": "v4.12.2",
     "release_date": "2026-12-12"
    },
-   "engagement": 0.1817,
+   "engagement": 0.1816,
    "commits": 6559,
    "contributors": 138,
    "suspect": false,
-   "adj_score": 11.213,
-   "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 11.21,
+   "summary": "把 AI 助手接入 Slack、Discord、微信、QQ 等聊天平台并执行工作流。",
+   "highlight": "多平台聊天接入，支持工作流、知识库和插件",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -3225,7 +3047,7 @@
     "javascript",
     "llm"
    ],
-   "stars": 23408,
+   "stars": 23418,
    "forks": 1644,
    "created": "2024-12-02",
    "age": 742,
@@ -3234,7 +3056,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
-   "score": 10.939,
+   "score": 10.937,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3276,11 +3098,11 @@
     ],
     [
      "2026-12-14",
-     23408
+     23418
     ]
    ],
    "rising": {
-    "ratio": 0.02834,
+    "ratio": 0.02832,
     "accel": 21.0,
     "release": "@openuidev/dashboard-library@1.2.0",
     "release_date": "2026-12-11"
@@ -3289,10 +3111,10 @@
    "commits": 1307,
    "contributors": 66,
    "suspect": false,
-   "adj_score": 10.939,
-   "summary": "The Open Standard for Generative UI",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 10.937,
+   "summary": "框架无关的生成式 UI 框架，用紧凑流式语言让模型生成可交互界面。",
+   "highlight": "OpenUI Lang 比 JSON 少 67% token",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -3308,7 +3130,7 @@
     "codex",
     "model-router"
    ],
-   "stars": 6449,
+   "stars": 6451,
    "forks": 475,
    "created": "2026-04-27",
    "age": 231,
@@ -3317,7 +3139,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/174961884?v=4",
-   "score": 10.701,
+   "score": 10.699,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3339,11 +3161,11 @@
     ],
     [
      "2026-12-14",
-     6449
+     6451
     ]
    ],
    "rising": {
-    "ratio": 0.03784,
+    "ratio": 0.03782,
     "accel": 8.7,
     "release": null,
     "release_date": ""
@@ -3352,10 +3174,10 @@
    "commits": 2423,
    "contributors": 75,
    "suspect": false,
-   "adj_score": 10.701,
-   "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 10.699,
+   "summary": "面向 Agent 的模型路由代理，按请求自动选择合适模型以降低成本。",
+   "highlight": "50ms 内选模，兼容多家 API 并节省成本",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -3372,7 +3194,7 @@
     "shared-inbox"
    ],
    "stars": 4711,
-   "forks": 7946,
+   "forks": 7947,
    "created": "2026-04-16",
    "age": 242,
    "velocity": 176.7,
@@ -3427,14 +3249,14 @@
     "release": null,
     "release_date": ""
    },
-   "engagement": 1.7253,
+   "engagement": 1.7255,
    "commits": 1018,
    "contributors": 24,
    "suspect": false,
    "adj_score": 10.033,
-   "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "基于 WhatsApp Business API 的自托管 CRM，含共享收件箱和销售漏斗。",
+   "highlight": "MIT 许可，可 Fork 后自行品牌化和托管",
+   "category": "自托管应用",
    "related": []
   },
   {
@@ -3450,8 +3272,8 @@
     "opencode",
     "orchestration"
    ],
-   "stars": 179751,
-   "forks": 11598,
+   "stars": 179896,
+   "forks": 11601,
    "created": "2026-03-17",
    "age": 272,
    "velocity": 2832.9,
@@ -3459,7 +3281,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
-   "score": 9.98,
+   "score": 9.976,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3517,23 +3339,23 @@
     ],
     [
      "2026-12-14",
-     179751
+     179896
     ]
    ],
    "rising": {
-    "ratio": 0.01576,
+    "ratio": 0.01575,
     "accel": 4.3,
     "release": "v1.4.309",
     "release_date": "2026-12-13"
    },
    "engagement": 0.177,
-   "commits": 32495,
-   "contributors": 1389,
+   "commits": 32515,
+   "contributors": 1390,
    "suspect": false,
-   "adj_score": 9.98,
-   "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 9.976,
+   "summary": "用自有的 Claude Code/Codex 订阅运行并编排多 Agent 的 IDE 与移动端。",
+   "highlight": "支持 Slack 或手机远程指挥 Agent 并保持任务运行",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -3549,7 +3371,7 @@
     "prospecting",
     "python"
    ],
-   "stars": 11003,
+   "stars": 11005,
    "forks": 2197,
    "created": "2026-03-12",
    "age": 277,
@@ -3558,7 +3380,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/249879463?u=7d2755be91d705fb6d4887eb292b74468e8f483c&v=4",
-   "score": 9.934,
+   "score": 9.933,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3616,84 +3438,23 @@
     ],
     [
      "2026-12-14",
-     11003
+     11005
     ]
    ],
    "rising": {
-    "ratio": 0.02949,
+    "ratio": 0.02948,
     "accel": 8.2,
     "release": "v0.5.0",
     "release_date": "2026-11-25"
    },
-   "engagement": 0.2083,
+   "engagement": 0.2084,
    "commits": 586,
    "contributors": 38,
    "suspect": false,
-   "adj_score": 9.934,
-   "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "hindsightai/hindsight",
-   "url": "https://github.com/hindsightai/hindsight",
-   "description": "Hindsight: Agent Memory That Learns",
-   "language": "Python",
-   "topics": [
-    "agentic-ai",
-    "memory",
-    "agents",
-    "ai-memory"
-   ],
-   "stars": 72570,
-   "forks": 9096,
-   "created": "2025-10-30",
-   "age": 410,
-   "velocity": 1101.3,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
-   "score": 8.63,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-10",
-     68366
-    ],
-    [
-     "2026-12-11",
-     69679
-    ],
-    [
-     "2026-12-12",
-     70823
-    ],
-    [
-     "2026-12-13",
-     72009
-    ],
-    [
-     "2026-12-14",
-     72570
-    ]
-   ],
-   "rising": {
-    "ratio": 0.01518,
-    "accel": 6.2,
-    "release": "v1.3.2",
-    "release_date": "2026-12-10"
-   },
-   "engagement": 0.161,
-   "commits": 4549,
-   "contributors": 290,
-   "suspect": false,
-   "adj_score": 8.63,
-   "summary": "Hindsight: Agent Memory That Learns",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 9.933,
+   "summary": "运行在自有 Claude/ChatGPT 订阅上的开源外联平台，自动找客户并发送冷邮件。",
+   "highlight": "自动找公司、验证邮箱、写发跟进，默认需人工批准",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -3709,8 +3470,8 @@
     "video-editing",
     "video-editing-automation"
    ],
-   "stars": 27192,
-   "forks": 3355,
+   "stars": 27199,
+   "forks": 3358,
    "created": "2026-08-25",
    "age": 111,
    "velocity": 473,
@@ -3718,7 +3479,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?u=2c467a05644e12a02b5f546c9d92eb1a7b8f6ba6&v=4",
-   "score": 8.126,
+   "score": 8.125,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -3776,7 +3537,7 @@
     ],
     [
      "2026-12-14",
-     27192
+     27199
     ]
    ],
    "rising": {
@@ -3785,14 +3546,113 @@
     "release": "v0.2.14",
     "release_date": "2026-12-09"
    },
-   "engagement": 0.1538,
+   "engagement": 0.1539,
    "commits": 1871,
    "contributors": 64,
    "suspect": false,
-   "adj_score": 8.126,
-   "summary": "The open-source CapCut alternative (with MCP).",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 8.125,
+   "summary": "开源跨平台视频编辑器，作为 CapCut 替代并支持 MCP 自动化。",
+   "highlight": "免费无广告，带 MCP 便于自动化剪辑",
+   "category": "桌面/移动应用",
+   "related": []
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "stars": 99368,
+   "forks": 16798,
+   "created": "2026-02-08",
+   "age": 309,
+   "velocity": 1165.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+   "score": 7.646,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-01",
+     85067
+    ],
+    [
+     "2026-12-02",
+     86272
+    ],
+    [
+     "2026-12-03",
+     87421
+    ],
+    [
+     "2026-12-04",
+     88546
+    ],
+    [
+     "2026-12-05",
+     89503
+    ],
+    [
+     "2026-12-06",
+     90311
+    ],
+    [
+     "2026-12-07",
+     91188
+    ],
+    [
+     "2026-12-08",
+     92427
+    ],
+    [
+     "2026-12-09",
+     93582
+    ],
+    [
+     "2026-12-10",
+     94719
+    ],
+    [
+     "2026-12-11",
+     95890
+    ],
+    [
+     "2026-12-12",
+     97104
+    ],
+    [
+     "2026-12-13",
+     98203
+    ],
+    [
+     "2026-12-14",
+     99368
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01172,
+    "accel": 3.6,
+    "release": "v0.1.16",
+    "release_date": "2026-12-12"
+   },
+   "engagement": 0.3033,
+   "commits": 19187,
+   "contributors": 1707,
+   "suspect": false,
+   "adj_score": 7.646,
+   "summary": "在任意电脑或手机上统一控制 Claude Code、Codex 等编码代理，内置 Git 工作流。",
+   "highlight": "一个服务端多端同步，手机上即可审批下一步",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -3808,8 +3668,8 @@
     "copilotkit",
     "generative-ui"
    ],
-   "stars": 15712,
-   "forks": 2241,
+   "stars": 15715,
+   "forks": 2238,
    "created": "2026-08-17",
    "age": 119,
    "velocity": 283,
@@ -3875,7 +3735,7 @@
     ],
     [
      "2026-12-14",
-     15712
+     15715
     ]
    ],
    "rising": {
@@ -3884,113 +3744,14 @@
     "release": "v1.2.22",
     "release_date": "2026-12-13"
    },
-   "engagement": 0.1793,
-   "commits": 2727,
+   "engagement": 0.1791,
+   "commits": 2729,
    "contributors": 68,
    "suspect": false,
    "adj_score": 7.581,
-   "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "pingdotgg/t3code",
-   "url": "https://github.com/pingdotgg/t3code",
-   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "language": "TypeScript",
-   "topics": [
-    "agent-orchestration",
-    "agents",
-    "ai",
-    "chatgpt",
-    "claude",
-    "claude-code"
-   ],
-   "stars": 99339,
-   "forks": 16795,
-   "created": "2026-02-08",
-   "age": 309,
-   "velocity": 1136.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
-   "score": 7.524,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     85067
-    ],
-    [
-     "2026-12-02",
-     86272
-    ],
-    [
-     "2026-12-03",
-     87421
-    ],
-    [
-     "2026-12-04",
-     88546
-    ],
-    [
-     "2026-12-05",
-     89503
-    ],
-    [
-     "2026-12-06",
-     90311
-    ],
-    [
-     "2026-12-07",
-     91188
-    ],
-    [
-     "2026-12-08",
-     92427
-    ],
-    [
-     "2026-12-09",
-     93582
-    ],
-    [
-     "2026-12-10",
-     94719
-    ],
-    [
-     "2026-12-11",
-     95890
-    ],
-    [
-     "2026-12-12",
-     97104
-    ],
-    [
-     "2026-12-13",
-     98203
-    ],
-    [
-     "2026-12-14",
-     99339
-    ]
-   ],
-   "rising": {
-    "ratio": 0.01144,
-    "accel": 3.5,
-    "release": "v0.1.16",
-    "release_date": "2026-12-12"
-   },
-   "engagement": 0.3033,
-   "commits": 19184,
-   "contributors": 1705,
-   "suspect": false,
-   "adj_score": 7.524,
-   "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "highlight": "",
-   "category": "其他",
+   "summary": "可自托管的 AI 同事工作区，接入任意代理、模型与工具，私有部署。",
+   "highlight": "从 CopilotKit 出品，强调自托管与治理",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -4006,8 +3767,8 @@
     "skills",
     "codex"
    ],
-   "stars": 39084,
-   "forks": 2783,
+   "stars": 39130,
+   "forks": 2785,
    "created": "2026-02-23",
    "age": 294,
    "velocity": 513.7,
@@ -4015,7 +3776,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/6067714?u=263fd8c4c1dda349256475eeeeda265ab95c2095&v=4",
-   "score": 7.158,
+   "score": 7.154,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4073,11 +3834,11 @@
     ],
     [
      "2026-12-14",
-     39084
+     39130
     ]
    ],
    "rising": {
-    "ratio": 0.01314,
+    "ratio": 0.01313,
     "accel": 3.9,
     "release": "v2.2.20",
     "release_date": "2026-12-13"
@@ -4086,10 +3847,10 @@
    "commits": 4988,
    "contributors": 114,
    "suspect": false,
-   "adj_score": 7.158,
-   "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 7.154,
+   "summary": "本地插件，把工具输出移出编码代理的上下文窗口，需要时再检索。",
+   "highlight": "用 SQLite FTS5 检索替代塞满上下文，字节省 99%",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -4098,7 +3859,7 @@
    "description": "",
    "language": "Python",
    "topics": [],
-   "stars": 23470,
+   "stars": 23474,
    "forks": 3385,
    "created": "2026-07-20",
    "age": 147,
@@ -4165,11 +3926,11 @@
     ],
     [
      "2026-12-14",
-     23470
+     23474
     ]
    ],
    "rising": {
-    "ratio": 0.01452,
+    "ratio": 0.01451,
     "accel": 2.1,
     "release": "v0.3.1",
     "release_date": "2026-10-05"
@@ -4179,101 +3940,9 @@
    "contributors": 64,
    "suspect": false,
    "adj_score": 7.029,
-   "summary": "",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "cloudflare/security-audit-skill",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 87045,
-   "forks": 6390,
-   "created": "2026-06-18",
-   "age": 179,
-   "velocity": 820,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
-   "score": 6.513,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     80646
-    ],
-    [
-     "2026-12-02",
-     81222
-    ],
-    [
-     "2026-12-03",
-     81668
-    ],
-    [
-     "2026-12-04",
-     82061
-    ],
-    [
-     "2026-12-05",
-     82334
-    ],
-    [
-     "2026-12-06",
-     82552
-    ],
-    [
-     "2026-12-07",
-     82810
-    ],
-    [
-     "2026-12-08",
-     83111
-    ],
-    [
-     "2026-12-09",
-     83385
-    ],
-    [
-     "2026-12-10",
-     83681
-    ],
-    [
-     "2026-12-11",
-     84228
-    ],
-    [
-     "2026-12-12",
-     85244
-    ],
-    [
-     "2026-12-13",
-     86311
-    ],
-    [
-     "2026-12-14",
-     87045
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00942,
-    "accel": 1.7,
-    "release": null,
-    "release_date": ""
-   },
-   "engagement": 0.0777,
-   "commits": 16,
-   "contributors": 73,
-   "suspect": false,
-   "adj_score": 6.513,
-   "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "highlight": "",
-   "category": "其他",
+   "summary": "桌面 AI 工作助手，另附代理 harness SDK，可接云端或本地模型。",
+   "highlight": "命令可运行在沙箱中，按权限逐项审批",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -4289,16 +3958,16 @@
     "video",
     "video-editing"
    ],
-   "stars": 16466,
-   "forks": 1261,
+   "stars": 16473,
+   "forks": 1263,
    "created": "2026-09-03",
    "age": 102,
-   "velocity": 230.0,
+   "velocity": 237.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/20648875?u=84f861929de1c0a2393c783cda80041ca725f657&v=4",
-   "score": 6.432,
+   "score": 6.564,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4356,23 +4025,115 @@
     ],
     [
      "2026-12-14",
-     16466
+     16473
     ]
    ],
    "rising": {
-    "ratio": 0.01397,
-    "accel": 1.4,
+    "ratio": 0.01439,
+    "accel": 1.5,
     "release": "v4.40.16",
     "release_date": "2026-12-10"
    },
-   "engagement": 0.0939,
+   "engagement": 0.094,
    "commits": 1148,
    "contributors": 31,
    "suspect": false,
-   "adj_score": 6.432,
-   "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.564,
+   "summary": "给编码代理用的本地视频编辑器，41 个 FFmpeg 工具加 MCP 服务。",
+   "highlight": "全本地运行，无需云服务与 API 密钥",
+   "category": "开发工具",
+   "related": []
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 87066,
+   "forks": 6392,
+   "created": "2026-06-18",
+   "age": 179,
+   "velocity": 820,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+   "score": 6.512,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-01",
+     80646
+    ],
+    [
+     "2026-12-02",
+     81222
+    ],
+    [
+     "2026-12-03",
+     81668
+    ],
+    [
+     "2026-12-04",
+     82061
+    ],
+    [
+     "2026-12-05",
+     82334
+    ],
+    [
+     "2026-12-06",
+     82552
+    ],
+    [
+     "2026-12-07",
+     82810
+    ],
+    [
+     "2026-12-08",
+     83111
+    ],
+    [
+     "2026-12-09",
+     83385
+    ],
+    [
+     "2026-12-10",
+     83681
+    ],
+    [
+     "2026-12-11",
+     84228
+    ],
+    [
+     "2026-12-12",
+     85244
+    ],
+    [
+     "2026-12-13",
+     86311
+    ],
+    [
+     "2026-12-14",
+     87066
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00942,
+    "accel": 1.7,
+    "release": null,
+    "release_date": ""
+   },
+   "engagement": 0.0777,
+   "commits": 16,
+   "contributors": 73,
+   "suspect": false,
+   "adj_score": 6.512,
+   "summary": "把编码代理变成安全审计员，审计整个代码库并复核每处改动。",
+   "highlight": "六阶段隔离代理在沙箱中复现漏洞并二次验证",
+   "category": "安全",
    "related": []
   },
   {
@@ -4388,16 +4149,16 @@
     "windows",
     "xcode"
    ],
-   "stars": 18040,
+   "stars": 18046,
    "forks": 1257,
    "created": "2024-11-17",
    "age": 757,
-   "velocity": 224.0,
+   "velocity": 230.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/210473630?v=4",
-   "score": 6.035,
+   "score": 6.144,
    "default_branch": "main",
    "flags": [
     {
@@ -4416,12 +4177,12 @@
     ],
     [
      "2026-12-14",
-     18040
+     18046
     ]
    ],
    "rising": {
-    "ratio": 0.01242,
-    "accel": 9.4,
+    "ratio": 0.01275,
+    "accel": 9.6,
     "release": "1.24.0",
     "release_date": "2026-10-26"
    },
@@ -4430,10 +4191,10 @@
    "contributors": 27,
    "first_commit": "2017-04-28",
    "suspect": false,
-   "adj_score": 6.035,
-   "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 6.144,
+   "summary": "用 SwiftPM 在 Linux、Windows、macOS 上构建、签名并安装 iOS 应用。",
+   "highlight": "非 macOS 环境也能完成 iOS 签名与部署",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -4442,8 +4203,8 @@
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
    "topics": [],
-   "stars": 24049,
-   "forks": 2806,
+   "stars": 24068,
+   "forks": 2809,
    "created": "2026-01-23",
    "age": 325,
    "velocity": 274.3,
@@ -4451,7 +4212,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
-   "score": 6.0,
+   "score": 5.997,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4509,23 +4270,23 @@
     ],
     [
      "2026-12-14",
-     24049
+     24068
     ]
    ],
    "rising": {
-    "ratio": 0.01141,
+    "ratio": 0.0114,
     "accel": 3.7,
     "release": null,
     "release_date": ""
    },
-   "engagement": 0.1293,
+   "engagement": 0.1292,
    "commits": 1022,
    "contributors": 57,
    "suspect": false,
-   "adj_score": 6.0,
-   "summary": "Cursor plugin specification and official plugins",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 5.997,
+   "summary": "Cursor 官方插件规范与官方插件集合，每个插件可独立安装。",
+   "highlight": "规范与实现同仓，插件自带清单方便校验",
+   "category": "开发工具",
    "related": []
   },
   {
@@ -4541,8 +4302,8 @@
     "pdf-editor",
     "docx"
    ],
-   "stars": 14760,
-   "forks": 1977,
+   "stars": 14759,
+   "forks": 1978,
    "created": "2026-07-31",
    "age": 136,
    "velocity": 191.6,
@@ -4572,7 +4333,7 @@
     ],
     [
      "2026-12-14",
-     14760
+     14759
     ]
    ],
    "rising": {
@@ -4586,9 +4347,9 @@
    "contributors": 106,
    "suspect": false,
    "adj_score": 5.993,
-   "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "开源 AI 办公套件，原生读写 docx、xlsx、pptx 与 PDF 并内置代理。",
+   "highlight": "只重写改动部分，其余内容字节级保留",
+   "category": "桌面/移动应用",
    "related": []
   },
   {
@@ -4604,16 +4365,16 @@
     "local-first",
     "macos"
    ],
-   "stars": 16724,
+   "stars": 16727,
    "forks": 1646,
    "created": "2026-08-12",
    "age": 124,
-   "velocity": 205.0,
+   "velocity": 208.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/100160810?v=4",
-   "score": 5.899,
+   "score": 5.957,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4671,23 +4432,23 @@
     ],
     [
      "2026-12-14",
-     16724
+     16727
     ]
    ],
    "rising": {
-    "ratio": 0.01226,
+    "ratio": 0.01243,
     "accel": 1.5,
     "release": "v0.89.0",
     "release_date": "2026-12-13"
    },
-   "engagement": 1.3653,
+   "engagement": 1.3658,
    "commits": 7463,
    "contributors": 64,
    "suspect": false,
-   "adj_score": 5.899,
-   "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 5.957,
+   "summary": "本地优先的桌面工作台，把 Codex、Claude Code 等代理组队协作。",
+   "highlight": "多代理同屏协作，但默认全权限需谨慎",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -4703,8 +4464,8 @@
     "claude-code-plugin",
     "cursor-rules"
    ],
-   "stars": 211985,
-   "forks": 12786,
+   "stars": 212038,
+   "forks": 12790,
    "created": "2026-06-12",
    "age": 185,
    "velocity": 1316,
@@ -4712,7 +4473,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?u=fa5643ba9b6ff39e8a68c56316756ae3931c06b6&v=4",
-   "score": 5.66,
+   "score": 5.659,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4726,7 +4487,7 @@
     ],
     [
      "2026-12-14",
-     211985
+     212038
     ]
    ],
    "rising": {
@@ -4735,14 +4496,14 @@
     "release": "v5.4.0",
     "release_date": "2026-12-12"
    },
-   "engagement": 0.0654,
+   "engagement": 0.0655,
    "commits": 395,
    "contributors": 137,
    "suspect": false,
-   "adj_score": 5.66,
-   "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 5.659,
+   "summary": "让 AI 编程助手像资深懒程序员一样少写代码，只保留必要逻辑。",
+   "highlight": "基准称代码量降 53%，风险逻辑测试覆盖率达 98%。",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -4758,7 +4519,7 @@
     "codex",
     "opencode"
    ],
-   "stars": 109672,
+   "stars": 109693,
    "forks": 7571,
    "created": "2026-04-15",
    "age": 243,
@@ -4767,7 +4528,7 @@
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?u=0b4227024a29da8bfd9d0d037dd6cad78c8f3ae0&v=4",
-   "score": 5.478,
+   "score": 5.477,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4797,7 +4558,7 @@
     ],
     [
      "2026-12-14",
-     109672
+     109693
     ]
    ],
    "rising": {
@@ -4810,10 +4571,85 @@
    "commits": 3358,
    "contributors": 107,
    "suspect": false,
-   "adj_score": 5.478,
-   "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 5.477,
+   "summary": "把想法、计划或代码库转成可交互图表、单页答案和 PR 讲解视频的 Agent Skill。",
+   "highlight": "支持 10 种图表、架构诊断、故事视频与 PR 走查。",
+   "category": "开发工具",
+   "related": []
+  },
+  {
+   "name": "kunkundi/crossdesk",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "language": "C++",
+   "topics": [
+    "rtc",
+    "rtp",
+    "webrtc",
+    "xmake",
+    "video-streaming",
+    "cplusplus"
+   ],
+   "stars": 13784,
+   "forks": 1505,
+   "created": "2023-11-20",
+   "age": 1120,
+   "velocity": 150.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/29698109?u=0cd85f9b4917192ccd0edb75c0d61a96933909c4&v=4",
+   "score": 5.234,
+   "default_branch": "dev",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-07",
+     12067
+    ],
+    [
+     "2026-12-08",
+     12413
+    ],
+    [
+     "2026-12-09",
+     12762
+    ],
+    [
+     "2026-12-10",
+     13084
+    ],
+    [
+     "2026-12-11",
+     13310
+    ],
+    [
+     "2026-12-12",
+     13465
+    ],
+    [
+     "2026-12-13",
+     13634
+    ],
+    [
+     "2026-12-14",
+     13784
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01088,
+    "accel": 12.2,
+    "release": "v1.7.10-20261211",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.1712,
+   "commits": 2329,
+   "contributors": 39,
+   "suspect": false,
+   "adj_score": 5.234,
+   "summary": "轻量跨平台远程桌面，支持 Web、移动端和终端访问，可集中查看控制多台设备。",
+   "highlight": "支持桌面、浏览器、手机和终端多端接入。",
+   "category": "系统/硬件工具",
    "related": []
   },
   {
@@ -4822,16 +4658,16 @@
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
    "language": "Python",
    "topics": [],
-   "stars": 79502,
+   "stars": 79506,
    "forks": 12333,
    "created": "2026-01-28",
    "age": 320,
-   "velocity": 486.0,
+   "velocity": 490.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/20476625?u=9bc487ed5dca4d98c2970c8a22e8aa5f02b33842&v=4",
-   "score": 4.838,
+   "score": 4.865,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -4889,11 +4725,11 @@
     ],
     [
      "2026-12-14",
-     79502
+     79506
     ]
    ],
    "rising": {
-    "ratio": 0.00611,
+    "ratio": 0.00616,
     "accel": 2.0,
     "release": "v6.19.79",
     "release_date": "2026-12-13"
@@ -4902,93 +4738,10 @@
    "commits": 1323,
    "contributors": 55,
    "suspect": false,
-   "adj_score": 4.838,
-   "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "Infisical/infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "language": "TypeScript",
-   "topics": [
-    "environment-variables",
-    "secret-management",
-    "secrets",
-    "security",
-    "open-source",
-    "secret-manager"
-   ],
-   "stars": 34017,
-   "forks": 2819,
-   "created": "2022-08-05",
-   "age": 1592,
-   "velocity": 247.9,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
-   "score": 4.709,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-05",
-     31368
-    ],
-    [
-     "2026-12-06",
-     31978
-    ],
-    [
-     "2026-12-07",
-     32597
-    ],
-    [
-     "2026-12-08",
-     33083
-    ],
-    [
-     "2026-12-09",
-     33388
-    ],
-    [
-     "2026-12-10",
-     33525
-    ],
-    [
-     "2026-12-11",
-     33654
-    ],
-    [
-     "2026-12-12",
-     33777
-    ],
-    [
-     "2026-12-13",
-     33888
-    ],
-    [
-     "2026-12-14",
-     34017
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00729,
-    "accel": 11.6,
-    "release": "v0.167.26",
-    "release_date": "2026-12-11"
-   },
-   "engagement": 0.1247,
-   "commits": 37227,
-   "contributors": 253,
-   "suspect": false,
-   "adj_score": 4.709,
-   "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 4.865,
+   "summary": "把多款 AI 编程工具接入免费模型池，统一路由并自动切换供应商。",
+   "highlight": "支持 12 种编程助手和 1.3B+ 免费令牌。",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -5004,16 +4757,16 @@
     "bugbounty",
     "bugcrowd"
    ],
-   "stars": 38148,
-   "forks": 3567,
+   "stars": 38154,
+   "forks": 3569,
    "created": "2026-05-05",
    "age": 223,
-   "velocity": 266.0,
+   "velocity": 272.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/49252733?u=37192882a5d2534ec65c1b6047633675a064d44c&v=4",
-   "score": 4.666,
+   "score": 4.736,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -5071,11 +4824,11 @@
     ],
     [
      "2026-12-14",
-     38148
+     38154
     ]
    ],
    "rising": {
-    "ratio": 0.00697,
+    "ratio": 0.00713,
     "accel": 1.6,
     "release": "v2.1",
     "release_date": "2026-06-05"
@@ -5084,10 +4837,93 @@
    "commits": 482,
    "contributors": 43,
    "suspect": false,
-   "adj_score": 4.666,
-   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 4.736,
+   "summary": "为 Claude Code 提供漏洞挖掘与外网红队技能包，覆盖多种漏洞类和平台攻击链。",
+   "highlight": "内置 85 个技能、16 个命令和 681 个披露报告模式。",
+   "category": "安全",
+   "related": []
+  },
+  {
+   "name": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "topics": [
+    "environment-variables",
+    "secret-management",
+    "secrets",
+    "security",
+    "open-source",
+    "secret-manager"
+   ],
+   "stars": 34019,
+   "forks": 2819,
+   "created": "2022-08-05",
+   "age": 1592,
+   "velocity": 247.9,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
+   "score": 4.709,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-05",
+     31368
+    ],
+    [
+     "2026-12-06",
+     31978
+    ],
+    [
+     "2026-12-07",
+     32597
+    ],
+    [
+     "2026-12-08",
+     33083
+    ],
+    [
+     "2026-12-09",
+     33388
+    ],
+    [
+     "2026-12-10",
+     33525
+    ],
+    [
+     "2026-12-11",
+     33654
+    ],
+    [
+     "2026-12-12",
+     33777
+    ],
+    [
+     "2026-12-13",
+     33888
+    ],
+    [
+     "2026-12-14",
+     34019
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00729,
+    "accel": 11.6,
+    "release": "v0.167.26",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1247,
+   "commits": 37227,
+   "contributors": 253,
+   "suspect": false,
+   "adj_score": 4.709,
+   "summary": "开源密钥与证书管理平台，集中管理机密、特权访问和 AI Agent 凭据。",
+   "highlight": "密钥可同步到 GitHub、Vercel、AWS 等平台。",
+   "category": "安全",
    "related": []
   },
   {
@@ -5096,8 +4932,8 @@
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
    "language": "TypeScript",
    "topics": [],
-   "stars": 65279,
-   "forks": 9768,
+   "stars": 65283,
+   "forks": 9769,
    "created": "2026-04-21",
    "age": 237,
    "velocity": 366,
@@ -5163,7 +4999,7 @@
     ],
     [
      "2026-12-14",
-     65279
+     65283
     ]
    ],
    "rising": {
@@ -5177,9 +5013,9 @@
    "contributors": 167,
    "suspect": false,
    "adj_score": 4.422,
-   "summary": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "聚合 87 家免费 LLM 服务，提供统一 OpenAI 兼容接口并自动故障切换。",
+   "highlight": "宣称月 101 亿免费令牌、1313 个模型端点。",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -5195,16 +5031,16 @@
     "agent-memory",
     "ai-agents"
    ],
-   "stars": 27152,
+   "stars": 27156,
    "forks": 1408,
    "created": "2026-06-30",
    "age": 167,
-   "velocity": 185.0,
+   "velocity": 189.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/297525353?v=4",
-   "score": 4.314,
+   "score": 4.377,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -5262,23 +5098,89 @@
     ],
     [
      "2026-12-14",
-     27152
+     27156
     ]
    ],
    "rising": {
-    "ratio": 0.00681,
-    "accel": 1.1,
+    "ratio": 0.00696,
+    "accel": 1.2,
     "release": "v1.0.0-rc.107",
     "release_date": "2026-12-13"
    },
    "engagement": 0.0962,
-   "commits": 5065,
+   "commits": 5068,
    "contributors": 225,
    "suspect": false,
+   "adj_score": 4.377,
+   "summary": "面向 AI Agent 的搜索引擎和 MCP 服务，可索引代码、文档、日志与 PDF 做混合检索。",
+   "highlight": "单二进制融合 BM25、向量与混合检索，兼容 ES API。",
+   "category": "数据/数据库",
+   "related": []
+  },
+  {
+   "name": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns",
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "memory",
+    "agents",
+    "ai-memory"
+   ],
+   "stars": 72583,
+   "forks": 9095,
+   "created": "2025-10-30",
+   "age": 410,
+   "velocity": 1101.3,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
+   "score": 8.629,
+   "default_branch": "main",
+   "flags": [
+    {
+     "kind": "rehost",
+     "text": "搬运/迁移：原 Vectorize 项目迁移并更名"
+    }
+   ],
+   "trend": [
+    [
+     "2026-12-10",
+     68366
+    ],
+    [
+     "2026-12-11",
+     69679
+    ],
+    [
+     "2026-12-12",
+     70823
+    ],
+    [
+     "2026-12-13",
+     72009
+    ],
+    [
+     "2026-12-14",
+     72583
+    ]
+   ],
+   "rising": {
+    "ratio": 0.01517,
+    "accel": 6.2,
+    "release": "v1.3.2",
+    "release_date": "2026-12-10"
+   },
+   "engagement": 0.1609,
+   "commits": 4549,
+   "contributors": 290,
+   "suspect": false,
    "adj_score": 4.314,
-   "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "让 Agent 长期记忆并持续学习的记忆系统，弥补 RAG 与知识图谱短板。",
+   "highlight": "强调学习而非仅回忆，宣称长期记忆 SOTA",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -5294,7 +5196,7 @@
     "browser-automation",
     "browser-use"
    ],
-   "stars": 33336,
+   "stars": 33338,
    "forks": 3271,
    "created": "2026-03-14",
    "age": 275,
@@ -5333,169 +5235,23 @@
     ],
     [
      "2026-12-14",
-     33336
+     33338
     ]
    ],
    "rising": {
-    "ratio": 0.00636,
+    "ratio": 0.00635,
     "accel": 1.7,
     "release": "v2.1.0",
     "release_date": "2026-12-09"
    },
    "engagement": 0.1218,
-   "commits": 1814,
+   "commits": 1815,
    "contributors": 337,
    "suspect": false,
    "adj_score": 4.273,
-   "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "VectifyAI/PageIndex",
-   "url": "https://github.com/VectifyAI/PageIndex",
-   "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "language": "Python",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai",
-    "ai-agents",
-    "context-engineering",
-    "llm"
-   ],
-   "stars": 41234,
-   "forks": 3534,
-   "created": "2025-04-01",
-   "age": 622,
-   "velocity": 245,
-   "velocity_measured": true,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/133959746?v=4",
-   "score": 4.244,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-14",
-     41234
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00594,
-    "accel": 3.7,
-    "release": "v0.8.11",
-    "release_date": "2026-12-11"
-   },
-   "engagement": 0.0932,
-   "commits": 637,
-   "contributors": 15,
-   "suspect": false,
-   "adj_score": 4.244,
-   "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "blader/humanizer",
-   "url": "https://github.com/blader/humanizer",
-   "description": "Agent skill that removes signs of AI-generated writing from text",
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-writing",
-    "claude-code",
-    "codex",
-    "cursor",
-    "prompt-engineering"
-   ],
-   "stars": 80347,
-   "forks": 6380,
-   "created": "2026-01-18",
-   "age": 330,
-   "velocity": 389.0,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
-   "score": 4.151,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     75447
-    ],
-    [
-     "2026-12-02",
-     75906
-    ],
-    [
-     "2026-12-03",
-     76309
-    ],
-    [
-     "2026-12-04",
-     76733
-    ],
-    [
-     "2026-12-05",
-     77091
-    ],
-    [
-     "2026-12-06",
-     77371
-    ],
-    [
-     "2026-12-07",
-     77726
-    ],
-    [
-     "2026-12-08",
-     78062
-    ],
-    [
-     "2026-12-09",
-     78428
-    ],
-    [
-     "2026-12-10",
-     78837
-    ],
-    [
-     "2026-12-11",
-     79233
-    ],
-    [
-     "2026-12-12",
-     79601
-    ],
-    [
-     "2026-12-13",
-     79958
-    ],
-    [
-     "2026-12-14",
-     80347
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00484,
-    "accel": 1.6,
-    "release": "v5.0.0",
-    "release_date": "2026-12-13"
-   },
-   "engagement": 0.0849,
-   "commits": 154,
-   "contributors": 35,
-   "suspect": false,
-   "adj_score": 4.151,
-   "summary": "Agent skill that removes signs of AI-generated writing from text",
-   "highlight": "",
-   "category": "其他",
+   "summary": "把网站变成 CLI，并让 AI Agent 复用已登录 Chrome 完成浏览器自动化。",
+   "highlight": "内置 170+ 站点适配器，无需导出 Cookie。",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -5511,16 +5267,16 @@
     "ai",
     "cuda"
    ],
-   "stars": 127018,
+   "stars": 127051,
    "forks": 14279,
    "created": "2026-04-09",
    "age": 249,
-   "velocity": 539.0,
+   "velocity": 572.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/4178343?u=c3dadd2ebe429c753e2557c2c5c6dfcdb912969e&v=4",
-   "score": 4.098,
+   "score": 4.261,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -5578,23 +5334,169 @@
     ],
     [
      "2026-12-14",
-     127018
+     127051
     ]
    ],
    "rising": {
-    "ratio": 0.00424,
+    "ratio": 0.0045,
     "accel": 1.1,
     "release": "v0.6.1",
     "release_date": "2026-12-12"
    },
-   "engagement": 0.1287,
+   "engagement": 0.1286,
    "commits": 8908,
    "contributors": 172,
    "suspect": false,
-   "adj_score": 4.098,
-   "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 4.261,
+   "summary": "本地运行的 AI 语音工作室，支持声音克隆、设计、配音、转录和有声书制作。",
+   "highlight": "覆盖 646 种语言，可本地选择多语音引擎。",
+   "category": "桌面/移动应用",
+   "related": []
+  },
+  {
+   "name": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "context-engineering",
+    "llm"
+   ],
+   "stars": 41238,
+   "forks": 3534,
+   "created": "2025-04-01",
+   "age": 622,
+   "velocity": 245,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/133959746?v=4",
+   "score": 4.243,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-14",
+     41238
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00594,
+    "accel": 3.7,
+    "release": "v0.8.11",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.0931,
+   "commits": 637,
+   "contributors": 15,
+   "suspect": false,
+   "adj_score": 4.243,
+   "summary": "基于推理的无向量RAG文档索引，免分块和向量库，检索更接近人读文档",
+   "highlight": "无需向量库与分块，按页推理检索并给出引用",
+   "category": "LLM/AI 基础设施",
+   "related": []
+  },
+  {
+   "name": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "claude-code",
+    "codex",
+    "cursor",
+    "prompt-engineering"
+   ],
+   "stars": 80357,
+   "forks": 6379,
+   "created": "2026-01-18",
+   "age": 330,
+   "velocity": 399.0,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
+   "score": 4.222,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-01",
+     75447
+    ],
+    [
+     "2026-12-02",
+     75906
+    ],
+    [
+     "2026-12-03",
+     76309
+    ],
+    [
+     "2026-12-04",
+     76733
+    ],
+    [
+     "2026-12-05",
+     77091
+    ],
+    [
+     "2026-12-06",
+     77371
+    ],
+    [
+     "2026-12-07",
+     77726
+    ],
+    [
+     "2026-12-08",
+     78062
+    ],
+    [
+     "2026-12-09",
+     78428
+    ],
+    [
+     "2026-12-10",
+     78837
+    ],
+    [
+     "2026-12-11",
+     79233
+    ],
+    [
+     "2026-12-12",
+     79601
+    ],
+    [
+     "2026-12-13",
+     79958
+    ],
+    [
+     "2026-12-14",
+     80357
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00497,
+    "accel": 1.6,
+    "release": "v5.0.0",
+    "release_date": "2026-12-13"
+   },
+   "engagement": 0.0849,
+   "commits": 154,
+   "contributors": 35,
+   "suspect": false,
+   "adj_score": 4.222,
+   "summary": "去除英文文本中的AI写作痕迹，让代理输出更像真人语气",
+   "highlight": "支持Claude Code等代理，可一句话安装",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -5610,16 +5512,16 @@
     "claude-code-skills",
     "claude-skills"
    ],
-   "stars": 26874,
-   "forks": 2419,
+   "stars": 26880,
+   "forks": 2422,
    "created": "2026-07-19",
    "age": 148,
-   "velocity": 166.0,
+   "velocity": 172.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/18239147?u=2fa61f3304043dfc8da872ac7b171f07c390fd52&v=4",
-   "score": 4.022,
+   "score": 4.122,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -5677,23 +5579,23 @@
     ],
     [
      "2026-12-14",
-     26874
+     26880
     ]
    ],
    "rising": {
-    "ratio": 0.00618,
+    "ratio": 0.0064,
     "accel": 0.9,
     "release": "showcase-media",
     "release_date": "2026-09-01"
    },
-   "engagement": 0.0952,
+   "engagement": 0.0953,
    "commits": 172,
    "contributors": 20,
    "suspect": false,
-   "adj_score": 4.022,
-   "summary": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 4.122,
+   "summary": "用Claude Code或Codex生成可编辑产品宣传视频的代理技能，基于Remotion合成",
+   "highlight": "输出代码生成的MP4，可在剪辑器中继续编辑",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -5709,8 +5611,8 @@
     "mlx",
     "unsloth"
    ],
-   "stars": 40202,
-   "forks": 2773,
+   "stars": 40219,
+   "forks": 2775,
    "created": "2026-02-15",
    "age": 302,
    "velocity": 202,
@@ -5718,7 +5620,7 @@
    "new": true,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/1235925?u=b5a85e9e4d3ca4bba85a7c37bc63d9d968cf1b0c&v=4",
-   "score": 3.766,
+   "score": 3.765,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -5728,7 +5630,7 @@
     ],
     [
      "2026-12-14",
-     40202
+     40219
     ]
    ],
    "rising": {
@@ -5737,14 +5639,14 @@
     "release": "v1.1.24",
     "release_date": "2026-12-13"
    },
-   "engagement": 0.0797,
+   "engagement": 0.0798,
    "commits": 1450,
    "contributors": 178,
    "suspect": false,
-   "adj_score": 3.766,
-   "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.765,
+   "summary": "检测本机CPU、内存和GPU，评估哪些开源大模型与量化版本能流畅运行",
+   "highlight": "支持集群模式，按空闲GPU规划vLLM并行部署",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -5760,8 +5662,8 @@
     "unsloth",
     "llm"
    ],
-   "stars": 83856,
-   "forks": 7934,
+   "stars": 83858,
+   "forks": 7935,
    "created": "2023-11-29",
    "age": 1111,
    "velocity": 345.4,
@@ -5815,7 +5717,7 @@
     ],
     [
      "2026-12-14",
-     83856
+     83858
     ]
    ],
    "rising": {
@@ -5825,179 +5727,13 @@
     "release_date": "2026-12-12"
    },
    "engagement": 0.1673,
-   "commits": 19302,
+   "commits": 19306,
    "contributors": 612,
    "suspect": false,
    "adj_score": 3.753,
-   "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "koala73/worldmonitor",
-   "url": "https://github.com/koala73/worldmonitor",
-   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "dashboard",
-    "geopolitics",
-    "monitoring",
-    "news",
-    "osint"
-   ],
-   "stars": 94172,
-   "forks": 14957,
-   "created": "2026-01-08",
-   "age": 340,
-   "velocity": 334.3,
-   "velocity_measured": true,
-   "new": true,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
-   "score": 3.465,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-11-03",
-     90025
-    ],
-    [
-     "2026-11-17",
-     90776
-    ],
-    [
-     "2026-12-08",
-     91605
-    ],
-    [
-     "2026-12-09",
-     91693
-    ],
-    [
-     "2026-12-10",
-     91857
-    ],
-    [
-     "2026-12-11",
-     92287
-    ],
-    [
-     "2026-12-12",
-     92941
-    ],
-    [
-     "2026-12-13",
-     93537
-    ],
-    [
-     "2026-12-14",
-     94172
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00355,
-    "accel": 1.2,
-    "release": "v2.11.11",
-    "release_date": "2026-12-07"
-   },
-   "engagement": 0.1943,
-   "commits": 11706,
-   "contributors": 199,
-   "suspect": false,
-   "adj_score": 3.465,
-   "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "trycua/cua",
-   "url": "https://github.com/trycua/cua",
-   "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-   "language": "Rust",
-   "topics": [
-    "apple",
-    "cua",
-    "lume",
-    "macos",
-    "virtualization",
-    "virtualization-framework"
-   ],
-   "stars": 35649,
-   "forks": 2669,
-   "created": "2025-01-31",
-   "age": 682,
-   "velocity": 162.7,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/191107687?v=4",
-   "score": 3.444,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-11-19",
-     32617
-    ],
-    [
-     "2026-12-05",
-     34233
-    ],
-    [
-     "2026-12-06",
-     34342
-    ],
-    [
-     "2026-12-07",
-     34578
-    ],
-    [
-     "2026-12-08",
-     34931
-    ],
-    [
-     "2026-12-09",
-     35127
-    ],
-    [
-     "2026-12-10",
-     35253
-    ],
-    [
-     "2026-12-11",
-     35389
-    ],
-    [
-     "2026-12-12",
-     35507
-    ],
-    [
-     "2026-12-13",
-     35569
-    ],
-    [
-     "2026-12-14",
-     35649
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00456,
-    "accel": 3.1,
-    "release": "cua-spaces-v0.41.71",
-    "release_date": "2026-12-11"
-   },
-   "engagement": 0.1334,
-   "commits": 8157,
-   "contributors": 269,
-   "suspect": false,
-   "adj_score": 3.444,
-   "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "桌面应用，用于本地运行和训练LLM与扩散模型，支持GGUF、MLX等",
+   "highlight": "原生跨平台，支持多GPU与多种硬件后端",
+   "category": "LLM/AI 基础设施",
    "related": []
   },
   {
@@ -6006,16 +5742,16 @@
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
    "topics": [],
-   "stars": 73250,
-   "forks": 6759,
+   "stars": 73263,
+   "forks": 6760,
    "created": "2026-03-08",
    "age": 281,
-   "velocity": 274.0,
+   "velocity": 287.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "score": 3.435,
+   "score": 3.544,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -6073,11 +5809,11 @@
     ],
     [
      "2026-12-14",
-     73250
+     73263
     ]
    ],
    "rising": {
-    "ratio": 0.00374,
+    "ratio": 0.00392,
     "accel": 1.1,
     "release": "v0.4.0",
     "release_date": "2026-06-25"
@@ -6086,10 +5822,176 @@
    "commits": 893,
    "contributors": 111,
    "suspect": false,
-   "adj_score": 3.435,
-   "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.544,
+   "summary": "为各类软件生成可供AI代理调用的CLI，让代理操作更多应用",
+   "highlight": "提供CLI-Hub社区CLI安装与管理入口",
+   "category": "AI Agent",
+   "related": []
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "dashboard",
+    "geopolitics",
+    "monitoring",
+    "news",
+    "osint"
+   ],
+   "stars": 94203,
+   "forks": 14960,
+   "created": "2026-01-08",
+   "age": 340,
+   "velocity": 334.3,
+   "velocity_measured": true,
+   "new": true,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
+   "score": 3.464,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-03",
+     90025
+    ],
+    [
+     "2026-11-17",
+     90776
+    ],
+    [
+     "2026-12-08",
+     91605
+    ],
+    [
+     "2026-12-09",
+     91693
+    ],
+    [
+     "2026-12-10",
+     91857
+    ],
+    [
+     "2026-12-11",
+     92287
+    ],
+    [
+     "2026-12-12",
+     92941
+    ],
+    [
+     "2026-12-13",
+     93537
+    ],
+    [
+     "2026-12-14",
+     94203
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00355,
+    "accel": 1.2,
+    "release": "v2.11.11",
+    "release_date": "2026-12-07"
+   },
+   "engagement": 0.1942,
+   "commits": 11706,
+   "contributors": 199,
+   "suspect": false,
+   "adj_score": 3.464,
+   "summary": "实时全球情报仪表盘，聚合新闻、地缘冲突、航运与市场风险",
+   "highlight": "同时提供Web、桌面、终端与MCP接口",
+   "category": "自托管应用",
+   "related": []
+  },
+  {
+   "name": "trycua/cua",
+   "url": "https://github.com/trycua/cua",
+   "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+   "language": "Rust",
+   "topics": [
+    "apple",
+    "cua",
+    "lume",
+    "macos",
+    "virtualization",
+    "virtualization-framework"
+   ],
+   "stars": 35651,
+   "forks": 2669,
+   "created": "2025-01-31",
+   "age": 682,
+   "velocity": 162.7,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/191107687?v=4",
+   "score": 3.444,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-11-19",
+     32617
+    ],
+    [
+     "2026-12-05",
+     34233
+    ],
+    [
+     "2026-12-06",
+     34342
+    ],
+    [
+     "2026-12-07",
+     34578
+    ],
+    [
+     "2026-12-08",
+     34931
+    ],
+    [
+     "2026-12-09",
+     35127
+    ],
+    [
+     "2026-12-10",
+     35253
+    ],
+    [
+     "2026-12-11",
+     35389
+    ],
+    [
+     "2026-12-12",
+     35507
+    ],
+    [
+     "2026-12-13",
+     35569
+    ],
+    [
+     "2026-12-14",
+     35651
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00456,
+    "accel": 3.1,
+    "release": "cua-spaces-v0.41.71",
+    "release_date": "2026-12-11"
+   },
+   "engagement": 0.1334,
+   "commits": 8157,
+   "contributors": 269,
+   "suspect": false,
+   "adj_score": 3.444,
+   "summary": "为计算机使用代理提供跨系统沙箱、桌面驱动与评测基准",
+   "highlight": "把多台电脑变成代理可用的桌面资源，并含CUA-S1模型",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -6105,16 +6007,16 @@
     "cli",
     "defuddle"
    ],
-   "stars": 58604,
-   "forks": 4082,
+   "stars": 58607,
+   "forks": 4084,
    "created": "2026-01-02",
    "age": 346,
-   "velocity": 223.0,
+   "velocity": 226.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
-   "score": 3.338,
+   "score": 3.369,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -6172,11 +6074,11 @@
     ],
     [
      "2026-12-14",
-     58604
+     58607
     ]
    ],
    "rising": {
-    "ratio": 0.00381,
+    "ratio": 0.00386,
     "accel": 1.3,
     "release": "1.2.3",
     "release_date": "2026-11-25"
@@ -6185,102 +6087,10 @@
    "commits": 111,
    "contributors": 26,
    "suspect": false,
-   "adj_score": 3.338,
-   "summary": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "highlight": "",
-   "category": "其他",
-   "related": []
-  },
-  {
-   "name": "THU-MAIC/OpenMAIC",
-   "url": "https://github.com/THU-MAIC/OpenMAIC",
-   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-   "language": "TypeScript",
-   "topics": [],
-   "stars": 47162,
-   "forks": 7207,
-   "created": "2026-03-11",
-   "age": 278,
-   "velocity": 186.3,
-   "velocity_measured": true,
-   "new": false,
-   "hn": null,
-   "owner_avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
-   "score": 3.289,
-   "default_branch": "main",
-   "flags": [],
-   "trend": [
-    [
-     "2026-12-01",
-     45227
-    ],
-    [
-     "2026-12-02",
-     45395
-    ],
-    [
-     "2026-12-03",
-     45537
-    ],
-    [
-     "2026-12-04",
-     45651
-    ],
-    [
-     "2026-12-05",
-     45753
-    ],
-    [
-     "2026-12-06",
-     45804
-    ],
-    [
-     "2026-12-07",
-     45886
-    ],
-    [
-     "2026-12-08",
-     45999
-    ],
-    [
-     "2026-12-09",
-     46310
-    ],
-    [
-     "2026-12-10",
-     46535
-    ],
-    [
-     "2026-12-11",
-     46702
-    ],
-    [
-     "2026-12-12",
-     46899
-    ],
-    [
-     "2026-12-13",
-     47042
-    ],
-    [
-     "2026-12-14",
-     47162
-    ]
-   ],
-   "rising": {
-    "ratio": 0.00395,
-    "accel": 1.1,
-    "release": "v1.6.1",
-    "release_date": "2026-12-04"
-   },
-   "engagement": 0.1751,
-   "commits": 1060,
-   "contributors": 161,
-   "suspect": false,
-   "adj_score": 3.289,
-   "summary": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.369,
+   "summary": "让AI代理读写Obsidian笔记及Markdown、Bases、JSON Canvas等开放格式",
+   "highlight": "官方维护，按Agent Skills规范适配多类代理",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -6289,16 +6099,16 @@
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "language": "CSS",
    "topics": [],
-   "stars": 70027,
-   "forks": 3978,
+   "stars": 70034,
+   "forks": 3977,
    "created": "2026-04-27",
    "age": 231,
-   "velocity": 242.0,
+   "velocity": 249.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/63742054?u=befe4ae74b906698be965bad482d0e02fc7707ab&v=4",
-   "score": 3.229,
+   "score": 3.292,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -6356,11 +6166,11 @@
     ],
     [
      "2026-12-14",
-     70027
+     70034
     ]
    ],
    "rising": {
-    "ratio": 0.00346,
+    "ratio": 0.00356,
     "accel": 0.8,
     "release": null,
     "release_date": ""
@@ -6369,10 +6179,102 @@
    "commits": 349,
    "contributors": 16,
    "suspect": false,
-   "adj_score": 3.229,
-   "summary": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.292,
+   "summary": "为编码代理提供反AI感网页设计技能，按主题生成并审查页面",
+   "highlight": "内置五十套主题与浏览器检查，拦截机器生成痕迹",
+   "category": "AI Agent",
+   "related": []
+  },
+  {
+   "name": "THU-MAIC/OpenMAIC",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 47168,
+   "forks": 7208,
+   "created": "2026-03-11",
+   "age": 278,
+   "velocity": 186.3,
+   "velocity_measured": true,
+   "new": false,
+   "hn": null,
+   "owner_avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
+   "score": 3.288,
+   "default_branch": "main",
+   "flags": [],
+   "trend": [
+    [
+     "2026-12-01",
+     45227
+    ],
+    [
+     "2026-12-02",
+     45395
+    ],
+    [
+     "2026-12-03",
+     45537
+    ],
+    [
+     "2026-12-04",
+     45651
+    ],
+    [
+     "2026-12-05",
+     45753
+    ],
+    [
+     "2026-12-06",
+     45804
+    ],
+    [
+     "2026-12-07",
+     45886
+    ],
+    [
+     "2026-12-08",
+     45999
+    ],
+    [
+     "2026-12-09",
+     46310
+    ],
+    [
+     "2026-12-10",
+     46535
+    ],
+    [
+     "2026-12-11",
+     46702
+    ],
+    [
+     "2026-12-12",
+     46899
+    ],
+    [
+     "2026-12-13",
+     47042
+    ],
+    [
+     "2026-12-14",
+     47168
+    ]
+   ],
+   "rising": {
+    "ratio": 0.00395,
+    "accel": 1.1,
+    "release": "v1.6.1",
+    "release_date": "2026-12-04"
+   },
+   "engagement": 0.1751,
+   "commits": 1060,
+   "contributors": 161,
+   "suspect": false,
+   "adj_score": 3.288,
+   "summary": "开源多智能体互动课堂，一键生成沉浸式教学体验",
+   "highlight": "一键搭建多智能体课堂，内置课程与演示",
+   "category": "学习/教育",
    "related": []
   },
   {
@@ -6381,16 +6283,16 @@
    "description": "The open agent skills tool - npx skills",
    "language": "TypeScript",
    "topics": [],
-   "stars": 43561,
+   "stars": 43564,
    "forks": 3900,
    "created": "2026-01-14",
    "age": 334,
-   "velocity": 169.0,
+   "velocity": 172.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-   "score": 3.199,
+   "score": 3.238,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -6448,23 +6350,23 @@
     ],
     [
      "2026-12-14",
-     43561
+     43564
     ]
    ],
    "rising": {
-    "ratio": 0.00388,
+    "ratio": 0.00395,
     "accel": 1.3,
     "release": "v1.10.1",
     "release_date": "2026-12-04"
    },
-   "engagement": 0.1357,
+   "engagement": 0.1358,
    "commits": 796,
    "contributors": 239,
    "suspect": false,
-   "adj_score": 3.199,
-   "summary": "The open agent skills tool - npx skills",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.238,
+   "summary": "面向编码智能体的开放技能管理 CLI，用于发现安装和同步技能",
+   "highlight": "支持 75+ 编码智能体，包括 Cursor 和 Codex",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -6480,16 +6382,16 @@
     "tiktok",
     "agent-skills"
    ],
-   "stars": 84136,
-   "forks": 7612,
+   "stars": 84142,
+   "forks": 7614,
    "created": "2026-01-23",
    "age": 325,
-   "velocity": 266.0,
+   "velocity": 272.0,
    "velocity_measured": true,
    "new": false,
    "hn": null,
    "owner_avatar": "https://avatars.githubusercontent.com/u/455140?u=ca70dc656c8256c47d6739e4347937bf139c28e7&v=4",
-   "score": 3.142,
+   "score": 3.189,
    "default_branch": "main",
    "flags": [],
    "trend": [
@@ -6547,12 +6449,12 @@
     ],
     [
      "2026-12-14",
-     84136
+     84142
     ]
    ],
    "rising": {
-    "ratio": 0.00316,
-    "accel": 1.0,
+    "ratio": 0.00323,
+    "accel": 1.1,
     "release": "v4.10.0",
     "release_date": "2026-12-10"
    },
@@ -6560,10 +6462,10 @@
    "commits": 1783,
    "contributors": 225,
    "suspect": false,
-   "adj_score": 3.142,
-   "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "highlight": "",
-   "category": "其他",
+   "adj_score": 3.189,
+   "summary": "跨 Reddit、X、YouTube 等平台检索近 30 天热点的 AI 代理技能",
+   "highlight": "按点赞、浏览和真实金额排序，覆盖 15+ 来源",
+   "category": "AI Agent",
    "related": []
   },
   {
@@ -6579,8 +6481,8 @@
     "developer-tools",
     "productivity"
    ],
-   "stars": 66361,
-   "forks": 3918,
+   "stars": 66364,
+   "forks": 3919,
    "created": "2026-05-13",
    "age": 215,
    "velocity": 217.3,
@@ -6630,7 +6532,7 @@
     ],
     [
      "2026-12-14",
-     66361
+     66364
     ]
    ],
    "rising": {
@@ -6644,9 +6546,9 @@
    "contributors": 68,
    "suspect": false,
    "adj_score": 3.082,
-   "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "highlight": "",
-   "category": "其他",
+   "summary": "让编码智能体先给答案、步骤编号、少寒暄的输出技能",
+   "highlight": "直接改变回答结构，减少冗余铺垫和客套话",
+   "category": "AI Agent",
    "related": []
   }
  ],
@@ -6658,7 +6560,7 @@
    "points": 231,
    "comments": 147,
    "github": "plainprince/pwb",
-   "title_zh": ""
+   "title_zh": "构建点对点的「internet」"
   },
   {
    "title": "No Slop UI",
@@ -6667,16 +6569,16 @@
    "points": 198,
    "comments": 133,
    "github": null,
-   "title_zh": ""
+   "title_zh": "No Slop UI：告别粗劣界面"
   },
   {
    "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
    "url": "https://github.com/tuct/alpstuga-esphome",
    "hn_url": "https://news.ycombinator.com/item?id=50868134",
    "points": 123,
-   "comments": 47,
+   "comments": 48,
    "github": "tuct/alpstuga-esphome",
-   "title_zh": ""
+   "title_zh": "通过写传感器 I²C 总线修复 IKEA 锁定的空气监测器"
   },
   {
    "title": "Turning an old iPad into an always-on wall dashboard",
@@ -6685,7 +6587,7 @@
    "points": 107,
    "comments": 53,
    "github": null,
-   "title_zh": ""
+   "title_zh": "把旧 iPad 变成常亮的墙面仪表盘"
   },
   {
    "title": "AI Era: an open timeline of artificial intelligence since 1700",
@@ -6694,7 +6596,7 @@
    "points": 100,
    "comments": 42,
    "github": null,
-   "title_zh": ""
+   "title_zh": "AI Era：1700 年以来的人工智能开放时间线"
   },
   {
    "title": "Egron, an open-source macOS firewall in the spirit of Little Snitch",
@@ -6703,7 +6605,7 @@
    "points": 97,
    "comments": 37,
    "github": "azzurriii/egron",
-   "title_zh": ""
+   "title_zh": "Egron：致敬 Little Snitch 的开源 macOS 防火墙"
   },
   {
    "title": "GitHub Unwrapped – any GitHub profile as an animated story, no login",
@@ -6712,7 +6614,7 @@
    "points": 59,
    "comments": 38,
    "github": null,
-   "title_zh": ""
+   "title_zh": "GitHub Unwrapped：任意 GitHub 资料变动画故事，免登录"
   },
   {
    "title": "Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
@@ -6721,7 +6623,7 @@
    "points": 41,
    "comments": 7,
    "github": "ch-bas/rocketbox-threejs",
-   "title_zh": ""
+   "title_zh": "Microsoft Rocketbox 虚拟形象的 Three.js 轻量 glTF 导出"
   },
   {
    "title": "Hacker News Power Tools",
@@ -6730,7 +6632,7 @@
    "points": 40,
    "comments": 22,
    "github": null,
-   "title_zh": ""
+   "title_zh": "Hacker News 强力工具"
   }
  ],
  "papers": [
@@ -6741,7 +6643,7 @@
    "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
    "url": "https://huggingface.co/papers/2612.17181",
    "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
-   "summary_zh": ""
+   "summary_zh": "综述3D编码的统一程序化表示、生成评估方法、应用与开放挑战。"
   },
   {
    "id": "2612.17172",
@@ -6750,7 +6652,7 @@
    "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.",
    "url": "https://huggingface.co/papers/2612.17172",
    "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出PyRUA-Coder实时开放世界机器人使用智能体，以代码动作表示兼顾实时性与泛化。"
   },
   {
    "id": "2612.14777",
@@ -6759,7 +6661,7 @@
    "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence ",
    "url": "https://huggingface.co/papers/2612.14777",
    "github": "https://github.com/GenuX-Tech/ObjectAnchor",
-   "summary_zh": ""
+   "summary_zh": "提出Object Anchor，用实例对应增强生成式渲染的几何条件控制与真实感。"
   },
   {
    "id": "2612.17246",
@@ -6768,7 +6670,7 @@
    "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
    "url": "https://huggingface.co/papers/2612.17246",
    "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
-   "summary_zh": ""
+   "summary_zh": "通过行为比较、探针、干预与复用测试，界定并利用大基础模型的潜在知识。"
   },
   {
    "id": "2612.15631",
@@ -6777,7 +6679,7 @@
    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic si",
    "url": "https://huggingface.co/papers/2612.15631",
    "github": "https://github.com/QwenLM/Qwen-SVG",
-   "summary_zh": ""
+   "summary_zh": "提出Qwen-SVG，用纯代码统一视觉、语言与音频的多模态生成表示。"
   },
   {
    "id": "2612.15464",
@@ -6786,7 +6688,7 @@
    "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
    "url": "https://huggingface.co/papers/2612.15464",
    "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出EditAnimate，以指令对比和流匹配实现文本引导的角色动画运动编辑。"
   },
   {
    "id": "2612.15910",
@@ -6795,7 +6697,7 @@
    "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
    "url": "https://huggingface.co/papers/2612.15910",
    "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出StruC，学习分层轮廓占用与局部片段，从栅格图生成可编辑SVG。"
   },
   {
    "id": "2612.17346",
@@ -6804,7 +6706,7 @@
    "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
    "url": "https://huggingface.co/papers/2612.17346",
    "github": "https://github.com/Hongyang-Du/code_as_pixels",
-   "summary_zh": ""
+   "summary_zh": "提出免训练框架，用语言模型程序在扩散中间步编辑像素，实现精确文生图与多轮编辑。"
   },
   {
    "id": "2612.16918",
@@ -6813,7 +6715,7 @@
    "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
    "url": "https://huggingface.co/papers/2612.16918",
    "github": "https://github.com/Weiyu0726/MiDiVLA",
-   "summary_zh": ""
+   "summary_zh": "MiDiVLA从互联网视频学习多尺度解耦潜在动作，作为伪标签预训练VLA并适配机器人。"
   },
   {
    "id": "2612.15230",
@@ -6822,7 +6724,7 @@
    "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
    "url": "https://huggingface.co/papers/2612.15230",
    "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出搜索智能体的Harness递归自我改进，在测试时演化开放网络搜索能力。"
   },
   {
    "id": "2612.14377",
@@ -6831,7 +6733,7 @@
    "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, an",
    "url": "https://huggingface.co/papers/2612.14377",
    "github": "https://github.com/kaname-madoka18/MobileRUA",
-   "summary_zh": ""
+   "summary_zh": "提出MobileRUA智能体框架，用多模态大模型协调跨房间搜索与双臂操作的移动家务。"
   },
   {
    "id": "2612.16851",
@@ -6840,7 +6742,7 @@
    "summary": "Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realistic, text-controllable urban appearances.",
    "url": "https://huggingface.co/papers/2612.16851",
    "github": "https://github.com/cvlab-kaist/Planopolis",
-   "summary_zh": ""
+   "summary_zh": "Planopolis从单张布局生成语义城市网格，并用视频扩散生成真实可控的城市外观。"
   },
   {
    "id": "2612.16984",
@@ -6849,7 +6751,16 @@
    "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
    "url": "https://huggingface.co/papers/2612.16984",
    "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
-   "summary_zh": ""
+   "summary_zh": "用47个真实任务评测编码智能体构建和优化搜索引擎，揭示适配、权衡与泛化局限。"
+  },
+  {
+   "id": "2611.38678",
+   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+   "upvotes": 32,
+   "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
+   "url": "https://huggingface.co/papers/2611.38678",
+   "github": null,
+   "summary_zh": "提出因果自强迫蒸馏，用因果教师评分学生滚动轨迹，提升少步自回归视频世界模型。"
   },
   {
    "id": "2612.16321",
@@ -6858,16 +6769,7 @@
    "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient infrastructure to deliver strong general and retail performance under latency and cost constraints.",
    "url": "https://huggingface.co/papers/2612.16321",
    "github": null,
-   "summary_zh": ""
-  },
-  {
-   "id": "2611.38678",
-   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-   "upvotes": 31,
-   "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
-   "url": "https://huggingface.co/papers/2611.38678",
-   "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出JoyAI-Retail-VL电商多模态基础模型系列，融合领域数据与渐进训练，兼顾通用和零售性能。"
   },
   {
    "id": "2612.17335",
@@ -6876,7 +6778,7 @@
    "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping",
    "url": "https://huggingface.co/papers/2612.17335",
    "github": "https://github.com/cvlab-kaist/ReMemSplat",
-   "summary_zh": ""
+   "summary_zh": "提出带令牌记忆检索的前馈长序列流式3D高斯泼溅，减少重叠冗余并支持长序列重建。"
   },
   {
    "id": "2612.14489",
@@ -6885,7 +6787,7 @@
    "summary": "A hierarchical hybrid vision transformer detector distills multi-scale features from a plain ViT teacher to improve small-object detection and achieves state-of-the-art real-time detection and instance segmentation.",
    "url": "https://huggingface.co/papers/2612.14489",
    "github": "https://github.com/Intellindust-AI-Lab/H2-DETR",
-   "summary_zh": ""
+   "summary_zh": "提出H2-DETR分层混合视觉Transformer检测器，蒸馏多尺度特征提升小目标与实时检测分割。"
   },
   {
    "id": "2612.17336",
@@ -6894,7 +6796,7 @@
    "summary": "An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result.",
    "url": "https://huggingface.co/papers/2612.17336",
    "github": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
-   "summary_zh": ""
+   "summary_zh": "提出基于点轨迹的智能视频运动编辑框架，将源轨迹转为目标轨迹并生成和审查结果。"
   },
   {
    "id": "2612.16694",
@@ -6903,7 +6805,7 @@
    "summary": "SLICE accelerates pretrained image editors for local edits by running only selected image tokens and their context, with occasional dense evaluations to correct drift, achieving speedups without retraining.",
    "url": "https://huggingface.co/papers/2612.16694",
    "github": null,
-   "summary_zh": ""
+   "summary_zh": "提出SLICE上下文感知稀疏推理，仅计算局部编辑相关令牌，加速预训练图像编辑器且免重训。"
   },
   {
    "id": "2612.17132",
@@ -6912,7 +6814,7 @@
    "summary": "WM4VLA forecasts execution-time observations with a horizon-conditioned world model to align asynchronous VLA inference and robot execution, enabling real-time control with lower latency.",
    "url": "https://huggingface.co/papers/2612.17132",
    "github": "https://github.com/ky-ji/WM4VLA",
-   "summary_zh": ""
+   "summary_zh": "提出WM4VLA用世界模型预见执行观测，对齐异步VLA推理与机器人执行以实现实时控制。"
   }
  ]
 }
