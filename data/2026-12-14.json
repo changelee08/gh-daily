@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "generated": "2026-12-14T09:51",
- "overview": "",
+ "generated": "2026-12-14T09:52",
+ "overview": "最值得关注 DeepSeek Harness 非官方移动客户端 dsh-Go（★5.2万）与纯 Rust 无头 3D 建模引擎 sculta。今日趋势是 Rust 搭配 GPUI 重写桌面工具扎堆，编辑器、文件管理器和任务管理器集中出现。",
  "projects": [
   {
    "name": "wrong-nebula/sculta",
